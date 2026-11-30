@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:25:19.767Z",
+  "generated_at": "2026-11-30T12:55:03.238Z",
   "scope": {
     "report_start_date": "2026-11-30",
     "report_end_date": "2099-12-31",
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 373,
-    "unique_items": 236,
+    "items_seen": 386,
+    "unique_items": 247,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -594,6 +594,38 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Dominos. Des.",
+      "line_item_name": "Dominos. 11 des. BH1-GLT1-GRI-HB2-HÖFT-KAPLA1-SBD-SMT1-VLV1",
+      "price": 63050,
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Dominos. Des.",
+      "line_item_name": "Dominos. 17 des. BH1-GLT1-EH1-HB2-HÖFT-KAPLA1-SBD-SMT1-VLV1-GB",
+      "price": 58050,
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Dominos. Des.",
+      "line_item_name": "Dominos. 19 des. BH1-GLT1-EH1-HB2-HÖFT-KAPLA1/3-SBD-SMT1-VLV1.",
+      "price": 67300,
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Dominos. Des.",
+      "line_item_name": "Dominos. 22 des. BH1-GLT1-HB2-KAPLA1-SBD-VLV1",
+      "price": 43500,
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "ELKO árssamningur",
       "line_item_name": "ELKO árssamningur 01 mars 2026 - 28 feb. 2027",
       "price": 3198000,
@@ -679,6 +711,14 @@
       "price": 90000,
       "start_date": "2026-11-10",
       "end_date": "2026-11-30",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Fortis - Nettur pakki - febrúar 2027",
+      "line_item_name": "Fortis - Febrúar",
+      "price": 550200,
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-18",
       "seen_count": 1
     },
     {
@@ -1082,6 +1122,22 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Íslandshótel - Gjafakort / Datera - des 2026",
+      "line_item_name": "Íslandshótel - Gjafakort / Datera / Hafnartorg 2 (Sun, Fim, Lau)",
+      "price": 12500,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-19",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Íslandshótel - Gjafakort / Datera - des 2026",
+      "line_item_name": "Íslandshótel - Gjafakort / Datera / HÖF2 (Mán, Fim)",
+      "price": 20000,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-19",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Jb úr og skart - Nóv og des",
       "line_item_name": "Jb úr og skart - Nóv og des",
       "price": 117000,
@@ -1184,14 +1240,6 @@
       "start_date": "2026-12-29",
       "end_date": "2026-12-30",
       "seen_count": 2
-    },
-    {
-      "campaign_name": "Kökur og konfekt",
-      "line_item_name": "Kökur og konfekt",
-      "price": 740000,
-      "start_date": "2026-11-26",
-      "end_date": "2026-12-15",
-      "seen_count": 1
     },
     {
       "campaign_name": "Krónan 2 x faldar birtingar Grandi út árið 2025",
@@ -1354,6 +1402,30 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Nova des.",
+      "line_item_name": "Nova . 08/10/12 des. AK2-HB2-SÆB-SFS-SMT-KAPLA2-VLV2",
+      "price": 148500,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-14",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Nova des.",
+      "line_item_name": "Nova 02/04/07 des. BT-BH-EH1-GRI-GREN-KAPLA1-GB",
+      "price": 130500,
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-07",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Nova des.",
+      "line_item_name": "Nova 15/17.  des. BT-GRENS-HB1-KAPLA1-KEV-VMEY-VLV2",
+      "price": 88000,
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-20",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Nova. Glerártorg árssamningu.",
       "line_item_name": "Nova. Glerártorg árssamningu.",
       "price": 2340000,
@@ -1488,6 +1560,22 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-23",
       "seen_count": 1
+    },
+    {
+      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
+      "line_item_name": "Pipar. Landsbjörg Flugeldar 28-30 des. GREN-BT-EH1-HASMI-KAPLA2GB.",
+      "price": 128400,
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-30",
+      "seen_count": 2
+    },
+    {
+      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
+      "line_item_name": "Pipar. Landsbjörg Flugeldar.27-31 des. AK1-GLT1-GRI-KAPLA1-VLV1-KEV1-VMEY.",
+      "price": 357500,
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-31",
+      "seen_count": 2
     },
     {
       "campaign_name": "Pollýanna - Nóv-Des 2026",
