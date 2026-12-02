@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T05:29:56.676Z",
+  "generated_at": "2026-12-02T01:08:53.644Z",
   "scope": {
-    "report_start_date": "2026-12-01",
+    "report_start_date": "2026-12-02",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 360,
-    "unique_items": 227,
+    "items_seen": 341,
+    "unique_items": 229,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -39,7 +39,7 @@
       "price": 3790500,
       "start_date": "2026-01-05",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Apótekarinn - Heim í kvöld / Hér & Nú media - des  2026",
@@ -119,7 +119,7 @@
       "price": 170500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Artasan - Heiða - Cura ( Partur af apótekspakka )",
@@ -127,7 +127,7 @@
       "price": 335500,
       "start_date": "2026-11-01",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Artasan - panodil - gunnar - Hæðasmári (partur af apótekspakka)",
@@ -135,7 +135,7 @@
       "price": 335500,
       "start_date": "2026-11-01",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Artasan -Sóley - Hæðasmári - 2026",
@@ -167,7 +167,7 @@
       "price": 399000,
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Bestun -icetranssport feb-des-2026",
@@ -183,7 +183,7 @@
       "price": 154000,
       "start_date": "2026-10-28",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Bestun Kjarnafæði -mars-31 des 2026",
@@ -263,7 +263,7 @@
       "price": 2372500,
       "start_date": "2026-01-01",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Birtingahúsið SS. des.",
@@ -327,14 +327,6 @@
       "price": 127500,
       "start_date": "2026-12-15",
       "end_date": "2026-12-31",
-      "seen_count": 2
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 1. des - Þri / 5x1",
-      "price": 35000,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
       "seen_count": 1
     },
     {
@@ -535,14 +527,6 @@
       "price": 341600,
       "start_date": "2026-11-30",
       "end_date": "2026-12-06",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "BY-Lovisa inneign",
-      "line_item_name": "BY-Lovisa inneign 1 des.",
-      "price": 42300,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
       "seen_count": 1
     },
     {
@@ -762,6 +746,22 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Gauti",
+      "line_item_name": "Gauti",
+      "price": 68200,
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-15",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Gauti",
+      "line_item_name": "Gauti",
+      "price": 97500,
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-20",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "GER samningur.",
       "line_item_name": "GER samningur. des 01-18 des.. KA2 og GLT2 laugardagar.",
       "price": 39000,
@@ -834,14 +834,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Háskólinn á Bifröst. 20 okt- 1 des.",
-      "line_item_name": "Háskólinn á Bifröst. 30.nóv. 01 des. BT-GLT-GRI-HB2-KAPLA1-GB-SMT1VLV2.",
-      "price": 103000,
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-01",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Heiðmörk - Jólamarkaður og Jólatrjáasala - des 2026",
       "line_item_name": "Heiðmörk - Jólatrjáasala - 10. til 12. des - Hafnartorg",
       "price": 30000,
@@ -887,7 +879,7 @@
       "price": 201500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Icepharma - apóteks samningur / Digido  - langtíma  2026",
@@ -895,14 +887,6 @@
       "price": 527000,
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
-      "seen_count": 2
-    },
-    {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 1. des / 5x1",
-      "price": 33500,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
       "seen_count": 1
     },
     {
@@ -1098,14 +1082,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Jysk. okt. nóv.",
-      "line_item_name": "Jysk.  Grandi-AK1-KAPLA1-GB-BT. 30 nóv - 01 des.. Cyber monday.",
-      "price": 68000,
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-01",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Kavita - 2027 árssamningur",
       "line_item_name": "Kavita - Ágúst",
       "price": 155000,
@@ -1207,7 +1183,7 @@
       "price": 2610000,
       "start_date": "2026-03-01",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Krónan 2 x faldar birtingar Grandi út árið 2025",
@@ -1239,6 +1215,14 @@
       "price": 265000,
       "start_date": "2026-11-16",
       "end_date": "2026-12-18",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Löður Desember 2026",
+      "line_item_name": "Vika 53",
+      "price": 84000,
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-30",
       "seen_count": 1
     },
     {
@@ -1367,7 +1351,7 @@
       "price": 2340000,
       "start_date": "2026-01-06",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Núnú - Nóv, des og jan",
@@ -1376,6 +1360,30 @@
       "start_date": "2026-11-15",
       "end_date": "2027-01-09",
       "seen_count": 2
+    },
+    {
+      "campaign_name": "ÖBÍ  - Alþjóðadagur fatlaðs fólks / Ennemm - des 2026",
+      "line_item_name": "ÖBÍ - Alþjóðadagur fatlaðs fólks - 3. des",
+      "price": 70500,
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "ÖBÍ  - Alþjóðadagur fatlaðs fólks / Ennemm - des 2026",
+      "line_item_name": "ÖBÍ - Alþjóðadagur fatlaðs fólks - 4. des",
+      "price": 82000,
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "ÖBÍ  - Alþjóðadagur fatlaðs fólks / Ennemm - des 2026",
+      "line_item_name": "ÖBÍ - Alþjóðadagur fatlaðs fólks - 5. des",
+      "price": 83000,
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "seen_count": 1
     },
     {
       "campaign_name": "Optical - 10. desember",
@@ -1447,7 +1455,7 @@
       "price": 354000,
       "start_date": "2026-12-27",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Partyland 1-23. des",
@@ -1463,7 +1471,7 @@
       "price": 302500,
       "start_date": "2026-12-27",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Pipar Flybus.",
@@ -1495,14 +1503,14 @@
       "price": 357500,
       "start_date": "2026-12-27",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
-      "campaign_name": "Ratsjá/66nord/Akureyri",
-      "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 409500,
+      "campaign_name": "Ratsjá -Gildi",
+      "line_item_name": "Ratsjá -Gildi",
+      "price": 524000,
       "start_date": "2026-12-01",
-      "end_date": "2026-12-25",
+      "end_date": "2026-12-14",
       "seen_count": 1
     },
     {
@@ -1514,12 +1522,20 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Ratsjá/66nord/Akureyri",
+      "line_item_name": "Ratsjá/66nord/Akureyri",
+      "price": 409500,
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-25",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Reykhúsið Reykhólar",
       "line_item_name": "Desember",
       "price": 272000,
       "start_date": "2026-12-13",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Reykjagarður des.",
@@ -1564,14 +1580,6 @@
     {
       "campaign_name": "SÁÁ. des. 2026",
       "line_item_name": "SÁÁ. des. 2026",
-      "price": 109600,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-06",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "SÁÁ. des. 2026",
-      "line_item_name": "SÁÁ. des. 2026",
       "price": 45250,
       "start_date": "2026-12-01",
       "end_date": "2026-12-06",
@@ -1581,6 +1589,14 @@
       "campaign_name": "SÁÁ. des. 2026",
       "line_item_name": "SÁÁ. des. 2026",
       "price": 79500,
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-06",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "SÁÁ. des. 2026",
+      "line_item_name": "SÁÁ. des. 2026",
+      "price": 109600,
       "start_date": "2026-12-01",
       "end_date": "2026-12-06",
       "seen_count": 1
@@ -1599,7 +1615,7 @@
       "price": 377000,
       "start_date": "2026-12-03",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Samkaup / Nettó - jan 2026",
@@ -1727,7 +1743,7 @@
       "price": 71500,
       "start_date": "2026-11-25",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Tölvutek Akureyri",
@@ -1783,7 +1799,7 @@
       "price": 286000,
       "start_date": "2026-08-01",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "VÍS / Datera Landsbyggðin - des '26",
@@ -1807,7 +1823,7 @@
       "price": 39000,
       "start_date": "2026-12-22",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "VÍS / Datera Landsbyggðin - des '26",
@@ -1831,7 +1847,7 @@
       "price": 170500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "ÞG Verk - Thorraholtid",
