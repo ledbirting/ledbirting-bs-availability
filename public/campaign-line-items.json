@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T01:34:21.387Z",
+  "generated_at": "2026-12-04T03:53:21.275Z",
   "scope": {
-    "report_start_date": "2026-12-03",
+    "report_start_date": "2026-12-04",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 388,
-    "unique_items": 238,
+    "items_seen": 377,
+    "unique_items": 231,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -323,7 +323,7 @@
     },
     {
       "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 10. des - Fim / 6x1",
+      "line_item_name": "#  Bónus 10. des - Fim / 6x1",
       "price": 36500,
       "start_date": "2026-12-10",
       "end_date": "2026-12-10",
@@ -719,7 +719,7 @@
       "price": 19500,
       "start_date": "2026-12-28",
       "end_date": "2027-01-02",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Gæludýr / Hvíta húsið -  des 2026",
@@ -727,22 +727,6 @@
       "price": 22500,
       "start_date": "2026-12-28",
       "end_date": "2027-01-02",
-      "seen_count": 2
-    },
-    {
-      "campaign_name": "Gæludýr / Hvíta húsið -  viðbót nóv 2026",
-      "line_item_name": "Gæludýr / 3. des / GLER1, GLER2",
-      "price": 12636,
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Gæludýr / Hvíta húsið -  viðbót nóv 2026",
-      "line_item_name": "Gæludýr / 3. des / GLER2 (uppbót)",
-      "price": 0,
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
       "seen_count": 1
     },
     {
@@ -883,18 +867,10 @@
     },
     {
       "campaign_name": "Hnýfill hugmynd að plani.",
-      "line_item_name": "Hnýfill Akueryri 14-15/17 des. des. GLT2",
-      "price": 19500,
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-17",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Hnýfill hugmynd að plani.",
       "line_item_name": "Hnýfill Akueryri 17/19-20/22-23 des. GLT1",
-      "price": 32500,
+      "price": 19500,
       "start_date": "2026-12-17",
-      "end_date": "2026-12-23",
+      "end_date": "2026-12-21",
       "seen_count": 1
     },
     {
@@ -1023,14 +999,6 @@
       "price": 31000,
       "start_date": "2026-12-29",
       "end_date": "2026-12-29",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 3. des / 4x1",
-      "price": 23000,
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
       "seen_count": 1
     },
     {
@@ -1234,6 +1202,14 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Krónan. Akueryri. Selfoss",
+      "line_item_name": "Krónan Akueyri. GLT1 einföld birting.",
+      "price": 6500,
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Landsbankinn - Nóvember/Desember",
       "line_item_name": "Landsbankinn - Akureyri",
       "price": 65000,
@@ -1274,6 +1250,22 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Ms jan plan",
+      "line_item_name": "Ms jan",
+      "price": 154000,
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-21",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Ms jan plan",
+      "line_item_name": "MS jan",
+      "price": 14000,
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "N1 árssamingur Glerártorg.",
       "line_item_name": "N1 árssamingur Glerártorg.",
       "price": 2372500,
@@ -1307,14 +1299,6 @@
     },
     {
       "campaign_name": "Norðurflug / Datera - nóv 2026",
-      "line_item_name": "Norðurflug / Datera - 3. des / 6x1",
-      "price": 34500,
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Norðurflug / Datera - nóv 2026",
       "line_item_name": "Norðurflug / Datera - 7. des / 6x1",
       "price": 32000,
       "start_date": "2026-12-07",
@@ -1327,14 +1311,6 @@
       "price": 32000,
       "start_date": "2026-12-09",
       "end_date": "2026-12-09",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "norðurorka",
-      "line_item_name": "norðurorka",
-      "price": 19500,
-      "start_date": "2026-11-28",
-      "end_date": "2026-12-04",
       "seen_count": 1
     },
     {
@@ -1384,14 +1360,6 @@
       "start_date": "2026-11-15",
       "end_date": "2027-01-09",
       "seen_count": 2
-    },
-    {
-      "campaign_name": "ÖBÍ  - Alþjóðadagur fatlaðs fólks / Ennemm - des 2026",
-      "line_item_name": "ÖBÍ - Alþjóðadagur fatlaðs fólks - 3. des",
-      "price": 70500,
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "seen_count": 1
     },
     {
       "campaign_name": "ÖBÍ  - Alþjóðadagur fatlaðs fólks / Ennemm - des 2026",
@@ -1514,22 +1482,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
-      "line_item_name": "Pipar. Landsbjörg Flugeldar 28-30 des. GREN-BT-EH1-HASMI-KAPLA2GB.",
-      "price": 128400,
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
-      "line_item_name": "Pipar. Landsbjörg Flugeldar.27-31 des. AK1-GLT1-GRI-KAPLA1-VLV1-KEV1-VMEY.",
-      "price": 357500,
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Pris/Drangasamningur janúar 2027",
       "line_item_name": "HAG",
       "price": 52200,
@@ -1628,7 +1580,7 @@
     {
       "campaign_name": "SÁÁ. des. 2026",
       "line_item_name": "SÁÁ. des. 2026",
-      "price": 109600,
+      "price": 79500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-06",
       "seen_count": 1
@@ -1642,20 +1594,12 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "SÁÁ. des. 2026",
-      "line_item_name": "SÁÁ. des. 2026",
-      "price": 79500,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-06",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Saffran - Akureyri - Tilboð - Febrúar",
       "line_item_name": "Saffran - Akureyri - Tilboð - Glerártorg",
       "price": 91000,
       "start_date": "2027-02-01",
       "end_date": "2027-02-14",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Sahara-Earth Lagoon -Desember",
@@ -1671,7 +1615,7 @@
       "price": 1235325,
       "start_date": "2026-01-06",
       "end_date": "2027-01-02",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Samkaup / Nettó - jan 2026",
@@ -1679,7 +1623,7 @@
       "price": 1441125,
       "start_date": "2026-01-02",
       "end_date": "2027-01-02",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Samkaup / Nettó - jan 2026",
@@ -1687,7 +1631,7 @@
       "price": 960750,
       "start_date": "2026-01-02",
       "end_date": "2027-01-02",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Samkaup / Nettó - jan 2027",
@@ -1746,6 +1690,14 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Skautafélagið Akureyri",
+      "line_item_name": "Skautafélagið Akureyri",
+      "price": 78000,
+      "start_date": "2026-12-27",
+      "end_date": "2027-01-07",
+      "seen_count": 2
+    },
+    {
       "campaign_name": "Skógarböðin - Glerártorg - Árssamningur",
       "line_item_name": "Skógarböðin - Glerártorg",
       "price": 2372500,
@@ -1772,7 +1724,7 @@
     {
       "campaign_name": "Sorgarmiðstöðin - Tendrum ljós / Datera - Des 2026",
       "line_item_name": "Sorgarmiðstöðin 21. des  / 20 skjáir í plani / 20x2 (16 sek hólf)",
-      "price": 220600,
+      "price": 210600,
       "start_date": "2026-12-21",
       "end_date": "2026-12-21",
       "seen_count": 1
@@ -1858,14 +1810,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Verkfærasalan - BF vikan - nóv 2026",
-      "line_item_name": "Verkfærasalan - auka BF vikuna - 3. des",
-      "price": 6500,
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Verkfærasalan Akureyri langtima",
       "line_item_name": "Verkfærasalan Akureyri langtima ágúst-des",
       "price": 286000,
@@ -1927,7 +1871,7 @@
       "price": 0,
       "start_date": "2026-04-15",
       "end_date": "2027-02-01",
-      "seen_count": 3
+      "seen_count": 2
     }
   ]
 }
