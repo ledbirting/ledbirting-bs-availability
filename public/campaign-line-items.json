@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:53:21.275Z",
+  "generated_at": "2026-12-04T14:17:44.284Z",
   "scope": {
     "report_start_date": "2026-12-04",
     "report_end_date": "2099-12-31",
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 377,
-    "unique_items": 231,
+    "items_seen": 406,
+    "unique_items": 251,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -120,6 +120,78 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "seen_count": 1
+    },
+    {
+      "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
+      "line_item_name": "Ágúst - Voltaren",
+      "price": 170500,
+      "start_date": "2027-08-01",
+      "end_date": "2027-08-31",
+      "seen_count": 2
+    },
+    {
+      "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
+      "line_item_name": "Apríl - Nicotinell",
+      "price": 165000,
+      "start_date": "2027-04-01",
+      "end_date": "2027-04-30",
+      "seen_count": 2
+    },
+    {
+      "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
+      "line_item_name": "Desember - Otrivin",
+      "price": 170500,
+      "start_date": "2027-12-01",
+      "end_date": "2027-12-31",
+      "seen_count": 2
+    },
+    {
+      "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
+      "line_item_name": "Febrúar - Strepsils/Strefen",
+      "price": 154000,
+      "start_date": "2027-02-01",
+      "end_date": "2027-02-28",
+      "seen_count": 2
+    },
+    {
+      "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
+      "line_item_name": "Janúar - Nicotinell",
+      "price": 170500,
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-31",
+      "seen_count": 2
+    },
+    {
+      "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
+      "line_item_name": "Mars - Otrivin",
+      "price": 170500,
+      "start_date": "2027-03-01",
+      "end_date": "2027-03-31",
+      "seen_count": 2
+    },
+    {
+      "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
+      "line_item_name": "Nóvember - Nicotinell",
+      "price": 165000,
+      "start_date": "2027-11-01",
+      "end_date": "2027-11-30",
+      "seen_count": 2
+    },
+    {
+      "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
+      "line_item_name": "Október - Steptils/strefen",
+      "price": 170500,
+      "start_date": "2027-10-01",
+      "end_date": "2027-10-31",
+      "seen_count": 2
+    },
+    {
+      "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
+      "line_item_name": "September - Panodil",
+      "price": 165000,
+      "start_date": "2027-09-01",
+      "end_date": "2027-09-30",
+      "seen_count": 2
     },
     {
       "campaign_name": "Artasan - Heiða - Cura ( Partur af apótekspakka )",
@@ -562,6 +634,14 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Chikin - Akureyri",
+      "line_item_name": "Glerártorg 26-32",
+      "price": 39000,
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-31",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Coca Cola Nóv. og des.",
       "line_item_name": "Coca Cola 02/04/07 des.",
       "price": 96000,
@@ -740,17 +820,17 @@
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 97500,
+      "price": 68200,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-20",
+      "end_date": "2026-12-15",
       "seen_count": 1
     },
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 68200,
+      "price": 97500,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-15",
+      "end_date": "2026-12-20",
       "seen_count": 1
     },
     {
@@ -1059,18 +1139,18 @@
     },
     {
       "campaign_name": "Íslandshótel - Gjafabréf og Spa / Datera - des 2026",
-      "line_item_name": "Íslandshótel - Gjafabréf og Spa / GRA (Mán, Fim)",
-      "price": 30000,
+      "line_item_name": "Íslandshótel - Gjafabréf og Spa / 7. til 15. des /  (Mán, Fim) / GRA",
+      "price": 22500,
       "start_date": "2026-12-07",
-      "end_date": "2026-12-19",
+      "end_date": "2026-12-15",
       "seen_count": 1
     },
     {
       "campaign_name": "Íslandshótel - Gjafabréf og Spa / Datera - des 2026",
-      "line_item_name": "Íslandshótel - Gjafabréf og Spa / HÖF2 (Þri)",
+      "line_item_name": "Íslandshótel - Gjafabréf og Spa / 7. til 15. des / (Þri) / HÖF2",
       "price": 10000,
       "start_date": "2026-12-07",
-      "end_date": "2026-12-19",
+      "end_date": "2026-12-15",
       "seen_count": 1
     },
     {
@@ -1466,6 +1546,86 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
+      "line_item_name": "_Penninn - Húsgögn / HN  - 17. des - Fimmtudagur / 4x1",
+      "price": 21800,
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
+      "line_item_name": "Penninn - Húsgögn / HN  - 10. des - Fimmtudagur / 4x1",
+      "price": 21800,
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
+      "line_item_name": "Penninn - Húsgögn / HN  - 11. des - Föstudagur / 5x1",
+      "price": 26800,
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
+      "line_item_name": "Penninn - Húsgögn / HN  - 12. des - Laugardagur / 4x1",
+      "price": 21800,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
+      "line_item_name": "Penninn - Húsgögn / HN  - 18. des - Föstudagur / 5x1",
+      "price": 26800,
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
+      "line_item_name": "Penninn - Húsgögn / HN  - 19. des - Laugardagur / 4x1",
+      "price": 21300,
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
+      "line_item_name": "Penninn - Húsgögn / HN  - 21. des - Mánudagur / 5x1",
+      "price": 26800,
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
+      "line_item_name": "Penninn - Húsgögn / HN  - 22. des - Þriðjudagur / 5x1",
+      "price": 26800,
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
+      "line_item_name": "Penninn - Húsgögn / HN  - 4. des - Föstudagur / 5x1",
+      "price": 32300,
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
+      "line_item_name": "Penninn - Húsgögn / HN  - 5. des - Laugardagur / 5x1",
+      "price": 29800,
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Pipar Flybus.",
       "line_item_name": "_Pipar Flybus.1-23 des.",
       "price": 16000,
@@ -1516,7 +1676,7 @@
     {
       "campaign_name": "Ratsjá/66nord/Akureyri",
       "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 409500,
+      "price": 71500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
       "seen_count": 1
@@ -1524,7 +1684,7 @@
     {
       "campaign_name": "Ratsjá/66nord/Akureyri",
       "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 71500,
+      "price": 409500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
       "seen_count": 1
@@ -1580,7 +1740,7 @@
     {
       "campaign_name": "SÁÁ. des. 2026",
       "line_item_name": "SÁÁ. des. 2026",
-      "price": 79500,
+      "price": 45250,
       "start_date": "2026-12-01",
       "end_date": "2026-12-06",
       "seen_count": 1
@@ -1588,7 +1748,7 @@
     {
       "campaign_name": "SÁÁ. des. 2026",
       "line_item_name": "SÁÁ. des. 2026",
-      "price": 45250,
+      "price": 79500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-06",
       "seen_count": 1
