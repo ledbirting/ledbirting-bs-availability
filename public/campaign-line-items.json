@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T22:18:50.456Z",
+  "generated_at": "2026-12-05T05:57:10.769Z",
   "scope": {
-    "report_start_date": "2026-12-04",
+    "report_start_date": "2026-12-05",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 408,
-    "unique_items": 253,
+    "items_seen": 401,
+    "unique_items": 246,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -191,7 +191,7 @@
       "price": 165000,
       "start_date": "2027-09-01",
       "end_date": "2027-09-30",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Artasan - Heiða - Cura ( Partur af apótekspakka )",
@@ -215,14 +215,6 @@
       "price": 159500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-29",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Benedikt bókaútgáfa / Datera - nóv 2026",
-      "line_item_name": "Jón Kalman - 18. nóv til 7. des 2026 (Þri, Fös)",
-      "price": 100000,
-      "start_date": "2026-11-18",
-      "end_date": "2026-12-07",
       "seen_count": 1
     },
     {
@@ -547,14 +539,6 @@
     },
     {
       "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 4. des - Fös / 5x1",
-      "price": 30000,
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 5. des - Lau / 5x1",
       "price": 33500,
       "start_date": "2026-12-05",
@@ -759,7 +743,7 @@
       "price": 2722500,
       "start_date": "2027-01-01",
       "end_date": "2027-12-29",
-      "seen_count": 14
+      "seen_count": 13
     },
     {
       "campaign_name": "Forlagið / HN - 1. til 21.des 2026",
@@ -823,14 +807,6 @@
       "price": 22500,
       "start_date": "2026-12-28",
       "end_date": "2027-01-02",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Gæludýr / Hvíta húsið -  viðbót nóv 2026",
-      "line_item_name": "Gæludýr / 4. des / GLER2 (uppbót)",
-      "price": 0,
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
       "seen_count": 1
     },
     {
@@ -1111,14 +1087,6 @@
       "price": 30500,
       "start_date": "2026-12-31",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 4. des / 4x1",
-      "price": 23000,
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
       "seen_count": 1
     },
     {
@@ -1459,14 +1427,6 @@
     },
     {
       "campaign_name": "ÖBÍ  - Alþjóðadagur fatlaðs fólks / Ennemm - des 2026",
-      "line_item_name": "ÖBÍ - Alþjóðadagur fatlaðs fólks - 4. des",
-      "price": 82000,
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "ÖBÍ  - Alþjóðadagur fatlaðs fólks / Ennemm - des 2026",
       "line_item_name": "ÖBÍ - Alþjóðadagur fatlaðs fólks - 5. des",
       "price": 83000,
       "start_date": "2026-12-05",
@@ -1627,14 +1587,6 @@
     },
     {
       "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
-      "line_item_name": "Penninn - Húsgögn / HN  - 4. des - Föstudagur / 5x1",
-      "price": 32300,
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
       "line_item_name": "Penninn - Húsgögn / HN  - 5. des - Laugardagur / 5x1",
       "price": 29800,
       "start_date": "2026-12-05",
@@ -1756,14 +1708,6 @@
     {
       "campaign_name": "SÁÁ. des. 2026",
       "line_item_name": "SÁÁ. des. 2026",
-      "price": 45250,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-06",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "SÁÁ. des. 2026",
-      "line_item_name": "SÁÁ. des. 2026",
       "price": 79500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-06",
@@ -1815,7 +1759,7 @@
       "price": 1245562.5,
       "start_date": "2027-01-03",
       "end_date": "2028-01-02",
-      "seen_count": 13
+      "seen_count": 14
     },
     {
       "campaign_name": "Samkaup / Nettó - jan 2027",
@@ -1823,7 +1767,7 @@
       "price": 1437187.5,
       "start_date": "2027-01-03",
       "end_date": "2028-01-02",
-      "seen_count": 13
+      "seen_count": 14
     },
     {
       "campaign_name": "Samkaup / Nettó - jan 2027",
@@ -1831,7 +1775,7 @@
       "price": 958125,
       "start_date": "2027-01-03",
       "end_date": "2028-01-02",
-      "seen_count": 13
+      "seen_count": 14
     },
     {
       "campaign_name": "Sep-12 Kaldalón Hæðasmári",
@@ -1879,7 +1823,7 @@
       "price": 2372500,
       "start_date": "2026-10-01",
       "end_date": "2027-09-30",
-      "seen_count": 11
+      "seen_count": 10
     },
     {
       "campaign_name": "Snilldarvörur nóv og des.",
