@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:07:28.827Z",
+  "generated_at": "2026-12-07T22:28:17.729Z",
   "scope": {
     "report_start_date": "2026-12-07",
     "report_end_date": "2099-12-31",
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 387,
-    "unique_items": 231,
+    "items_seen": 391,
+    "unique_items": 235,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -210,6 +210,38 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Askja  - des 2026",
+      "line_item_name": "Askja - 10. des / 4x1",
+      "price": 26000,
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Askja  - des 2026",
+      "line_item_name": "Askja - 11. des / 4x1",
+      "price": 25311,
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Askja  - des 2026",
+      "line_item_name": "Askja - 12. des / 4x1",
+      "price": 26000,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Askja  - des 2026",
+      "line_item_name": "Askja - 9. des / 4x1",
+      "price": 26000,
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Bestun -Ali-Des",
       "line_item_name": "Bestun -Ali-Des",
       "price": 399000,
@@ -231,6 +263,22 @@
       "price": 154000,
       "start_date": "2026-10-28",
       "end_date": "2026-12-31",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Bestun 18-20 des",
+      "line_item_name": "Bestun",
+      "price": 428400,
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-20",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Bestun 18-20 des",
+      "line_item_name": "Grandi og litlatún",
+      "price": 13000,
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
       "seen_count": 1
     },
     {
@@ -764,17 +812,17 @@
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 97500,
+      "price": 68200,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-20",
+      "end_date": "2026-12-15",
       "seen_count": 1
     },
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 68200,
+      "price": 97500,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-15",
+      "end_date": "2026-12-20",
       "seen_count": 1
     },
     {
@@ -1223,22 +1271,6 @@
       "price": 736100,
       "start_date": "2026-12-01",
       "end_date": "2026-12-17",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Ms jan plan",
-      "line_item_name": "Ms jan",
-      "price": 154000,
-      "start_date": "2027-01-15",
-      "end_date": "2027-01-21",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Ms jan plan",
-      "line_item_name": "MS jan",
-      "price": 14000,
-      "start_date": "2027-01-22",
-      "end_date": "2027-01-22",
       "seen_count": 1
     },
     {
