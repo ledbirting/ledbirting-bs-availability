@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T23:53:43.924Z",
+  "generated_at": "2026-12-07T06:07:28.827Z",
   "scope": {
-    "report_start_date": "2026-12-06",
+    "report_start_date": "2026-12-07",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 392,
-    "unique_items": 237,
+    "items_seen": 387,
+    "unique_items": 231,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -167,7 +167,7 @@
       "price": 165000,
       "start_date": "2027-11-01",
       "end_date": "2027-11-30",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
@@ -239,7 +239,7 @@
       "price": 3335000,
       "start_date": "2026-03-01",
       "end_date": "2027-12-31",
-      "seen_count": 14
+      "seen_count": 13
     },
     {
       "campaign_name": "Bestun-vogue-des-Glerártorg",
@@ -327,14 +327,6 @@
       "price": 108000,
       "start_date": "2026-12-15",
       "end_date": "2026-12-23",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Birtingahúsið Wolt. 01-22 des.",
-      "line_item_name": "Birtingahúsið Wolt.01-07 des.",
-      "price": 208000,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-07",
       "seen_count": 1
     },
     {
@@ -523,14 +515,6 @@
     },
     {
       "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 6.des - Sun / 5x1",
-      "price": 32500,
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 8. des - Þri / 5x1",
       "price": 33500,
       "start_date": "2026-12-08",
@@ -543,14 +527,6 @@
       "price": 31000,
       "start_date": "2026-12-09",
       "end_date": "2026-12-09",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Boozt - Sept til des",
-      "line_item_name": "Boozt - Vika 49",
-      "price": 341600,
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-06",
       "seen_count": 1
     },
     {
@@ -788,17 +764,17 @@
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 68200,
+      "price": 97500,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-15",
+      "end_date": "2026-12-20",
       "seen_count": 1
     },
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 97500,
+      "price": 68200,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-20",
+      "end_date": "2026-12-15",
       "seen_count": 1
     },
     {
@@ -1067,14 +1043,6 @@
     },
     {
       "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 6. des / 5x1",
-      "price": 28500,
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
       "line_item_name": "IKEA - 7. des / 4x1",
       "price": 27000,
       "start_date": "2026-12-07",
@@ -1127,7 +1095,7 @@
       "price": 155000,
       "start_date": "2027-04-05",
       "end_date": "2027-04-09",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Kavita - 2027 árssamningur",
@@ -1207,14 +1175,6 @@
       "price": 2610000,
       "start_date": "2026-03-01",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Krónan 2 x faldar birtingar Grandi út árið 2025",
-      "line_item_name": "Krónan 2 x faldar birtingar Grandi út árið 2025",
-      "price": 15000,
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
       "seen_count": 1
     },
     {
@@ -1727,14 +1687,6 @@
       "price": 198000,
       "start_date": "2026-12-09",
       "end_date": "2026-12-22",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Skátarnir- Jólatré - 27 nóvember til 6 desember",
-      "line_item_name": "Skátarnir - Jólatré - Glerártorg",
-      "price": 65000,
-      "start_date": "2026-11-27",
-      "end_date": "2026-12-06",
       "seen_count": 1
     },
     {
