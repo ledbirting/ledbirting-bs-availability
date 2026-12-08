@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:45:56.744Z",
+  "generated_at": "2026-12-08T23:04:16.413Z",
   "scope": {
     "report_start_date": "2026-12-08",
     "report_end_date": "2099-12-31",
@@ -202,7 +202,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Askja  - des 2026",
+      "campaign_name": "Askja - Jólasýning á Akureyri - des 2026",
       "line_item_name": "Askja - 10. des / 4x1",
       "price": 26000,
       "start_date": "2026-12-10",
@@ -210,7 +210,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Askja  - des 2026",
+      "campaign_name": "Askja - Jólasýning á Akureyri - des 2026",
       "line_item_name": "Askja - 11. des / 4x1",
       "price": 25311,
       "start_date": "2026-12-11",
@@ -218,7 +218,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Askja  - des 2026",
+      "campaign_name": "Askja - Jólasýning á Akureyri - des 2026",
       "line_item_name": "Askja - 12. des / 4x1",
       "price": 26000,
       "start_date": "2026-12-12",
@@ -226,7 +226,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Askja  - des 2026",
+      "campaign_name": "Askja - Jólasýning á Akureyri - des 2026",
       "line_item_name": "Askja - 9. des / 4x1",
       "price": 26000,
       "start_date": "2026-12-09",
@@ -395,16 +395,8 @@
     },
     {
       "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "#  Bónus 10. des - Fim / 6x1",
-      "price": 36500,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 11. des - Fös / 5x1",
-      "price": 32000,
+      "price": 30000,
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
       "seen_count": 1
@@ -427,16 +419,8 @@
     },
     {
       "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 14. des - Mán / 5x1",
-      "price": 30000,
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 15. des - Þri / 12x1",
-      "price": 78500,
+      "price": 76500,
       "start_date": "2026-12-15",
       "end_date": "2026-12-15",
       "seen_count": 1
@@ -444,7 +428,7 @@
     {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 16. des - Mið / 12x1",
-      "price": 77500,
+      "price": 78000,
       "start_date": "2026-12-16",
       "end_date": "2026-12-16",
       "seen_count": 1
@@ -452,7 +436,7 @@
     {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 17. des - Fim / 12x1",
-      "price": 76000,
+      "price": 84500,
       "start_date": "2026-12-17",
       "end_date": "2026-12-17",
       "seen_count": 1
@@ -460,7 +444,7 @@
     {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 18. des - Fös / 12x1",
-      "price": 75500,
+      "price": 75000,
       "start_date": "2026-12-18",
       "end_date": "2026-12-18",
       "seen_count": 1
@@ -468,7 +452,7 @@
     {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 19. des - Lau / 11x1",
-      "price": 74000,
+      "price": 72500,
       "start_date": "2026-12-19",
       "end_date": "2026-12-19",
       "seen_count": 1
@@ -484,7 +468,7 @@
     {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 21. des - Mán / 12x1",
-      "price": 78500,
+      "price": 79000,
       "start_date": "2026-12-21",
       "end_date": "2026-12-21",
       "seen_count": 1
@@ -492,7 +476,7 @@
     {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 22. des - Þri / 12x1",
-      "price": 79000,
+      "price": 79500,
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "seen_count": 1
@@ -508,7 +492,7 @@
     {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 24. des - Fim / 12x1",
-      "price": 77000,
+      "price": 76500,
       "start_date": "2026-12-24",
       "end_date": "2026-12-24",
       "seen_count": 1
@@ -516,7 +500,7 @@
     {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 28. des - Mán / 12x1",
-      "price": 78000,
+      "price": 77000,
       "start_date": "2026-12-28",
       "end_date": "2026-12-28",
       "seen_count": 1
@@ -524,7 +508,7 @@
     {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 29. des - Þri / 13x1",
-      "price": 83000,
+      "price": 82500,
       "start_date": "2026-12-29",
       "end_date": "2026-12-29",
       "seen_count": 1
@@ -532,7 +516,7 @@
     {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 30. des - Fim / 13x1",
-      "price": 85000,
+      "price": 84500,
       "start_date": "2026-12-30",
       "end_date": "2026-12-30",
       "seen_count": 1
@@ -540,7 +524,7 @@
     {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 31. des - Sun / 13x1",
-      "price": 84000,
+      "price": 83500,
       "start_date": "2026-12-31",
       "end_date": "2026-12-31",
       "seen_count": 1
@@ -556,23 +540,15 @@
     {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 9. des - Mið / 5x1",
-      "price": 31000,
+      "price": 36500,
       "start_date": "2026-12-09",
       "end_date": "2026-12-09",
       "seen_count": 1
     },
     {
-      "campaign_name": "Borgarleikhúsið / Datera - des 2026",
-      "line_item_name": "Borgarleikhúsið / 10. des / 4x2 hólf",
-      "price": 49600,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Borgarleikhúsið / Datera - des 2026",
-      "line_item_name": "Borgarleikhúsið / 10. des / 8x1 hólf",
-      "price": 45250,
+      "campaign_name": "Borgarleikhúsið - Toi toi / Datera - des 2026",
+      "line_item_name": "Borgarleikhúsið - Toi toi / 10. des / 12x1 hólf",
+      "price": 73800,
       "start_date": "2026-12-10",
       "end_date": "2026-12-10",
       "seen_count": 1
@@ -1098,6 +1074,30 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "JMJ Akureyri.",
+      "line_item_name": "JMJ 10 des. 12/13/15/17/19/20/22 des. KA1-GLT1.",
+      "price": 91000,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-23",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "JMJ Akureyri.",
+      "line_item_name": "JMJ 10 des. 14/16/18/21/23 des. KA2-GLT2.",
+      "price": 65000,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-23",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "JMJ Akureyri.",
+      "line_item_name": "JMJ 10-11 des. KA1-GLT2",
+      "price": 26000,
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-11",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Kavita - 2027 árssamningur",
       "line_item_name": "Kavita - Ágúst",
       "price": 155000,
@@ -1284,7 +1284,7 @@
     {
       "campaign_name": "Nova des.",
       "line_item_name": "Nova . 08/10/12 des. AK2-HB2-SÆB-SFS-SMT-KAPLA2-VLV2",
-      "price": 148500,
+      "price": 164400,
       "start_date": "2026-12-08",
       "end_date": "2026-12-14",
       "seen_count": 1
@@ -1316,7 +1316,7 @@
     {
       "campaign_name": "Optical - 10. desember",
       "line_item_name": "Optical - 10. desember",
-      "price": 145100,
+      "price": 146100,
       "start_date": "2026-12-10",
       "end_date": "2026-12-10",
       "seen_count": 1
@@ -1540,7 +1540,7 @@
     {
       "campaign_name": "Reykjagarður des.",
       "line_item_name": "Reykjagarður des. 08-14",
-      "price": 231900,
+      "price": 239400,
       "start_date": "2026-12-08",
       "end_date": "2026-12-14",
       "seen_count": 1
