@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T22:28:17.729Z",
+  "generated_at": "2026-12-08T09:45:56.744Z",
   "scope": {
-    "report_start_date": "2026-12-07",
+    "report_start_date": "2026-12-08",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 391,
-    "unique_items": 235,
+    "items_seen": 384,
+    "unique_items": 226,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -87,14 +87,6 @@
       "price": 19000,
       "start_date": "2026-12-23",
       "end_date": "2026-12-23",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Apótekarinn - Heim í kvöld / Hér & Nú media - des  2026",
-      "line_item_name": "Apótekarinn - 7. des / 2x1",
-      "price": 15500,
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
       "seen_count": 1
     },
     {
@@ -319,14 +311,6 @@
       "price": 102000,
       "start_date": "2026-12-20",
       "end_date": "2026-12-22",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bestun/kjarnafæði des 2026",
-      "line_item_name": "Bestun/kjarnafæði des 2026",
-      "price": 52500,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-07",
       "seen_count": 1
     },
     {
@@ -643,14 +627,6 @@
     },
     {
       "campaign_name": "Coca Cola Nóv. og des.",
-      "line_item_name": "Coca Cola 02/04/07 des.",
-      "price": 96000,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-07",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Coca Cola Nóv. og des.",
       "line_item_name": "Coca Cola 10/12 des.",
       "price": 110600,
       "start_date": "2026-12-08",
@@ -775,7 +751,7 @@
       "price": 550200,
       "start_date": "2027-02-05",
       "end_date": "2027-02-18",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Gæludýr / Hvíta húsið -  des 2026",
@@ -1090,14 +1066,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 7. des / 4x1",
-      "price": 27000,
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Ilva lang tima AKU 1-GLE 2",
       "line_item_name": "Ilva lang tima AKU 1-GLE 2",
       "price": 0,
@@ -1159,7 +1127,7 @@
       "price": 155000,
       "start_date": "2027-07-05",
       "end_date": "2027-07-09",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Kavita - 2027 árssamningur",
@@ -1258,14 +1226,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Mars Media Payday. nóv og des.",
-      "line_item_name": "Mars Media Payday. des . BT-GLT1",
-      "price": 13000,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-09",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Minstur Mediacom Bjartur 1-17 des 2026",
       "line_item_name": "Mediacom Bjartur 1-17 des 2026",
       "price": 736100,
@@ -1307,14 +1267,6 @@
     },
     {
       "campaign_name": "Norðurflug / Datera - nóv 2026",
-      "line_item_name": "Norðurflug / Datera - 7. des / 6x1",
-      "price": 32000,
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Norðurflug / Datera - nóv 2026",
       "line_item_name": "Norðurflug / Datera - 9. des / 6x1",
       "price": 32000,
       "start_date": "2026-12-09",
@@ -1335,14 +1287,6 @@
       "price": 148500,
       "start_date": "2026-12-08",
       "end_date": "2026-12-14",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Nova des.",
-      "line_item_name": "Nova 02/04/07 des. BT-BH-EH1-GRI-GREN-KAPLA1-GB",
-      "price": 130500,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-07",
       "seen_count": 1
     },
     {
@@ -1595,14 +1539,6 @@
     },
     {
       "campaign_name": "Reykjagarður des.",
-      "line_item_name": "Reykjagarður des. 01-07",
-      "price": 217200,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-07",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Reykjagarður des.",
       "line_item_name": "Reykjagarður des. 08-14",
       "price": 231900,
       "start_date": "2026-12-08",
@@ -1847,14 +1783,6 @@
       "price": 286000,
       "start_date": "2026-08-01",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "VÍS / Datera Landsbyggðin - des '26",
-      "line_item_name": "VÍS Akureyri 1.12 til 7.12 / Sun, Mán, Mið /  AKU1, GLER2",
-      "price": 19500,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-07",
       "seen_count": 1
     },
     {
