@@ -191,12 +191,56 @@ const BLINK_FILL_MAX = 0.06;
 // Co-deployed with this page by fillrate.yml (public/fillrate-next30.json).
 const DATA_URL = new URL("fillrate-next30.json", location.href).href;
 
-// Screens hidden from the display grid (still present in source JSON).
-const HIDDEN_SCREENS = new Set([
-  "Vatnsendahvarf #1",
-  "Sæbraut - Sundaborg",
-  "Austurstræti",
-]);
+// Current screen list (id + display name). Only these screens are shown, in this order.
+// Keep in sync with the `screens` array in generate.mjs.
+const SCREENS = [
+  { id: 237870, name: "Akureyri #1" },
+  { id: 338148, name: "Akureyri #2" },
+  { id: 406591, name: "Borgartún" },
+  { id: 237865, name: "Breiðholt #1" },
+  { id: 237046, name: "Breiðholt #2" },
+  { id: 235464, name: "Egilshöll_#1" },
+  { id: 801862, name: "Egilshöll_#2" },
+  { id: 441742, name: "Einhella" },
+  { id: 456840, name: "Fjarðarhraun" },
+  { id: 321889, name: "Frumherji - Reykjanesbær" },
+  { id: 321888, name: "Frumherji - Selfoss" },
+  { id: 569050, name: "Glerártorg_#1" },
+  { id: 569051, name: "Glerártorg_#2" },
+  { id: 237871, name: "Grandi" },
+  { id: 820087, name: "Grensásvegur" },
+  { id: 237892, name: "Hæðasmári #1" },
+  { id: 331110, name: "Hæðasmári Standur - Portrait" },
+  { id: 527246, name: "Hafnartorg_#1 Inngangur" },
+  { id: 527245, name: "Hafnartorg #2 Lengja" },
+  { id: 527247, name: "Hafnartorg_#3 Greiðsluvél" },
+  { id: 527254, name: "Hafnartorg_#4 Kubbur" },
+  { id: 438452, name: "Hagasmári" },
+  { id: 235466, name: "Höfðabakki_#1" },
+  { id: 235465, name: "Höfðabakki_#2" },
+  { id: 598440, name: "Höfðatorg_#1 Inngangur" },
+  { id: 598441, name: "Höfðatorg_#2 Lengja" },
+  { id: 638560, name: "Höfðatorg #3" },
+  { id: 598442, name: "Höfðatorg_#4 Kubbur" },
+  { id: 235463, name: "Kaplakriki #1" },
+  { id: 237864, name: "Kaplakriki #2" },
+  { id: 319979, name: "Kaplakriki #3" },
+  { id: 408992, name: "Litlatún #1" },
+  { id: 480851, name: "Lyfjaval - Suðurfell" },
+  { id: 331111, name: "Lyfjaval - Vesturlandsvegur" },
+  { id: 820086, name: "Mosfellsbær" },
+  { id: 251695, name: "Njarðarbraut_Njarðarbraut 1" },
+  { id: 237872, name: "Njarðarbraut_Njarðarbraut 2" },
+  { id: 820085, name: "Sæbraut - Duggovogur_#1" },
+  { id: 820084, name: "Sæbraut - Duggovogur_#2" },
+  { id: 237868, name: "Selfoss #1" },
+  { id: 237869, name: "Selfoss #2" },
+  { id: 445022, name: "Smáratorg #1" },
+  { id: 445023, name: "Smáratorg #2" },
+  { id: 490445, name: "Vestmannaeyjar" },
+  { id: 235462, name: "Vesturlandsvegur #1" },
+  { id: 237863, name: "Vesturlandsvegur #2" }
+];
 
 // ====== COLOR GRADIENT ======
 const STOPS = [
@@ -273,16 +317,16 @@ async function getJSON(url){
 // ====== NORMALIZE ======
 function normalizeData(raw){
   if(raw && Array.isArray(raw.result)){
-    const dates=[], screens=[], map={}, seen=new Set();
+    const dates=[], map={};
+    const nameById=new Map(SCREENS.map(s=>[String(s.id), s.name]));
     for(const d of raw.result){
       const iso=toISO(d.date); if(!iso) continue; dates.push(iso);
       for(const r of d.rows||[]){
-        const name=r.du_name?.trim(); if(!name) continue;
-        if(!seen.has(name)){seen.add(name); screens.push(name);}
+        const name=nameById.get(String(r.id)); if(!name) continue; // not in current list
         map[name]??={}; map[name][iso]=+r.fill_rate;
       }
     }
-    return {dates,screens,map};
+    return {dates,screens:SCREENS.map(s=>s.name),map};
   }
   throw new Error("Unsupported JSON shape");
 }
@@ -353,7 +397,7 @@ async function buildFromJSON(){
   try{
     const raw=await getJSON(DATA_URL);
     const normalized=normalizeData(raw);
-    const visibleScreens=normalized.screens.filter(name => !HIDDEN_SCREENS.has(name));
+    const visibleScreens=normalized.screens;
     const dates=normalized.dates.slice(0,30);
     const daysOfWeek=dates.map(d=>new Date(d).getDay());
 
