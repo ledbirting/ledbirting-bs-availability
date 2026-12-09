@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T23:04:16.413Z",
+  "generated_at": "2026-12-09T09:34:32.393Z",
   "scope": {
-    "report_start_date": "2026-12-08",
+    "report_start_date": "2026-12-09",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 384,
-    "unique_items": 226,
+    "items_seen": 376,
+    "unique_items": 222,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -87,14 +87,6 @@
       "price": 19000,
       "start_date": "2026-12-23",
       "end_date": "2026-12-23",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Apótekarinn - Heim í kvöld / Hér & Nú media - des  2026",
-      "line_item_name": "Apótekarinn - 8. des / 2x1",
-      "price": 12500,
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
       "seen_count": 1
     },
     {
@@ -531,14 +523,6 @@
     },
     {
       "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 8. des - Þri / 5x1",
-      "price": 33500,
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 9. des - Mið / 5x1",
       "price": 36500,
       "start_date": "2026-12-09",
@@ -764,17 +748,17 @@
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 68200,
+      "price": 97500,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-15",
+      "end_date": "2026-12-20",
       "seen_count": 1
     },
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 97500,
+      "price": 68200,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-20",
+      "end_date": "2026-12-15",
       "seen_count": 1
     },
     {
@@ -871,14 +855,6 @@
       "price": 94725,
       "start_date": "2026-12-10",
       "end_date": "2026-12-10",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "HHÍ flokkahappdrætti  / HN - des 2026",
-      "line_item_name": "HHÍ flokkahappdrætti  / HN - 8. des 2026 / 19x1",
-      "price": 121300,
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
       "seen_count": 1
     },
     {
@@ -1331,14 +1307,6 @@
     },
     {
       "campaign_name": "Orkan - Desember - 2026",
-      "line_item_name": "Vika 49 - B",
-      "price": 182400,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-08",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Orkan - Desember - 2026",
       "line_item_name": "Vika 50- A",
       "price": 327250,
       "start_date": "2026-12-09",
@@ -1615,7 +1583,7 @@
       "price": 1245562.5,
       "start_date": "2027-01-03",
       "end_date": "2028-01-02",
-      "seen_count": 14
+      "seen_count": 13
     },
     {
       "campaign_name": "Samkaup / Nettó - jan 2027",
@@ -1623,7 +1591,7 @@
       "price": 1437187.5,
       "start_date": "2027-01-03",
       "end_date": "2028-01-02",
-      "seen_count": 14
+      "seen_count": 13
     },
     {
       "campaign_name": "Samkaup / Nettó - jan 2027",
@@ -1631,7 +1599,7 @@
       "price": 958125,
       "start_date": "2027-01-03",
       "end_date": "2028-01-02",
-      "seen_count": 14
+      "seen_count": 13
     },
     {
       "campaign_name": "Sep-12 Kaldalón Hæðasmári",
@@ -1663,7 +1631,7 @@
       "price": 78000,
       "start_date": "2026-12-27",
       "end_date": "2027-01-07",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Skógarböðin - Glerártorg - Árssamningur",
