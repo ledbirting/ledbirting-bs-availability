@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T09:34:32.393Z",
+  "generated_at": "2026-12-10T02:22:03.386Z",
   "scope": {
-    "report_start_date": "2026-12-09",
+    "report_start_date": "2026-12-10",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,7 +18,7 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 376,
+    "items_seen": 400,
     "unique_items": 222,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
@@ -218,14 +218,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Askja - Jólasýning á Akureyri - des 2026",
-      "line_item_name": "Askja - 9. des / 4x1",
-      "price": 26000,
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Bestun -Ali-Des",
       "line_item_name": "Bestun -Ali-Des",
       "price": 399000,
@@ -247,22 +239,6 @@
       "price": 154000,
       "start_date": "2026-10-28",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bestun 18-20 des",
-      "line_item_name": "Bestun",
-      "price": 428400,
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-20",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bestun 18-20 des",
-      "line_item_name": "Grandi og litlatún",
-      "price": 13000,
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
       "seen_count": 1
     },
     {
@@ -328,6 +304,22 @@
       "start_date": "2026-01-01",
       "end_date": "2026-12-31",
       "seen_count": 1
+    },
+    {
+      "campaign_name": "Birtingahúsið Nova. Glerártorg árssamningur.",
+      "line_item_name": "NOVA GLT1",
+      "price": 1352000,
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31",
+      "seen_count": 13
+    },
+    {
+      "campaign_name": "Birtingahúsið Nova. Glerártorg árssamningur.",
+      "line_item_name": "NOVA GLT2",
+      "price": 1020500,
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31",
+      "seen_count": 13
     },
     {
       "campaign_name": "Birtingahúsið SS. des.",
@@ -522,17 +514,9 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 9. des - Mið / 5x1",
-      "price": 36500,
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Borgarleikhúsið - Toi toi / Datera - des 2026",
       "line_item_name": "Borgarleikhúsið - Toi toi / 10. des / 12x1 hólf",
-      "price": 73800,
+      "price": 72800,
       "start_date": "2026-12-10",
       "end_date": "2026-12-10",
       "seen_count": 1
@@ -748,17 +732,17 @@
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 97500,
+      "price": 68200,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-20",
+      "end_date": "2026-12-15",
       "seen_count": 1
     },
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 68200,
+      "price": 97500,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-15",
+      "end_date": "2026-12-20",
       "seen_count": 1
     },
     {
@@ -858,27 +842,11 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "HHÍ flokkahappdrætti  / HN - des 2026",
-      "line_item_name": "HHÍ flokkahappdrætti  / HN - 9. des 2026 / 17x1",
-      "price": 110800,
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Hnýfill hugmynd að plani.",
       "line_item_name": "Hnýfill Akueryri 17/19-20/22-23 des. GLT1",
       "price": 19500,
       "start_date": "2026-12-17",
       "end_date": "2026-12-21",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Hnýfill hugmynd að plani.",
-      "line_item_name": "Hnýfill. 04/09 des. GLT2/GREn/KAPLA1/MOS/SFS/SMT.",
-      "price": 78000,
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-10",
       "seen_count": 1
     },
     {
@@ -1095,7 +1063,7 @@
       "price": 155000,
       "start_date": "2027-01-04",
       "end_date": "2027-01-08",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Kavita - 2027 árssamningur",
@@ -1111,7 +1079,7 @@
       "price": 155000,
       "start_date": "2027-06-07",
       "end_date": "2027-06-11",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Kavita - 2027 árssamningur",
@@ -1202,6 +1170,14 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Lýsi - jan 2027",
+      "line_item_name": "Lýsi / GRA - alla daga",
+      "price": 112500,
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-15",
+      "seen_count": 2
+    },
+    {
       "campaign_name": "Minstur Mediacom Bjartur 1-17 des 2026",
       "line_item_name": "Mediacom Bjartur 1-17 des 2026",
       "price": 736100,
@@ -1242,14 +1218,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Norðurflug / Datera - nóv 2026",
-      "line_item_name": "Norðurflug / Datera - 9. des / 6x1",
-      "price": 32000,
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "norðurorka",
       "line_item_name": "norðurorka",
       "price": 26000,
@@ -1260,7 +1228,7 @@
     {
       "campaign_name": "Nova des.",
       "line_item_name": "Nova . 08/10/12 des. AK2-HB2-SÆB-SFS-SMT-KAPLA2-VLV2",
-      "price": 164400,
+      "price": 204900,
       "start_date": "2026-12-08",
       "end_date": "2026-12-14",
       "seen_count": 1
@@ -1287,7 +1255,7 @@
       "price": 259200,
       "start_date": "2026-11-15",
       "end_date": "2027-01-09",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Optical - 10. desember",
@@ -1447,6 +1415,46 @@
       "price": 92000,
       "start_date": "2026-12-01",
       "end_date": "2026-12-23",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
+      "line_item_name": "Pipar. Landsbjörg Flugeldar.27 des. AK1/2-GLT1/2-GRI-KAPLA1-VLV1-KEV1-VMEY.",
+      "price": 84500,
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
+      "line_item_name": "Pipar. Landsbjörg Flugeldar.28 des. AK1/2-GLT1/2-GRI-KAPLA1/2-VLV1-KEV1/2-VMEY-SFS1/2-GB-HSMI",
+      "price": 99000,
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-28",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
+      "line_item_name": "Pipar. Landsbjörg Flugeldar.29 des. AK1/2-GLT1/2-GRI-KAPLA1/2-VLV1-KEV1/2-VMEY-SFS1/2-GB-HSMI",
+      "price": 110300,
+      "start_date": "2026-12-29",
+      "end_date": "2026-12-29",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
+      "line_item_name": "Pipar. Landsbjörg Flugeldar.30 des. AK1/2-GLT1/2-GRI-KAPLA1/2-VLV1-KEV1/2-VMEY-SFS1/2-GB-HSMI",
+      "price": 110300,
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
+      "line_item_name": "Pipar. Landsbjörg Flugeldar.31 des. AK1/2-GLT1/2-GRI-GREN-KAPLA1-VLV1-KEV1/2-VMEY.-SFS1/HSMI-GB",
+      "price": 100800,
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
       "seen_count": 1
     },
     {
@@ -1640,14 +1648,6 @@
       "start_date": "2026-10-01",
       "end_date": "2027-09-30",
       "seen_count": 10
-    },
-    {
-      "campaign_name": "Snilldarvörur nóv og des.",
-      "line_item_name": "Snilldarvörur 07/09 des. BH2-EH1-GRI.",
-      "price": 36000,
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-09",
-      "seen_count": 1
     },
     {
       "campaign_name": "Snilldarvörur nóv og des.",
