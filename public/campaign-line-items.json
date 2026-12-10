@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:22:03.386Z",
+  "generated_at": "2026-12-10T17:41:37.406Z",
   "scope": {
     "report_start_date": "2026-12-10",
     "report_end_date": "2099-12-31",
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 400,
-    "unique_items": 222,
+    "items_seen": 440,
+    "unique_items": 235,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -296,6 +296,22 @@
       "start_date": "2026-12-19",
       "end_date": "2026-12-23",
       "seen_count": 1
+    },
+    {
+      "campaign_name": "Birtingahúsið ELKO.  árssamningur Glerártorg.",
+      "line_item_name": "ELKO GLT1",
+      "price": 1352000,
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31",
+      "seen_count": 13
+    },
+    {
+      "campaign_name": "Birtingahúsið ELKO.  árssamningur Glerártorg.",
+      "line_item_name": "ELKO GLT2",
+      "price": 1020500,
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31",
+      "seen_count": 13
     },
     {
       "campaign_name": "Birtingahúsið Glerátorg ELKO.",
@@ -986,6 +1002,14 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Ilva -langtima Akureyri",
+      "line_item_name": "Ilva Langtima Akureyri",
+      "price": 351000,
+      "start_date": "2027-01-01",
+      "end_date": "2027-02-28",
+      "seen_count": 3
+    },
+    {
       "campaign_name": "Ilva lang tima AKU 1-GLE 2",
       "line_item_name": "Ilva lang tima AKU 1-GLE 2",
       "price": 0,
@@ -1018,28 +1042,20 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "JMJ Akureyri.",
-      "line_item_name": "JMJ 10 des. 12/13/15/17/19/20/22 des. KA1-GLT1.",
-      "price": 91000,
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-23",
+      "campaign_name": "Jysk 02-03 jan.",
+      "line_item_name": "Jysk 02-03 jan.",
+      "price": 158000,
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
       "seen_count": 1
     },
     {
-      "campaign_name": "JMJ Akureyri.",
-      "line_item_name": "JMJ 10 des. 14/16/18/21/23 des. KA2-GLT2.",
-      "price": 65000,
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-23",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "JMJ Akureyri.",
-      "line_item_name": "JMJ 10-11 des. KA1-GLT2",
-      "price": 26000,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-11",
-      "seen_count": 1
+      "campaign_name": "Jysk 02-03 jan.",
+      "line_item_name": "Jysk 04-12 jan.",
+      "price": 355500,
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-12",
+      "seen_count": 2
     },
     {
       "campaign_name": "Kavita - 2027 árssamningur",
@@ -1186,12 +1202,36 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Ms jan plan",
+      "line_item_name": "Ms jan",
+      "price": 154000,
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-21",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Ms jan plan",
+      "line_item_name": "MS jan",
+      "price": 14000,
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "N1 árssamingur Glerártorg.",
       "line_item_name": "N1 árssamingur Glerártorg.",
       "price": 2372500,
       "start_date": "2026-01-21",
       "end_date": "2027-01-20",
       "seen_count": 2
+    },
+    {
+      "campaign_name": "NOR11-Maggi Berg",
+      "line_item_name": "Maggi berg",
+      "price": 734800,
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-24",
+      "seen_count": 1
     },
     {
       "campaign_name": "Norðurflug / Datera - nóv 2026",
@@ -1554,6 +1594,14 @@
       "seen_count": 2
     },
     {
+      "campaign_name": "Saffran - Hátíðarkveðja",
+      "line_item_name": "Saffran",
+      "price": 136500,
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-23",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Sahara-Earth Lagoon -Desember",
       "line_item_name": "Sahara-Earth Lagoon -Desember",
       "price": 377000,
@@ -1687,6 +1735,62 @@
       "price": 34666.67,
       "start_date": "2026-12-31",
       "end_date": "2026-12-31",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Sykurverk - Hátíðarkveðja",
+      "line_item_name": "Akureyri og Glerártorg",
+      "price": 136500,
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-28",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Sýn jóladagskrá.",
+      "line_item_name": "Sýn 12/14 des.",
+      "price": 112000,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-18",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Sýn jóladagskrá.",
+      "line_item_name": "Sýn 16/20 des.",
+      "price": 122000,
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-20",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Sýn jóladagskrá.",
+      "line_item_name": "Sýn 18/22 des.",
+      "price": 111000,
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-22",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Sýn jóladagskrá.",
+      "line_item_name": "Sýn 23 des. Hafnartorg.",
+      "price": 10000,
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Sýn jóladagskrá.",
+      "line_item_name": "Sýn 27/29 des.",
+      "price": 90000,
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-29",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Sýn jóladagskrá.",
+      "line_item_name": "Sýn 30 des.",
+      "price": 78000,
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
       "seen_count": 1
     },
     {
