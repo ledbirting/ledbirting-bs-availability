@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T17:41:37.406Z",
+  "generated_at": "2026-12-11T08:52:03.408Z",
   "scope": {
-    "report_start_date": "2026-12-10",
+    "report_start_date": "2026-12-11",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 440,
-    "unique_items": 235,
+    "items_seen": 432,
+    "unique_items": 228,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -39,14 +39,6 @@
       "price": 3790500,
       "start_date": "2026-01-05",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Apótekarinn - Heim í kvöld / Hér & Nú media - des  2026",
-      "line_item_name": "Apótekarinn - 10. des / 3x1",
-      "price": 15500,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
       "seen_count": 1
     },
     {
@@ -191,14 +183,6 @@
       "price": 159500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-29",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Askja - Jólasýning á Akureyri - des 2026",
-      "line_item_name": "Askja - 10. des / 4x1",
-      "price": 26000,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
       "seen_count": 1
     },
     {
@@ -530,14 +514,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Borgarleikhúsið - Toi toi / Datera - des 2026",
-      "line_item_name": "Borgarleikhúsið - Toi toi / 10. des / 12x1 hólf",
-      "price": 72800,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "BY-Lovisa inneign",
       "line_item_name": "BY-Lovisa inneign 10-12 des.",
       "price": 149400,
@@ -748,17 +724,17 @@
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 68200,
+      "price": 97500,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-15",
+      "end_date": "2026-12-20",
       "seen_count": 1
     },
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 97500,
+      "price": 68200,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-20",
+      "end_date": "2026-12-15",
       "seen_count": 1
     },
     {
@@ -850,14 +826,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "HHÍ flokkahappdrætti  / HN - des 2026",
-      "line_item_name": "HHÍ flokkahappdrætti  / HN - 10. des 2026 til kl. 18 / 20x1",
-      "price": 94725,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Hnýfill hugmynd að plani.",
       "line_item_name": "Hnýfill Akueryri 17/19-20/22-23 des. GLT1",
       "price": 19500,
@@ -895,14 +863,6 @@
       "price": 527000,
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 10. des / 4x1",
-      "price": 23500,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
       "seen_count": 1
     },
     {
@@ -1071,7 +1031,7 @@
       "price": 155000,
       "start_date": "2027-04-05",
       "end_date": "2027-04-09",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Kavita - 2027 árssamningur",
@@ -1298,14 +1258,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Optical - 10. desember",
-      "line_item_name": "Optical - 10. desember",
-      "price": 146100,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Optical - Hafnartorg",
       "line_item_name": "Optical - Hafnartorg",
       "price": 4290000,
@@ -1383,14 +1335,6 @@
       "price": 21800,
       "start_date": "2026-12-17",
       "end_date": "2026-12-17",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
-      "line_item_name": "Penninn - Húsgögn / HN  - 10. des - Fimmtudagur / 4x1",
-      "price": 21800,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
       "seen_count": 1
     },
     {
