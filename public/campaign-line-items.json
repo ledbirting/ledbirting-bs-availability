@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T08:52:03.408Z",
+  "generated_at": "2026-12-12T02:07:52.656Z",
   "scope": {
-    "report_start_date": "2026-12-11",
+    "report_start_date": "2026-12-12",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 432,
-    "unique_items": 228,
+    "items_seen": 425,
+    "unique_items": 223,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -187,14 +187,6 @@
     },
     {
       "campaign_name": "Askja - Jólasýning á Akureyri - des 2026",
-      "line_item_name": "Askja - 11. des / 4x1",
-      "price": 25311,
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Askja - Jólasýning á Akureyri - des 2026",
       "line_item_name": "Askja - 12. des / 4x1",
       "price": 26000,
       "start_date": "2026-12-12",
@@ -208,6 +200,14 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "seen_count": 1
+    },
+    {
+      "campaign_name": "Bestun -Epli Tækifærispakki B",
+      "line_item_name": "Bestun -Epli Tækifærispakki",
+      "price": 546000,
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-17",
+      "seen_count": 2
     },
     {
       "campaign_name": "Bestun -icetranssport feb-des-2026",
@@ -379,14 +379,6 @@
     },
     {
       "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 11. des - Fös / 5x1",
-      "price": 30000,
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 12. des - Lau / 5x1",
       "price": 34000,
       "start_date": "2026-12-12",
@@ -518,8 +510,8 @@
       "line_item_name": "BY-Lovisa inneign 10-12 des.",
       "price": 149400,
       "start_date": "2026-12-10",
-      "end_date": "2026-12-30",
-      "seen_count": 2
+      "end_date": "2026-12-12",
+      "seen_count": 1
     },
     {
       "campaign_name": "BY-Lovisa inneign",
@@ -530,17 +522,17 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Carglass Akureyri 01-20 des.",
-      "line_item_name": "Carglass Akureyri 01-14 des.GLT1. KA 1 og 2  mánudaga og fimmtudaga.",
-      "price": 78000,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-14",
+      "campaign_name": "BY-Lovisa inneign",
+      "line_item_name": "BY-Lovisa inneign 28-30 des.",
+      "price": 149400,
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-30",
       "seen_count": 1
     },
     {
       "campaign_name": "Carglass Akureyri 01-20 des.",
-      "line_item_name": "Carglass Akureyri 01-14 des.GLT2-AK2 miðvikudaga og föstudaga.",
-      "price": 52000,
+      "line_item_name": "Carglass Akureyri 01-14 des.GLT1. KA 1 og 2  mánudaga og fimmtudaga.",
+      "price": 78000,
       "start_date": "2026-12-01",
       "end_date": "2026-12-14",
       "seen_count": 1
@@ -579,14 +571,6 @@
     },
     {
       "campaign_name": "Dominos. Des.",
-      "line_item_name": "Dominos. 11 des. BH1-GLT1-GRI-HB2-HÖFT-KAPLA1-SBD-SMT1-VLV1",
-      "price": 63050,
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Dominos. Des.",
       "line_item_name": "Dominos. 17 des. BH1-GLT1-EH1-HB2-HÖFT-KAPLA1-SBD-SMT1-VLV1-GB",
       "price": 58050,
       "start_date": "2026-12-17",
@@ -621,8 +605,8 @@
       "campaign_name": "Era sport - Tilboð",
       "line_item_name": "Era sport - 10-15 des",
       "price": 39000,
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-15",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-16",
       "seen_count": 1
     },
     {
@@ -1002,7 +986,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Jysk 02-03 jan.",
+      "campaign_name": "Jysk 02-12 jan.",
       "line_item_name": "Jysk 02-03 jan.",
       "price": 158000,
       "start_date": "2027-01-02",
@@ -1010,9 +994,9 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Jysk 02-03 jan.",
+      "campaign_name": "Jysk 02-12 jan.",
       "line_item_name": "Jysk 04-12 jan.",
-      "price": 355500,
+      "price": 136000,
       "start_date": "2027-01-04",
       "end_date": "2027-01-12",
       "seen_count": 2
@@ -1047,7 +1031,7 @@
       "price": 155000,
       "start_date": "2027-07-05",
       "end_date": "2027-07-09",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Kavita - 2027 árssamningur",
@@ -1146,14 +1130,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Lýsi - jan 2027",
-      "line_item_name": "Lýsi / GRA - alla daga",
-      "price": 112500,
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-15",
-      "seen_count": 2
-    },
-    {
       "campaign_name": "Minstur Mediacom Bjartur 1-17 des 2026",
       "line_item_name": "Mediacom Bjartur 1-17 des 2026",
       "price": 736100,
@@ -1184,6 +1160,22 @@
       "start_date": "2026-01-21",
       "end_date": "2027-01-20",
       "seen_count": 2
+    },
+    {
+      "campaign_name": "Nói Siríus - Nóa Kropp yfir hátíðarnar / Digido - des 2026",
+      "line_item_name": "Nói Siríus - Konfekt / Digido / 28. til 30. des / AKU1, AKU2, GLER1, GLER2",
+      "price": 78000,
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-30",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Nói Siríus - Nóa Kropp yfir hátíðarnar / Digido - des 2026",
+      "line_item_name": "Nói Siríus - Konfekt / Digido / 28. til 30. des / GRA",
+      "price": 33075,
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-30",
+      "seen_count": 1
     },
     {
       "campaign_name": "NOR11-Maggi Berg",
@@ -1298,14 +1290,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Partybúðin 1-23 des",
-      "line_item_name": "Partybúðin 6-12. des",
-      "price": 108000,
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-12",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Partybúðin 27-31. des",
       "line_item_name": "Partybúðin 27-31. des",
       "price": 354000,
@@ -1331,26 +1315,18 @@
     },
     {
       "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
-      "line_item_name": "_Penninn - Húsgögn / HN  - 17. des - Fimmtudagur / 4x1",
-      "price": 21800,
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
-      "line_item_name": "Penninn - Húsgögn / HN  - 11. des - Föstudagur / 5x1",
-      "price": 26800,
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
       "line_item_name": "Penninn - Húsgögn / HN  - 12. des - Laugardagur / 4x1",
       "price": 21800,
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
+      "line_item_name": "Penninn - Húsgögn / HN  - 17. des - Fimmtudagur / 4x1",
+      "price": 21800,
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
       "seen_count": 1
     },
     {
@@ -1476,7 +1452,7 @@
     {
       "campaign_name": "Ratsjá/66nord/Akureyri",
       "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 409500,
+      "price": 71500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
       "seen_count": 1
@@ -1484,7 +1460,7 @@
     {
       "campaign_name": "Ratsjá/66nord/Akureyri",
       "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 71500,
+      "price": 409500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
       "seen_count": 1
@@ -1610,14 +1586,6 @@
       "seen_count": 18
     },
     {
-      "campaign_name": "Sérefni (okt , nóv og des)",
-      "line_item_name": "Sérefni (30 nóv til 11 des)",
-      "price": 78000,
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-11",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Silkisvefn - nóv og des",
       "line_item_name": "Silkisvefn - 9-22Des - Mán, Mið, Föst - 5 skjáir",
       "price": 198000,
@@ -1687,14 +1655,6 @@
       "price": 136500,
       "start_date": "2026-12-22",
       "end_date": "2026-12-28",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Sýn jóladagskrá.",
-      "line_item_name": "Sýn 12/14 des.",
-      "price": 112000,
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-18",
       "seen_count": 1
     },
     {
