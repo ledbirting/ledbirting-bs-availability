@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:29:17.815Z",
+  "generated_at": "2026-12-14T18:29:25.209Z",
   "scope": {
     "report_start_date": "2026-12-14",
     "report_end_date": "2099-12-31",
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 409,
-    "unique_items": 209,
+    "items_seen": 412,
+    "unique_items": 211,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -168,6 +168,14 @@
       "start_date": "2026-11-01",
       "end_date": "2026-12-31",
       "seen_count": 1
+    },
+    {
+      "campaign_name": "Artasan - Heiða - Enzymedica - Hæðasmári",
+      "line_item_name": "Hæðasmári",
+      "price": 269500,
+      "start_date": "2026-12-14",
+      "end_date": "2027-01-31",
+      "seen_count": 2
     },
     {
       "campaign_name": "Artasan - panodil - gunnar - Hæðasmári (partur af apótekspakka)",
@@ -355,9 +363,9 @@
     },
     {
       "campaign_name": "Björgunarsveitin - 15. des - 31. des GRANDI",
-      "line_item_name": "Björgunarsveitin - 15. des - 31. des GRANDI",
-      "price": 127500,
-      "start_date": "2026-12-15",
+      "line_item_name": "Björgunarsveitin - 20. des - 31. des GRANDI",
+      "price": 90000,
+      "start_date": "2026-12-20",
       "end_date": "2026-12-31",
       "seen_count": 1
     },
@@ -652,17 +660,17 @@
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 68200,
+      "price": 97500,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-15",
+      "end_date": "2026-12-20",
       "seen_count": 1
     },
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 97500,
+      "price": 68200,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-20",
+      "end_date": "2026-12-15",
       "seen_count": 1
     },
     {
@@ -743,6 +751,14 @@
       "price": 30000,
       "start_date": "2026-12-17",
       "end_date": "2026-12-19",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Hnýfill",
+      "line_item_name": "Hnýfill",
+      "price": 234000,
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-23",
       "seen_count": 1
     },
     {
@@ -1348,7 +1364,7 @@
     {
       "campaign_name": "Ratsjá/66nord/Akureyri",
       "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 71500,
+      "price": 409500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
       "seen_count": 1
@@ -1356,7 +1372,7 @@
     {
       "campaign_name": "Ratsjá/66nord/Akureyri",
       "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 409500,
+      "price": 71500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
       "seen_count": 1
