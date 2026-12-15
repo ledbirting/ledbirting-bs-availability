@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T18:29:25.209Z",
+  "generated_at": "2026-12-15T15:14:24.755Z",
   "scope": {
-    "report_start_date": "2026-12-14",
+    "report_start_date": "2026-12-15",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 412,
-    "unique_items": 211,
+    "items_seen": 428,
+    "unique_items": 214,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -39,14 +39,6 @@
       "price": 3790500,
       "start_date": "2026-01-05",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Apótekarinn - Heim í kvöld / Hér & Nú media - des  2026",
-      "line_item_name": "Apótekarinn - 14. des / 3x1",
-      "price": 21500,
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
       "seen_count": 1
     },
     {
@@ -194,6 +186,38 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "ASÍ tilboð í biritngar 23-26 des.",
+      "line_item_name": "ASÍ 23 des. SFS1-AK1-GLT1-GRENS-KAPLA1-VEMEY.",
+      "price": 44000,
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "ASÍ tilboð í biritngar 23-26 des.",
+      "line_item_name": "ASÍ 24 des. AK2-GRI-KAPLA2-KEV1-SFS2",
+      "price": 34000,
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "ASÍ tilboð í biritngar 23-26 des.",
+      "line_item_name": "ASÍ 25 des. EH1-GLT2-GB-KEV2-SFS2-VMEY.",
+      "price": 35000,
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "ASÍ tilboð í biritngar 23-26 des.",
+      "line_item_name": "ASÍ 26 des. AK1-GLT1-KAPLA1-MOSS-KEV2-SFS2-VLV1",
+      "price": 45500,
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Bestun -Ali-Des",
       "line_item_name": "Bestun -Ali-Des",
       "price": 399000,
@@ -323,14 +347,6 @@
     },
     {
       "campaign_name": "Birtingahúsið SS. des.",
-      "line_item_name": "Birtingahúsið SS. 11/14 des. FJK-GLT1-GRI-KAPLA2-KEV-SFS2-SMT1-VLV2-BT-BH2-GB",
-      "price": 118000,
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-14",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Birtingahúsið SS. des.",
       "line_item_name": "Birtingahúsið SS. 15/17/22 des. FJH-GLT2-KEV2-GB-SMT-KAPLA2",
       "price": 108000,
       "start_date": "2026-12-15",
@@ -343,14 +359,6 @@
       "price": 75000,
       "start_date": "2026-12-01",
       "end_date": "2026-12-22",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Birtingahúsið Wolt. 01-22 des.",
-      "line_item_name": "Birtingahúsið Wolt.08-14 des.",
-      "price": 177150,
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-14",
       "seen_count": 1
     },
     {
@@ -495,14 +503,6 @@
       "price": 149400,
       "start_date": "2026-12-28",
       "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Carglass Akureyri 01-20 des.",
-      "line_item_name": "Carglass Akureyri 01-14 des.GLT1. KA 1 og 2  mánudaga og fimmtudaga.",
-      "price": 78000,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-14",
       "seen_count": 1
     },
     {
@@ -660,17 +660,17 @@
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 97500,
+      "price": 68200,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-20",
+      "end_date": "2026-12-15",
       "seen_count": 1
     },
     {
       "campaign_name": "Gauti",
       "line_item_name": "Gauti",
-      "price": 68200,
+      "price": 97500,
       "start_date": "2026-12-03",
-      "end_date": "2026-12-15",
+      "end_date": "2026-12-20",
       "seen_count": 1
     },
     {
@@ -719,14 +719,6 @@
       "price": 240000,
       "start_date": "2026-11-30",
       "end_date": "2026-12-23",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Hagakup Akueyri des.",
-      "line_item_name": "Hagkaup Akueyri des. GLT1 mánudaga og fimmtudaga.",
-      "price": 26000,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-15",
       "seen_count": 1
     },
     {
@@ -799,14 +791,6 @@
       "price": 527000,
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 14. des / 4x1",
-      "price": 26000,
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
       "seen_count": 1
     },
     {
@@ -915,14 +899,6 @@
     },
     {
       "campaign_name": "Íslandshótel - Gjafabréf og Spa / Datera - des 2026",
-      "line_item_name": "Íslandshótel - Gjafabréf og Spa / 7. til 15. des /  (Mán, Fim) / GRA",
-      "price": 22500,
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-15",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Íslandshótel - Gjafabréf og Spa / Datera - des 2026",
       "line_item_name": "Íslandshótel - Gjafabréf og Spa / 7. til 15. des / (Þri) / HÖF2",
       "price": 10000,
       "start_date": "2026-12-07",
@@ -1026,6 +1002,14 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Kram/spar des tillaga",
+      "line_item_name": "spar Hafnartorg",
+      "price": 12500,
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-31",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Krónan 2 x faldar birtingar Grandi út árið 2025",
       "line_item_name": "Krónan 2 x faldar birtingar Grandi út árið 2025",
       "price": 2610000,
@@ -1066,6 +1050,30 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Lottó 55M - Getspá  / Ennemm - 18. til 19. des 2026",
+      "line_item_name": "Lottó 55M - Getspá  / Ennemm - 18. des",
+      "price": 77625,
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Lottó 55M - Getspá  / Ennemm - 18. til 19. des 2026",
+      "line_item_name": "Lottó 55M - Getspá  / Ennemm - 19. des til kl. 18",
+      "price": 102225,
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Lýsi - jan 2027",
+      "line_item_name": "Lýsi / GRA - alla daga",
+      "price": 112500,
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-15",
+      "seen_count": 2
+    },
+    {
       "campaign_name": "Minstur Mediacom Bjartur 1-17 des 2026",
       "line_item_name": "Mediacom Bjartur 1-17 des 2026",
       "price": 736100,
@@ -1098,6 +1106,14 @@
       "seen_count": 2
     },
     {
+      "campaign_name": "New Proposal-12/15/2026, 11:44:18 AM",
+      "line_item_name": "Maggi berg",
+      "price": 2236000,
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31",
+      "seen_count": 13
+    },
+    {
       "campaign_name": "Nói Siríus - Nóa Kropp yfir hátíðarnar / Digido - des 2026",
       "line_item_name": "Nói Siríus - Konfekt / Digido / 28. til 30. des / AKU1, AKU2, GLER1, GLER2",
       "price": 78000,
@@ -1119,14 +1135,6 @@
       "price": 734800,
       "start_date": "2026-12-14",
       "end_date": "2026-12-24",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Norðurflug / Datera - nóv 2026",
-      "line_item_name": "Norðurflug / Datera - 14. des / 6x1",
-      "price": 34500,
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
       "seen_count": 1
     },
     {
@@ -1514,6 +1522,22 @@
       "seen_count": 10
     },
     {
+      "campaign_name": "Sky Lagoon / Datera - desember 2026",
+      "line_item_name": "Sky Lagoon / 17. til 24. des / Hafnartorg 1 (1 og ¼ hólf alla daga)",
+      "price": 20160,
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-24",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Sky Lagoon / Datera - desember 2026",
+      "line_item_name": "Sky Lagoon / 25. til 31. des / Hafnartorg 1 (alla daga)",
+      "price": 17500,
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-31",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Snilldarvörur nóv og des.",
       "line_item_name": "Snilldarvörur 15/17 des. HSMI-KAPLA1-GB.",
       "price": 38600,
@@ -1567,6 +1591,14 @@
       "price": 122000,
       "start_date": "2026-12-16",
       "end_date": "2026-12-20",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Sýn jóladagskrá.",
+      "line_item_name": "Sýn 17/19 des.",
+      "price": 126000,
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-19",
       "seen_count": 1
     },
     {
@@ -1679,14 +1711,6 @@
       "price": 39000,
       "start_date": "2026-12-22",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "VÍS / Datera Landsbyggðin - des '26",
-      "line_item_name": "VÍS Akureyri 8.12 til 14.12 / Mán, Mið, Fös / AKU2, GLER1",
-      "price": 19500,
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-14",
       "seen_count": 1
     },
     {
