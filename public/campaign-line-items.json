@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:21:34.409Z",
+  "generated_at": "2026-12-16T19:16:16.770Z",
   "scope": {
     "report_start_date": "2026-12-16",
     "report_end_date": "2099-12-31",
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 420,
-    "unique_items": 206,
+    "items_seen": 429,
+    "unique_items": 214,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -282,6 +282,54 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Bestun/kjarnafæði jan 2027",
+      "line_item_name": "Bestun Kjarnafæði jan 2027",
+      "price": 67500,
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-15",
+      "seen_count": 2
+    },
+    {
+      "campaign_name": "Bestun/kjarnafæði jan 2027",
+      "line_item_name": "Bestun/kjarnafæði jan 2027",
+      "price": 45000,
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-06",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Bestun/kjarnafæði jan 2027",
+      "line_item_name": "Bestun/kjarnafæði jan 2027",
+      "price": 30000,
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-19",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Bestun/kjarnafæði jan 2027",
+      "line_item_name": "Bestun/kjarnafæði jan 2027",
+      "price": 37500,
+      "start_date": "2027-01-20",
+      "end_date": "2027-01-24",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Bílalindin.",
+      "line_item_name": "Bílalindin. 17-22 des.",
+      "price": 118800,
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-22",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Bílalindin.",
+      "line_item_name": "Bílalindin. 27-30 des.",
+      "price": 79200,
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-30",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Birtingahúsið ELKO.  árssamningur Glerártorg.",
       "line_item_name": "ELKO GLT1",
       "price": 1352000,
@@ -359,6 +407,22 @@
       "price": 90000,
       "start_date": "2026-12-20",
       "end_date": "2026-12-31",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Bókaveitan. Tilboð",
+      "line_item_name": "25/30 des. GLT1-GRENS-KAPLA2-GB-VLV1",
+      "price": 66000,
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-30",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Bókaveitan. Tilboð",
+      "line_item_name": "28 des. BT-GRI-HÆÐST-KAPLA1-SÆBR-SELF.",
+      "price": 43500,
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-28",
       "seen_count": 1
     },
     {
@@ -1308,7 +1372,7 @@
     {
       "campaign_name": "Ratsjá/66nord/Akureyri",
       "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 409500,
+      "price": 71500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
       "seen_count": 1
@@ -1316,7 +1380,7 @@
     {
       "campaign_name": "Ratsjá/66nord/Akureyri",
       "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 71500,
+      "price": 409500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
       "seen_count": 1
