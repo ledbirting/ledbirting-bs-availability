@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T19:16:16.770Z",
+  "generated_at": "2026-12-17T01:42:13.047Z",
   "scope": {
-    "report_start_date": "2026-12-16",
+    "report_start_date": "2026-12-17",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 429,
-    "unique_items": 214,
+    "items_seen": 421,
+    "unique_items": 209,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -287,7 +287,7 @@
       "price": 67500,
       "start_date": "2027-01-07",
       "end_date": "2027-01-15",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Bestun/kjarnafæði jan 2027",
@@ -423,14 +423,6 @@
       "price": 43500,
       "start_date": "2026-12-28",
       "end_date": "2026-12-28",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 16. des - Mið / 12x1",
-      "price": 78000,
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
       "seen_count": 1
     },
     {
@@ -592,14 +584,6 @@
       "start_date": "2026-03-01",
       "end_date": "2027-02-28",
       "seen_count": 3
-    },
-    {
-      "campaign_name": "Era sport - Tilboð",
-      "line_item_name": "Era sport - 10-15 des",
-      "price": 39000,
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-16",
-      "seen_count": 1
     },
     {
       "campaign_name": "Eyesland (samningur) - mars '26 til feb '27",
@@ -787,14 +771,6 @@
     },
     {
       "campaign_name": "Hnýfill hugmynd að plani.",
-      "line_item_name": "Hnýfill. 12/16 des.  AK1-EH1-GREN-HB1-GB-KEV-VLV1-KAPLA1",
-      "price": 97000,
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-17",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Hnýfill hugmynd að plani.",
       "line_item_name": "Hnýfill. 18/21 des.  BH-FJH-KAPLA3-HÆÐAS-VLV1-SÆB-SMT1-SFS1",
       "price": 113000,
       "start_date": "2026-12-18",
@@ -815,14 +791,6 @@
       "price": 527000,
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 16. des / 4x1",
-      "price": 24000,
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
       "seen_count": 1
     },
     {
@@ -935,7 +903,7 @@
       "price": 155000,
       "start_date": "2027-08-09",
       "end_date": "2027-08-13",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Kavita - 2027 árssamningur",
@@ -976,14 +944,6 @@
       "start_date": "2027-11-08",
       "end_date": "2027-11-12",
       "seen_count": 2
-    },
-    {
-      "campaign_name": "Kjötkompaní nóv og des.",
-      "line_item_name": "Kjötkompaní Grandi  01- 16 des. miðvikudagar.",
-      "price": 22500,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-19",
-      "seen_count": 1
     },
     {
       "campaign_name": "Kjötkompaní nóv og des.",
@@ -1079,7 +1039,7 @@
       "price": 112500,
       "start_date": "2027-01-01",
       "end_date": "2027-01-15",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Minstur Mediacom Bjartur 1-17 des 2026",
@@ -1095,7 +1055,7 @@
       "price": 154000,
       "start_date": "2027-01-15",
       "end_date": "2027-01-21",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Ms jan plan",
@@ -1423,7 +1383,7 @@
       "price": 91000,
       "start_date": "2027-02-01",
       "end_date": "2027-02-14",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Saffran - Hátíðarkveðja",
