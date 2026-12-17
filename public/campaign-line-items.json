@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:14:22.114Z",
+  "generated_at": "2026-12-17T17:37:59.110Z",
   "scope": {
     "report_start_date": "2026-12-17",
     "report_end_date": "2099-12-31",
@@ -19,7 +19,7 @@
   "stats": {
     "api_calls": 96,
     "items_seen": 421,
-    "unique_items": 209,
+    "unique_items": 208,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -32,6 +32,14 @@
       "start_date": "2026-01-22",
       "end_date": "2027-01-22",
       "seen_count": 2
+    },
+    {
+      "campaign_name": "A4 / Datera - Langtímasamningur 2027 (frh. á samningi)",
+      "line_item_name": "A4 / Glerártorg 1 - frh á samningi",
+      "price": 2372500,
+      "start_date": "2027-01-23",
+      "end_date": "2028-01-22",
+      "seen_count": 13
     },
     {
       "campaign_name": "Alvogen - samningur / jan til des 2026",
@@ -175,38 +183,6 @@
       "price": 159500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-29",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "ASÍ tilboð í biritngar 23-26 des.",
-      "line_item_name": "ASÍ 23 des. SFS1-AK1-GLT1-GRENS-KAPLA1-VEMEY.",
-      "price": 44000,
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "ASÍ tilboð í biritngar 23-26 des.",
-      "line_item_name": "ASÍ 24 des. AK2-GRI-KAPLA2-KEV1-SFS2",
-      "price": 34000,
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "ASÍ tilboð í biritngar 23-26 des.",
-      "line_item_name": "ASÍ 25 des. EH1-GLT2-GB-KEV2-SFS2-VMEY.",
-      "price": 35000,
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "ASÍ tilboð í biritngar 23-26 des.",
-      "line_item_name": "ASÍ 26 des. AK1-GLT1-KAPLA1-MOSS-KEV2-SFS2-VLV1",
-      "price": 45500,
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
       "seen_count": 1
     },
     {
@@ -650,6 +626,22 @@
       "seen_count": 2
     },
     {
+      "campaign_name": "FVSA Jólakveðja.",
+      "line_item_name": "FVSA Jólakveðja. KA1. GLT1",
+      "price": 52000,
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-26",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "FVSA Jólakveðja.",
+      "line_item_name": "FVSA Jólakveðja. KA2. GLT2",
+      "price": 39000,
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-26",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Gæludýr / Hvíta húsið -  des 2026",
       "line_item_name": "Gæludýr / 1. til 23. des / Mið, Fös, Lau / GLER1",
       "price": 71500,
@@ -744,6 +736,14 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-23",
       "seen_count": 1
+    },
+    {
+      "campaign_name": "Háskóli Íslands Endurmenntun.",
+      "line_item_name": "Endurmenntun HANAT 2 og . Hagasmári. GRENS",
+      "price": 228200,
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-17",
+      "seen_count": 2
     },
     {
       "campaign_name": "Heiðmörk - Jólamarkaður og Jólatrjáasala - des 2026",
@@ -1034,14 +1034,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Lýsi - jan 2027",
-      "line_item_name": "Lýsi / GRA - alla daga",
-      "price": 112500,
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-15",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Minstur Mediacom Bjartur 1-17 des 2026",
       "line_item_name": "Mediacom Bjartur 1-17 des 2026",
       "price": 736100,
@@ -1072,14 +1064,6 @@
       "start_date": "2026-01-21",
       "end_date": "2027-01-20",
       "seen_count": 2
-    },
-    {
-      "campaign_name": "New Proposal-12/15/2026, 11:44:18 AM",
-      "line_item_name": "Maggi berg",
-      "price": 2236000,
-      "start_date": "2027-01-01",
-      "end_date": "2027-12-31",
-      "seen_count": 13
     },
     {
       "campaign_name": "Nói Siríus - Nóa Kropp yfir hátíðarnar / Digido - des 2026",
@@ -1351,6 +1335,14 @@
       "price": 272000,
       "start_date": "2026-12-13",
       "end_date": "2026-12-31",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Reykhúsið reykhólar - Hátíðarkveðja",
+      "line_item_name": "Hátíðarkveðja",
+      "price": 282000,
+      "start_date": "2026-12-18",
+      "end_date": "2027-01-01",
       "seen_count": 1
     },
     {
