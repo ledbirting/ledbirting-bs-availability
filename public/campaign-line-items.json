@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:57:43.848Z",
+  "generated_at": "2026-12-18T17:30:27.720Z",
   "scope": {
     "report_start_date": "2026-12-18",
     "report_end_date": "2099-12-31",
@@ -19,7 +19,7 @@
   "stats": {
     "api_calls": 96,
     "items_seen": 411,
-    "unique_items": 198,
+    "unique_items": 197,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -151,6 +151,14 @@
       "price": 165000,
       "start_date": "2027-09-01",
       "end_date": "2027-09-30",
+      "seen_count": 2
+    },
+    {
+      "campaign_name": "Artasan - Heiða - Better you - Tækifærispakki (7-20 jan)",
+      "line_item_name": "Artasan",
+      "price": 550200,
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-20",
       "seen_count": 2
     },
     {
@@ -367,22 +375,6 @@
       "price": 90000,
       "start_date": "2026-12-20",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bókaveitan. Tilboð",
-      "line_item_name": "25/30 des. GLT1-GRENS-KAPLA2-GB-VLV1",
-      "price": 66000,
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bókaveitan. Tilboð",
-      "line_item_name": "28 des. BT-GRI-HÆÐST-KAPLA1-SÆBR-SELF.",
-      "price": 43500,
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
       "seen_count": 1
     },
     {
