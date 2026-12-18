@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:53:27.721Z",
+  "generated_at": "2026-12-18T11:57:43.848Z",
   "scope": {
     "report_start_date": "2026-12-18",
     "report_end_date": "2099-12-31",
@@ -182,7 +182,7 @@
       "line_item_name": "Artasan - Hæðasmári - Sóley (des) Digest",
       "price": 159500,
       "start_date": "2026-12-01",
-      "end_date": "2026-12-29",
+      "end_date": "2026-12-31",
       "seen_count": 1
     },
     {
@@ -287,22 +287,6 @@
       "price": 37500,
       "start_date": "2027-01-20",
       "end_date": "2027-01-24",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bílalindin.",
-      "line_item_name": "Bílalindin. 17-22 des.",
-      "price": 118800,
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-22",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bílalindin.",
-      "line_item_name": "Bílalindin. 27-30 des.",
-      "price": 79200,
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-30",
       "seen_count": 1
     },
     {
@@ -1599,6 +1583,22 @@
       "price": 170500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "ZARA útsala - des plan 2026",
+      "line_item_name": "Zara - Hæðarsmári Portrait og Smáratorg (alla daga)",
+      "price": 126000,
+      "start_date": "2026-12-27",
+      "end_date": "2027-01-09",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "ZARA útsala - des plan 2026",
+      "line_item_name": "Zara - Hagasmári (sun, þri, mið, fös, lau)",
+      "price": 58000,
+      "start_date": "2026-12-27",
+      "end_date": "2027-01-09",
       "seen_count": 1
     },
     {
