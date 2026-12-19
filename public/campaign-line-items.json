@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T21:34:20.131Z",
+  "generated_at": "2026-12-19T03:49:19.471Z",
   "scope": {
-    "report_start_date": "2026-12-18",
+    "report_start_date": "2026-12-19",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 411,
-    "unique_items": 197,
+    "items_seen": 400,
+    "unique_items": 189,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -207,7 +207,7 @@
       "price": 546000,
       "start_date": "2027-01-04",
       "end_date": "2027-01-17",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Bestun -icetranssport feb-des-2026",
@@ -375,14 +375,6 @@
       "price": 90000,
       "start_date": "2026-12-20",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 18. des - Fös / 12x1",
-      "price": 75000,
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
       "seen_count": 1
     },
     {
@@ -626,14 +618,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Gauti",
-      "line_item_name": "Gauti",
-      "price": 97500,
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-20",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "GER samningur.",
       "line_item_name": "GER samningur. des 01-18 des.. KA2 og GLT2 laugardagar.",
       "price": 39000,
@@ -647,14 +631,6 @@
       "price": 26000,
       "start_date": "2026-12-20",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "GER samningur.",
-      "line_item_name": "samningur. .01- 18 des. KA1 og GLT1 föstudagar",
-      "price": 39000,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-19",
       "seen_count": 1
     },
     {
@@ -695,7 +671,7 @@
       "price": 228200,
       "start_date": "2027-01-04",
       "end_date": "2027-01-17",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Heiðmörk - Jólamarkaður og Jólatrjáasala - des 2026",
@@ -743,14 +719,6 @@
       "price": 527000,
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 18. des / 5x1",
-      "price": 32500,
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
       "seen_count": 1
     },
     {
@@ -955,14 +923,6 @@
     },
     {
       "campaign_name": "Lottó 55M - Getspá  / Ennemm - 18. til 19. des 2026",
-      "line_item_name": "Lottó 55M - Getspá  / Ennemm - 18. des",
-      "price": 77625,
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Lottó 55M - Getspá  / Ennemm - 18. til 19. des 2026",
       "line_item_name": "Lottó 55M - Getspá  / Ennemm - 19. des til kl. 18",
       "price": 102225,
       "start_date": "2026-12-19",
@@ -1055,7 +1015,7 @@
       "price": 4290000,
       "start_date": "2026-07-13",
       "end_date": "2027-09-14",
-      "seen_count": 10
+      "seen_count": 9
     },
     {
       "campaign_name": "Orkan - Desember - 2026",
@@ -1074,14 +1034,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Partybúðin 1-23 des",
-      "line_item_name": "Partybúðin 13-19. des",
-      "price": 73500,
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-19",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Partybúðin 27-31. des",
       "line_item_name": "Partybúðin 27-31. des",
       "price": 354000,
@@ -1090,27 +1042,11 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Partyland 1-23. des",
-      "line_item_name": "Partyland 1-23. des",
-      "price": 238500,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-21",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Partyland 27-31. des",
       "line_item_name": "Partyland 27-31. des",
       "price": 302500,
       "start_date": "2026-12-27",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
-      "line_item_name": "Penninn - Húsgögn / HN  - 18. des - Föstudagur / 5x1",
-      "price": 26800,
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
       "seen_count": 1
     },
     {
