@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-18T18:51:14.414Z",
+  "count": 46,
+  "rows": [
+    {
+      "screen": "Akureyri #1",
+      "fill_rate": 0.7473188666667092
+    },
+    {
+      "screen": "Akureyri #2",
+      "fill_rate": 0.33500000000011715
+    },
+    {
+      "screen": "Borgartún",
+      "fill_rate": 0.44731886666666654
+    },
+    {
+      "screen": "Breiðholt #1",
+      "fill_rate": 0.33065219999999995
+    },
+    {
+      "screen": "Breiðholt #2",
+      "fill_rate": 0.3166666666666666
+    },
+    {
+      "screen": "Egilshöll_#1",
+      "fill_rate": 0.6123188666666667
+    },
+    {
+      "screen": "Egilshöll_#2",
+      "fill_rate": 0
+    },
+    {
+      "screen": "Einhella",
+      "fill_rate": 0.23500000000000001
+    },
+    {
+      "screen": "Fjarðarhraun",
+      "fill_rate": 0.14999999999999997
+    },
+    {
+      "screen": "Frumherji - Reykjanesbær",
+      "fill_rate": 0.20003333333333334
+    },
+    {
+      "screen": "Frumherji - Selfoss",
+      "fill_rate": 0.2
+    },
+    {
+      "screen": "Glerártorg_#1",
+      "fill_rate": 1
+    },
+    {
+      "screen": "Glerártorg_#2",
+      "fill_rate": 0.7
+    },
+    {
+      "screen": "Grandi",
+      "fill_rate": 0.9505555555555555
+    },
+    {
+      "screen": "Grensásvegur",
+      "fill_rate": 0.3333333333333333
+    },
+    {
+      "screen": "Hæðasmári #1",
+      "fill_rate": 0.6
+    },
+    {
+      "screen": "Hæðasmári Standur - Portrait",
+      "fill_rate": 0.21666666666666662
+    },
+    {
+      "screen": "Hafnartorg_#1 Inngangur",
+      "fill_rate": 0.67775
+    },
+    {
+      "screen": "Hafnartorg #2 Lengja",
+      "fill_rate": 0.42708333333333326
+    },
+    {
+      "screen": "Hafnartorg_#3 Greiðsluvél",
+      "fill_rate": 0.3333333333333333
+    },
+    {
+      "screen": "Hafnartorg_#4 Kubbur",
+      "fill_rate": 0.5104166666666666
+    },
+    {
+      "screen": "Hagasmári",
+      "fill_rate": 0.6499999999999999
+    },
+    {
+      "screen": "Höfðabakki_#1",
+      "fill_rate": 0.4183333333333332
+    },
+    {
+      "screen": "Höfðabakki_#2",
+      "fill_rate": 0.49565219999999993
+    },
+    {
+      "screen": "Höfðatorg_#1 Inngangur",
+      "fill_rate": 0.13333333333333333
+    },
+    {
+      "screen": "Höfðatorg_#2 Lengja",
+      "fill_rate": 0.13333333333333333
+    },
+    {
+      "screen": "Höfðatorg #3",
+      "fill_rate": 0.13333333333333333
+    },
+    {
+      "screen": "Höfðatorg_#4 Kubbur",
+      "fill_rate": 0.13333333333333333
+    },
+    {
+      "screen": "Kaplakriki #1",
+      "fill_rate": 0.5516666666666666
+    },
+    {
+      "screen": "Kaplakriki #2",
+      "fill_rate": 0.967333333333333
+    },
+    {
+      "screen": "Kaplakriki #3",
+      "fill_rate": 0.5473188666666665
+    },
+    {
+      "screen": "Litlatún #1",
+      "fill_rate": 0.7166666666666666
+    },
+    {
+      "screen": "Lyfjaval - Suðurfell",
+      "fill_rate": 0.13333333333333333
+    },
+    {
+      "screen": "Lyfjaval - Vesturlandsvegur",
+      "fill_rate": 0.13333333333333333
+    },
+    {
+      "screen": "Mosfellsbær",
+      "fill_rate": 0.3333333333333333
+    },
+    {
+      "screen": "Njarðarbraut_Njarðarbraut 1",
+      "fill_rate": 0.5516666666666665
+    },
+    {
+      "screen": "Njarðarbraut_Njarðarbraut 2",
+      "fill_rate": 0.5016666666666666
+    },
+    {
+      "screen": "Sæbraut - Duggovogur_#1",
+      "fill_rate": 0.4499999999999999
+    },
+    {
+      "screen": "Sæbraut - Duggovogur_#2",
+      "fill_rate": 0.24999999999999994
+    },
+    {
+      "screen": "Selfoss #1",
+      "fill_rate": 0.4683333333347928
+    },
+    {
+      "screen": "Selfoss #2",
+      "fill_rate": 0.46398553333333326
+    },
+    {
+      "screen": "Smáratorg #1",
+      "fill_rate": 0.6166666666666666
+    },
+    {
+      "screen": "Smáratorg #2",
+      "fill_rate": 0.16666666666666666
+    },
+    {
+      "screen": "Vestmannaeyjar",
+      "fill_rate": 0.1822222222222222
+    },
+    {
+      "screen": "Vesturlandsvegur #1",
+      "fill_rate": 0.7850000000000426
+    },
+    {
+      "screen": "Vesturlandsvegur #2",
+      "fill_rate": 0.5806522000000585
+    }
+  ],
+  "meta": {
+    "note": "Values are 0..1 fill rates; >=0.934 considered 'sold out' by UI.",
+    "source_urls": [
+      "https://ledbirting.github.io/ledbirting-bs-availability/public/fillrate-next30.json",
+      "https://cdn.jsdelivr.net/gh/ledbirting/ledbirting-bs-availability@main/public/fillrate-next30.json",
+      "https://raw.githubusercontent.com/ledbirting/ledbirting-bs-availability/refs/heads/main/public/fillrate-next30.json"
+    ],
+    "archived_at_utc": "2026-12-19T01:46:01.296Z"
+  }
+}
