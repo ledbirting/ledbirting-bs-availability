@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T23:42:51.620Z",
+  "generated_at": "2026-12-20T03:37:11.528Z",
   "scope": {
-    "report_start_date": "2026-12-19",
+    "report_start_date": "2026-12-20",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 400,
-    "unique_items": 189,
+    "items_seen": 388,
+    "unique_items": 177,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -242,14 +242,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Bestun/Epli  -Des",
-      "line_item_name": "Bestun/Epli  -Des",
-      "price": 149400,
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-19",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Bestun/Freyja konfekt",
       "line_item_name": "Bestun/Freyja konfekt",
       "price": 102000,
@@ -379,14 +371,6 @@
     },
     {
       "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 19. des - Lau / 11x1",
-      "price": 72500,
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 20. des - Sun / 10x1",
       "price": 62500,
       "start_date": "2026-12-20",
@@ -491,14 +475,6 @@
     },
     {
       "campaign_name": "Dominos. Des.",
-      "line_item_name": "Dominos. 19 des. BH1-GLT1-EH1-HB2-HÖFT-KAPLA1/3-SBD-SMT1-VLV1.",
-      "price": 67300,
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Dominos. Des.",
       "line_item_name": "Dominos. 22 des. BH1-GLT1-HB2-KAPLA1-SBD-VLV1",
       "price": 43500,
       "start_date": "2026-12-22",
@@ -549,14 +525,6 @@
       "campaign_name": "Forlagið / HN - 1. til 21.des 2026",
       "line_item_name": "Forlagið - 1.des - 21.des - Lau, Sun, Mán - Höfðabakki2",
       "price": 45000,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-21",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Forlagið / HN - 1. til 21.des 2026",
-      "line_item_name": "Forlagið - 1.des - 21.des - Þri, Mið, Fim, Fös, Lau - Grandi",
-      "price": 112500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-21",
       "seen_count": 1
@@ -619,14 +587,6 @@
     },
     {
       "campaign_name": "GER samningur.",
-      "line_item_name": "GER samningur. des 01-18 des.. KA2 og GLT2 laugardagar.",
-      "price": 39000,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-19",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "GER samningur.",
       "line_item_name": "GER samningur. des 20-30 des.. KA2 og GLT2 þriðjudagar",
       "price": 26000,
       "start_date": "2026-12-20",
@@ -674,14 +634,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Heiðmörk - Jólamarkaður og Jólatrjáasala - des 2026",
-      "line_item_name": "Heiðmörk - Jólatrjáasala - 17. til 19. des - Hafnartorg",
-      "price": 30000,
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-19",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Hnýfill",
       "line_item_name": "Hnýfill",
       "price": 234000,
@@ -719,14 +671,6 @@
       "price": 527000,
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 19. des / 6x1",
-      "price": 36000,
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
       "seen_count": 1
     },
     {
@@ -867,14 +811,6 @@
     },
     {
       "campaign_name": "Kjötkompaní nóv og des.",
-      "line_item_name": "Kjötkompaní Grandi  17/19 des.fimmtud/laugard.",
-      "price": 15000,
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-19",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Kjötkompaní nóv og des.",
       "line_item_name": "Kjötkompaní Grandi, Kaplakriki 22-23 des.",
       "price": 31000,
       "start_date": "2026-12-22",
@@ -919,14 +855,6 @@
       "price": 84000,
       "start_date": "2026-12-26",
       "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Lottó 55M - Getspá  / Ennemm - 18. til 19. des 2026",
-      "line_item_name": "Lottó 55M - Getspá  / Ennemm - 19. des til kl. 18",
-      "price": 102225,
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
       "seen_count": 1
     },
     {
@@ -986,14 +914,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "norðurorka",
-      "line_item_name": "norðurorka",
-      "price": 26000,
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-19",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Nova. Glerártorg árssamningu.",
       "line_item_name": "Nova. Glerártorg árssamningu.",
       "price": 2340000,
@@ -1047,14 +967,6 @@
       "price": 302500,
       "start_date": "2026-12-27",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Penninn - Húsgögn  / HN  - des 2026",
-      "line_item_name": "Penninn - Húsgögn / HN  - 19. des - Laugardagur / 4x1",
-      "price": 21300,
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
       "seen_count": 1
     },
     {
@@ -1375,14 +1287,6 @@
       "price": 122000,
       "start_date": "2026-12-16",
       "end_date": "2026-12-20",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Sýn jóladagskrá.",
-      "line_item_name": "Sýn 17/19 des.",
-      "price": 126000,
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-19",
       "seen_count": 1
     },
     {
