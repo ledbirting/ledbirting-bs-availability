@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:54:39.730Z",
+  "generated_at": "2026-12-21T14:11:45.452Z",
   "scope": {
     "report_start_date": "2026-12-21",
     "report_end_date": "2099-12-31",
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 380,
-    "unique_items": 171,
+    "items_seen": 387,
+    "unique_items": 177,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -842,6 +842,22 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Mynstur - Kringlan - Janúar",
+      "line_item_name": "4-8 janúar - Höfðabakki",
+      "price": 25000,
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-08",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Mynstur - Kringlan - Janúar",
+      "line_item_name": "4-9 janúar - Grandi",
+      "price": 45000,
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-09",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "N1 árssamingur Glerártorg.",
       "line_item_name": "N1 árssamingur Glerártorg.",
       "price": 2372500,
@@ -1351,6 +1367,38 @@
       "price": 39000,
       "start_date": "2026-12-22",
       "end_date": "2026-12-31",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "VÍS / Datera Landsbyggðin - jan '27",
+      "line_item_name": "VÍS Akureyri 1.1 til 7.1 / Sun, Mán, Mið /  AKU1, GLER2",
+      "price": 19500,
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-07",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "VÍS / Datera Landsbyggðin - jan '27",
+      "line_item_name": "VÍS Akureyri 15.1 til 21.1 / Mán, Mið, Fim / AKU1, GLER2",
+      "price": 19500,
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-21",
+      "seen_count": 2
+    },
+    {
+      "campaign_name": "VÍS / Datera Landsbyggðin - jan '27",
+      "line_item_name": "VÍS Akureyri 22.1 til 31.1 / Mán, Þri, Fim, Lau / AKU1, GLER1",
+      "price": 32500,
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-31",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "VÍS / Datera Landsbyggðin - jan '27",
+      "line_item_name": "VÍS Akureyri 8.1 til 14.1 / Mán, Mið, Fös / AKU2, GLER1",
+      "price": 19500,
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-14",
       "seen_count": 1
     },
     {
