@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:30:18.925Z",
+  "generated_at": "2026-12-22T13:28:10.798Z",
   "scope": {
     "report_start_date": "2026-12-22",
     "report_end_date": "2099-12-31",
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 366,
-    "unique_items": 169,
+    "items_seen": 384,
+    "unique_items": 174,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -32,6 +32,14 @@
       "start_date": "2026-01-22",
       "end_date": "2027-01-22",
       "seen_count": 2
+    },
+    {
+      "campaign_name": "A4 / Datera - Langtímasamningur 2027 (frh. á samningi)",
+      "line_item_name": "A4 / Glerártorg 1 - 23. jan 2027 til 22. jan 2028 - frh á samningi",
+      "price": 2372500,
+      "start_date": "2027-01-23",
+      "end_date": "2028-01-22",
+      "seen_count": 13
     },
     {
       "campaign_name": "Alvogen - samningur / jan til des 2026",
@@ -786,6 +794,30 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Lottó 76M - Getspá  / Ennemm - 23. til 26. des 2026",
+      "line_item_name": "Lottó 76M - Getspá  / Ennemm - 23. des",
+      "price": 84600,
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Lottó 76M - Getspá  / Ennemm - 23. til 26. des 2026",
+      "line_item_name": "Lottó 76M - Getspá  / Ennemm - 25. des",
+      "price": 84600,
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Lottó 76M - Getspá  / Ennemm - 23. til 26. des 2026",
+      "line_item_name": "Lottó 76M - Getspá  / Ennemm - 26. des til kl. 18",
+      "price": 73996.88,
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "seen_count": 1
+    },
+    {
       "campaign_name": "Ms jan plan",
       "line_item_name": "Ms jan",
       "price": 154000,
@@ -1004,7 +1036,7 @@
     {
       "campaign_name": "Ratsjá/66nord/Akureyri",
       "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 409500,
+      "price": 71500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
       "seen_count": 1
@@ -1012,7 +1044,7 @@
     {
       "campaign_name": "Ratsjá/66nord/Akureyri",
       "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 71500,
+      "price": 409500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
       "seen_count": 1
@@ -1168,6 +1200,14 @@
       "start_date": "2026-12-25",
       "end_date": "2026-12-31",
       "seen_count": 1
+    },
+    {
+      "campaign_name": "spar janúar 2027",
+      "line_item_name": "spar Hafnartorg",
+      "price": 22500,
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-31",
+      "seen_count": 2
     },
     {
       "campaign_name": "Súlur Björgunarsveit Akureyri - Flugeldasala  / Des '26",
