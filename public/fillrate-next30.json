@@ -1,288 +1,6 @@
 {
-  "generated_at": "2026-12-22T20:52:51.708Z",
+  "generated_at": "2026-12-23T14:52:54.039Z",
   "result": [
-    {
-      "date": "2026-12-22",
-      "count": 46,
-      "rows": [
-        {
-          "id": 237870,
-          "du_name": "Akureyri #1",
-          "fill_rate": 0.6973188666667589,
-          "rows_seen": 13
-        },
-        {
-          "id": 338148,
-          "du_name": "Akureyri #2",
-          "fill_rate": 0.3683333333334416,
-          "rows_seen": 7
-        },
-        {
-          "id": 406591,
-          "du_name": "Borgartún",
-          "fill_rate": 0.5973188666666667,
-          "rows_seen": 10
-        },
-        {
-          "id": 237865,
-          "du_name": "Breiðholt #1",
-          "fill_rate": 0.4639855333510802,
-          "rows_seen": 8
-        },
-        {
-          "id": 237046,
-          "du_name": "Breiðholt #2",
-          "fill_rate": 0.3333333333333333,
-          "rows_seen": 5
-        },
-        {
-          "id": 235464,
-          "du_name": "Egilshöll_#1",
-          "fill_rate": 0.5623188666666666,
-          "rows_seen": 8
-        },
-        {
-          "id": 801862,
-          "du_name": "Egilshöll_#2",
-          "fill_rate": 0.2,
-          "rows_seen": 3
-        },
-        {
-          "id": 441742,
-          "du_name": "Einhella",
-          "fill_rate": 0.23500000000000001,
-          "rows_seen": 4
-        },
-        {
-          "id": 456840,
-          "du_name": "Fjarðarhraun",
-          "fill_rate": 0.3333333333333333,
-          "rows_seen": 6
-        },
-        {
-          "id": 321889,
-          "du_name": "Frumherji - Reykjanesbær",
-          "fill_rate": 0.20003333333333334,
-          "rows_seen": 3
-        },
-        {
-          "id": 321888,
-          "du_name": "Frumherji - Selfoss",
-          "fill_rate": 0.2,
-          "rows_seen": 3
-        },
-        {
-          "id": 569050,
-          "du_name": "Glerártorg_#1",
-          "fill_rate": 0.7639855333333333,
-          "rows_seen": 15
-        },
-        {
-          "id": 569051,
-          "du_name": "Glerártorg_#2",
-          "fill_rate": 0.5333333333333333,
-          "rows_seen": 10
-        },
-        {
-          "id": 237871,
-          "du_name": "Grandi",
-          "fill_rate": 0.968333333333335,
-          "rows_seen": 14
-        },
-        {
-          "id": 820087,
-          "du_name": "Grensásvegur",
-          "fill_rate": 0.26666666666666666,
-          "rows_seen": 4
-        },
-        {
-          "id": 237892,
-          "du_name": "Hæðasmári #1",
-          "fill_rate": 0.5333333333333333,
-          "rows_seen": 8
-        },
-        {
-          "id": 331110,
-          "du_name": "Hæðasmári Standur - Portrait",
-          "fill_rate": 0.16666666666666666,
-          "rows_seen": 3
-        },
-        {
-          "id": 527246,
-          "du_name": "Hafnartorg_#1 Inngangur",
-          "fill_rate": 0.5110833333333332,
-          "rows_seen": 6
-        },
-        {
-          "id": 527245,
-          "du_name": "Hafnartorg #2 Lengja",
-          "fill_rate": 0.34374999999999994,
-          "rows_seen": 4
-        },
-        {
-          "id": 527247,
-          "du_name": "Hafnartorg_#3 Greiðsluvél",
-          "fill_rate": 0.25,
-          "rows_seen": 3
-        },
-        {
-          "id": 527254,
-          "du_name": "Hafnartorg_#4 Kubbur",
-          "fill_rate": 0.42708333333333326,
-          "rows_seen": 5
-        },
-        {
-          "id": 438452,
-          "du_name": "Hagasmári",
-          "fill_rate": 0.39999999999999997,
-          "rows_seen": 6
-        },
-        {
-          "id": 235466,
-          "du_name": "Höfðabakki_#1",
-          "fill_rate": 0.23500000000000001,
-          "rows_seen": 4
-        },
-        {
-          "id": 235465,
-          "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.36231886666666663,
-          "rows_seen": 6
-        },
-        {
-          "id": 598440,
-          "du_name": "Höfðatorg_#1 Inngangur",
-          "fill_rate": 0.13333333333333333,
-          "rows_seen": 2
-        },
-        {
-          "id": 598441,
-          "du_name": "Höfðatorg_#2 Lengja",
-          "fill_rate": 0.13333333333333333,
-          "rows_seen": 2
-        },
-        {
-          "id": 638560,
-          "du_name": "Höfðatorg #3",
-          "fill_rate": 0.13333333333333333,
-          "rows_seen": 2
-        },
-        {
-          "id": 598442,
-          "du_name": "Höfðatorg_#4 Kubbur",
-          "fill_rate": 0.13333333333333333,
-          "rows_seen": 2
-        },
-        {
-          "id": 235463,
-          "du_name": "Kaplakriki #1",
-          "fill_rate": 0.635,
-          "rows_seen": 10
-        },
-        {
-          "id": 237864,
-          "du_name": "Kaplakriki #2",
-          "fill_rate": 0.7506666666666665,
-          "rows_seen": 8
-        },
-        {
-          "id": 319979,
-          "du_name": "Kaplakriki #3",
-          "fill_rate": 0.3973188666666666,
-          "rows_seen": 7
-        },
-        {
-          "id": 408992,
-          "du_name": "Litlatún #1",
-          "fill_rate": 0.5333333333333333,
-          "rows_seen": 8
-        },
-        {
-          "id": 480851,
-          "du_name": "Lyfjaval - Suðurfell",
-          "fill_rate": 0.13333333333333333,
-          "rows_seen": 2
-        },
-        {
-          "id": 331111,
-          "du_name": "Lyfjaval - Vesturlandsvegur",
-          "fill_rate": 0.13333333333333333,
-          "rows_seen": 2
-        },
-        {
-          "id": 820086,
-          "du_name": "Mosfellsbær",
-          "fill_rate": 0.26666666666666666,
-          "rows_seen": 4
-        },
-        {
-          "id": 251695,
-          "du_name": "Njarðarbraut_Njarðarbraut 1",
-          "fill_rate": 0.5683333333333332,
-          "rows_seen": 11
-        },
-        {
-          "id": 237872,
-          "du_name": "Njarðarbraut_Njarðarbraut 2",
-          "fill_rate": 0.7016666666666667,
-          "rows_seen": 13
-        },
-        {
-          "id": 820085,
-          "du_name": "Sæbraut - Duggovogur_#1",
-          "fill_rate": 0.4666666666666666,
-          "rows_seen": 6
-        },
-        {
-          "id": 820084,
-          "du_name": "Sæbraut - Duggovogur_#2",
-          "fill_rate": 0.26666666666666666,
-          "rows_seen": 4
-        },
-        {
-          "id": 237868,
-          "du_name": "Selfoss #1",
-          "fill_rate": 0.43500000000020567,
-          "rows_seen": 11
-        },
-        {
-          "id": 237869,
-          "du_name": "Selfoss #2",
-          "fill_rate": 0.5306521999999999,
-          "rows_seen": 10
-        },
-        {
-          "id": 445022,
-          "du_name": "Smáratorg #1",
-          "fill_rate": 0.36666666666666664,
-          "rows_seen": 6
-        },
-        {
-          "id": 445023,
-          "du_name": "Smáratorg #2",
-          "fill_rate": 0.16666666666666666,
-          "rows_seen": 3
-        },
-        {
-          "id": 490445,
-          "du_name": "Vestmannaeyjar",
-          "fill_rate": 0.2,
-          "rows_seen": 3
-        },
-        {
-          "id": 235462,
-          "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.6683333333333759,
-          "rows_seen": 11
-        },
-        {
-          "id": 237863,
-          "du_name": "Vesturlandsvegur #2",
-          "fill_rate": 0.5306522000000994,
-          "rows_seen": 9
-        }
-      ]
-    },
     {
       "date": "2026-12-23",
       "count": 46,
@@ -524,7 +242,7 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.6794444444445226,
+          "fill_rate": 0.6794444444444798,
           "rows_seen": 17
         },
         {
@@ -806,7 +524,7 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.5238888888890404,
+          "fill_rate": 0.5238888888890084,
           "rows_seen": 14
         },
         {
@@ -1088,7 +806,7 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.5016666666668335,
+          "fill_rate": 0.5016666666668004,
           "rows_seen": 13
         },
         {
@@ -1370,7 +1088,7 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.47250000000021763,
+          "fill_rate": 0.47250000000015446,
           "rows_seen": 12
         },
         {
@@ -1652,7 +1370,7 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.4794444444446278,
+          "fill_rate": 0.4794444444445947,
           "rows_seen": 12
         },
         {
@@ -1712,26 +1430,26 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.5016666666666666,
-          "rows_seen": 8
+          "fill_rate": 0.5683333333333334,
+          "rows_seen": 9
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.30166666666666664,
-          "rows_seen": 5
+          "fill_rate": 0.3683333333333333,
+          "rows_seen": 6
         },
         {
           "id": 237046,
           "du_name": "Breiðholt #2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.13333333333333333,
+          "rows_seen": 2
         },
         {
           "id": 235464,
           "du_name": "Egilshöll_#1",
-          "fill_rate": 0.5333333333333333,
-          "rows_seen": 8
+          "fill_rate": 0.6,
+          "rows_seen": 9
         },
         {
           "id": 801862,
@@ -1778,14 +1496,14 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.7330000000000407,
-          "rows_seen": 11
+          "fill_rate": 0.7996666666667074,
+          "rows_seen": 12
         },
         {
           "id": 820087,
           "du_name": "Grensásvegur",
-          "fill_rate": 0.13333333333333333,
-          "rows_seen": 2
+          "fill_rate": 0.2,
+          "rows_seen": 3
         },
         {
           "id": 237892,
@@ -1838,8 +1556,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.13333333333333333,
-          "rows_seen": 2
+          "fill_rate": 0.2,
+          "rows_seen": 3
         },
         {
           "id": 598440,
@@ -1868,8 +1586,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.7683333333333333,
-          "rows_seen": 12
+          "fill_rate": 0.835,
+          "rows_seen": 13
         },
         {
           "id": 237864,
@@ -1880,8 +1598,8 @@
         {
           "id": 319979,
           "du_name": "Kaplakriki #3",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 3
+          "fill_rate": 0.23500000000000001,
+          "rows_seen": 4
         },
         {
           "id": 408992,
@@ -1934,7 +1652,7 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.5238888888890404,
+          "fill_rate": 0.5238888888890084,
           "rows_seen": 14
         },
         {
@@ -1964,14 +1682,14 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.6016666666667145,
-          "rows_seen": 10
+          "fill_rate": 0.6683333333333812,
+          "rows_seen": 11
         },
         {
           "id": 237863,
           "du_name": "Vesturlandsvegur #2",
-          "fill_rate": 0.3683333333334185,
-          "rows_seen": 7
+          "fill_rate": 0.43500000000008515,
+          "rows_seen": 8
         }
       ]
     },
@@ -1994,26 +1712,26 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.43499999999999994,
-          "rows_seen": 7
+          "fill_rate": 0.5016666666666666,
+          "rows_seen": 8
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 3
+          "fill_rate": 0.23500000000000001,
+          "rows_seen": 4
         },
         {
           "id": 237046,
           "du_name": "Breiðholt #2",
-          "fill_rate": 0.2,
-          "rows_seen": 3
+          "fill_rate": 0.26666666666666666,
+          "rows_seen": 4
         },
         {
           "id": 235464,
           "du_name": "Egilshöll_#1",
-          "fill_rate": 0.6666666666666666,
-          "rows_seen": 9
+          "fill_rate": 0.7333333333333333,
+          "rows_seen": 10
         },
         {
           "id": 801862,
@@ -2120,8 +1838,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.2,
-          "rows_seen": 3
+          "fill_rate": 0.26666666666666666,
+          "rows_seen": 4
         },
         {
           "id": 598440,
@@ -2150,8 +1868,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.5683333333333334,
-          "rows_seen": 9
+          "fill_rate": 0.635,
+          "rows_seen": 10
         },
         {
           "id": 237864,
@@ -2162,8 +1880,8 @@
         {
           "id": 319979,
           "du_name": "Kaplakriki #3",
-          "fill_rate": 0.30166666666666664,
-          "rows_seen": 5
+          "fill_rate": 0.3683333333333333,
+          "rows_seen": 6
         },
         {
           "id": 408992,
@@ -2216,7 +1934,7 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.5016666666668335,
+          "fill_rate": 0.5016666666668004,
           "rows_seen": 13
         },
         {
@@ -2246,14 +1964,14 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.5350000000000728,
-          "rows_seen": 9
+          "fill_rate": 0.6016666666667394,
+          "rows_seen": 10
         },
         {
           "id": 237863,
           "du_name": "Vesturlandsvegur #2",
-          "fill_rate": 0.5016666666667661,
-          "rows_seen": 8
+          "fill_rate": 0.5683333333334326,
+          "rows_seen": 9
         }
       ]
     },
@@ -2276,26 +1994,26 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.43499999999999994,
-          "rows_seen": 7
+          "fill_rate": 0.5016666666666666,
+          "rows_seen": 8
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 3
+          "fill_rate": 0.23500000000000001,
+          "rows_seen": 4
         },
         {
           "id": 237046,
           "du_name": "Breiðholt #2",
-          "fill_rate": 0.13333333333333333,
-          "rows_seen": 2
+          "fill_rate": 0.2,
+          "rows_seen": 3
         },
         {
           "id": 235464,
           "du_name": "Egilshöll_#1",
-          "fill_rate": 0.4666666666666666,
-          "rows_seen": 7
+          "fill_rate": 0.5333333333333333,
+          "rows_seen": 8
         },
         {
           "id": 801862,
@@ -2402,8 +2120,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.2,
-          "rows_seen": 3
+          "fill_rate": 0.26666666666666666,
+          "rows_seen": 4
         },
         {
           "id": 598440,
@@ -2438,14 +2156,14 @@
         {
           "id": 237864,
           "du_name": "Kaplakriki #2",
-          "fill_rate": 0.8999999999999999,
-          "rows_seen": 11
+          "fill_rate": 0.9666666666666666,
+          "rows_seen": 12
         },
         {
           "id": 319979,
           "du_name": "Kaplakriki #3",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 3
+          "fill_rate": 0.23500000000000001,
+          "rows_seen": 4
         },
         {
           "id": 408992,
@@ -2498,7 +2216,7 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.6350000000000924,
+          "fill_rate": 0.6350000000000604,
           "rows_seen": 16
         },
         {
@@ -2528,14 +2246,14 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.8016666666667145,
-          "rows_seen": 13
+          "fill_rate": 0.8683333333333811,
+          "rows_seen": 14
         },
         {
           "id": 237863,
           "du_name": "Vesturlandsvegur #2",
-          "fill_rate": 0.5683333333333812,
-          "rows_seen": 10
+          "fill_rate": 0.6350000000000479,
+          "rows_seen": 11
         }
       ]
     },
@@ -2780,7 +2498,7 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.6572222222223075,
+          "fill_rate": 0.6572222222222732,
           "rows_seen": 17
         },
         {
@@ -2840,14 +2558,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.15722219999999998,
+          "rows_seen": 3
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.16833333335108025,
-          "rows_seen": 3
+          "fill_rate": 0.22388886668441357,
+          "rows_seen": 4
         },
         {
           "id": 237046,
@@ -2906,8 +2624,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.5016666666667462,
-          "rows_seen": 8
+          "fill_rate": 0.5572222000000796,
+          "rows_seen": 9
         },
         {
           "id": 820087,
@@ -2966,8 +2684,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.12222219999999999,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -2996,8 +2714,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.33499999999999996,
-          "rows_seen": 6
+          "fill_rate": 0.39055553333333337,
+          "rows_seen": 7
         },
         {
           "id": 237864,
@@ -3038,14 +2756,14 @@
         {
           "id": 251695,
           "du_name": "Njarðarbraut_Njarðarbraut 1",
-          "fill_rate": 0.3016666666666667,
-          "rows_seen": 6
+          "fill_rate": 0.26833333333333337,
+          "rows_seen": 5
         },
         {
           "id": 237872,
           "du_name": "Njarðarbraut_Njarðarbraut 2",
-          "fill_rate": 0.235,
-          "rows_seen": 5
+          "fill_rate": 0.20166666666666666,
+          "rows_seen": 4
         },
         {
           "id": 820085,
@@ -3062,13 +2780,13 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.2794444444452016,
-          "rows_seen": 8
+          "fill_rate": 0.2572222222228244,
+          "rows_seen": 7
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.2683333333333333,
+          "fill_rate": 0.29055553333333334,
           "rows_seen": 6
         },
         {
@@ -3092,8 +2810,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.40166666666676604,
-          "rows_seen": 7
+          "fill_rate": 0.4572222000000994,
+          "rows_seen": 8
         },
         {
           "id": 237863,
@@ -3122,14 +2840,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 2
+          "fill_rate": 0.22388886666666666,
+          "rows_seen": 3
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035000000017746925,
-          "rows_seen": 1
+          "fill_rate": 0.09055553335108027,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -3188,8 +2906,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.5016666666667777,
-          "rows_seen": 7
+          "fill_rate": 0.557222200000111,
+          "rows_seen": 8
         },
         {
           "id": 820087,
@@ -3248,8 +2966,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.12222219999999999,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -3278,8 +2996,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.43499999999999994,
-          "rows_seen": 6
+          "fill_rate": 0.49055553333333335,
+          "rows_seen": 7
         },
         {
           "id": 237864,
@@ -3344,13 +3062,13 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.3016666666675635,
-          "rows_seen": 8
+          "fill_rate": 0.27944444444492716,
+          "rows_seen": 7
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.16833333333333333,
+          "fill_rate": 0.1905555333333333,
           "rows_seen": 4
         },
         {
@@ -3374,8 +3092,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.2016666666667838,
-          "rows_seen": 4
+          "fill_rate": 0.25722220000011714,
+          "rows_seen": 5
         },
         {
           "id": 237863,
@@ -3392,8 +3110,8 @@
         {
           "id": 237870,
           "du_name": "Akureyri #1",
-          "fill_rate": 0.3016666666666667,
-          "rows_seen": 5
+          "fill_rate": 0.26833333333333337,
+          "rows_seen": 4
         },
         {
           "id": 338148,
@@ -3404,14 +3122,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 2
+          "fill_rate": 0.22388886666666666,
+          "rows_seen": 3
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.09055553333333333,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -3464,14 +3182,14 @@
         {
           "id": 569051,
           "du_name": "Glerártorg_#2",
-          "fill_rate": 0.16666666666666666,
-          "rows_seen": 4
+          "fill_rate": 0.13333333333333333,
+          "rows_seen": 3
         },
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.3683333333333333,
-          "rows_seen": 5
+          "fill_rate": 0.4238888666666667,
+          "rows_seen": 6
         },
         {
           "id": 820087,
@@ -3530,8 +3248,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.12222219999999999,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -3560,8 +3278,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.3683333333333333,
-          "rows_seen": 5
+          "fill_rate": 0.4238888666666667,
+          "rows_seen": 6
         },
         {
           "id": 237864,
@@ -3626,14 +3344,14 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.2127777777791171,
+          "fill_rate": 0.21277777777881185,
           "rows_seen": 5
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.15722219999999998,
+          "rows_seen": 3
         },
         {
           "id": 445022,
@@ -3656,8 +3374,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.15722219999999998,
+          "rows_seen": 3
         },
         {
           "id": 237863,
@@ -3674,8 +3392,8 @@
         {
           "id": 237870,
           "du_name": "Akureyri #1",
-          "fill_rate": 0.235,
-          "rows_seen": 5
+          "fill_rate": 0.20166666666666666,
+          "rows_seen": 4
         },
         {
           "id": 338148,
@@ -3686,14 +3404,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 3
+          "fill_rate": 0.22388886666666666,
+          "rows_seen": 4
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.09055553333333333,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -3746,14 +3464,14 @@
         {
           "id": 569051,
           "du_name": "Glerártorg_#2",
-          "fill_rate": 0.3,
-          "rows_seen": 6
+          "fill_rate": 0.26666666666666666,
+          "rows_seen": 5
         },
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.5016666666666666,
-          "rows_seen": 8
+          "fill_rate": 0.5572222,
+          "rows_seen": 9
         },
         {
           "id": 820087,
@@ -3812,8 +3530,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.13333333333333333,
-          "rows_seen": 2
+          "fill_rate": 0.18888886666666665,
+          "rows_seen": 3
         },
         {
           "id": 598440,
@@ -3842,8 +3560,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.5683333333333334,
-          "rows_seen": 9
+          "fill_rate": 0.6238888666666667,
+          "rows_seen": 10
         },
         {
           "id": 237864,
@@ -3884,14 +3602,14 @@
         {
           "id": 251695,
           "du_name": "Njarðarbraut_Njarðarbraut 1",
-          "fill_rate": 0.33499999999999996,
-          "rows_seen": 6
+          "fill_rate": 0.30166666666666664,
+          "rows_seen": 5
         },
         {
           "id": 237872,
           "du_name": "Njarðarbraut_Njarðarbraut 2",
-          "fill_rate": 0.135,
-          "rows_seen": 3
+          "fill_rate": 0.10166666666666667,
+          "rows_seen": 2
         },
         {
           "id": 820085,
@@ -3908,13 +3626,13 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.3683333333338539,
-          "rows_seen": 10
+          "fill_rate": 0.34611111111140686,
+          "rows_seen": 9
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.20166666666666666,
+          "fill_rate": 0.22388886666666663,
           "rows_seen": 5
         },
         {
@@ -3938,8 +3656,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.4016666666666666,
-          "rows_seen": 7
+          "fill_rate": 0.4572222,
+          "rows_seen": 8
         },
         {
           "id": 237863,
@@ -3968,14 +3686,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.15722219999999998,
+          "rows_seen": 3
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.09055553333333333,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -4034,8 +3752,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.43499999999999994,
-          "rows_seen": 7
+          "fill_rate": 0.49055553333333335,
+          "rows_seen": 8
         },
         {
           "id": 820087,
@@ -4094,8 +3812,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.12222219999999999,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -4124,8 +3842,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.3683333333333333,
-          "rows_seen": 6
+          "fill_rate": 0.4238888666666667,
+          "rows_seen": 7
         },
         {
           "id": 237864,
@@ -4190,14 +3908,14 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.36833333333408935,
+          "fill_rate": 0.3683333333336291,
           "rows_seen": 9
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.20166666666666666,
-          "rows_seen": 4
+          "fill_rate": 0.2572222,
+          "rows_seen": 5
         },
         {
           "id": 445022,
@@ -4220,8 +3938,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.20166666666666666,
-          "rows_seen": 4
+          "fill_rate": 0.2572222,
+          "rows_seen": 5
         },
         {
           "id": 237863,
@@ -4238,8 +3956,8 @@
         {
           "id": 237870,
           "du_name": "Akureyri #1",
-          "fill_rate": 0.3016666666666667,
-          "rows_seen": 6
+          "fill_rate": 0.26833333333333337,
+          "rows_seen": 5
         },
         {
           "id": 338148,
@@ -4250,14 +3968,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 3
+          "fill_rate": 0.22388886666666666,
+          "rows_seen": 4
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.15722219999999998,
+          "rows_seen": 3
         },
         {
           "id": 237046,
@@ -4310,14 +4028,14 @@
         {
           "id": 569051,
           "du_name": "Glerártorg_#2",
-          "fill_rate": 0.3,
-          "rows_seen": 6
+          "fill_rate": 0.26666666666666666,
+          "rows_seen": 5
         },
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.5683333333333334,
-          "rows_seen": 9
+          "fill_rate": 0.6238888666666667,
+          "rows_seen": 10
         },
         {
           "id": 820087,
@@ -4376,8 +4094,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.12222219999999999,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -4406,8 +4124,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.46833333333333327,
-          "rows_seen": 8
+          "fill_rate": 0.5238888666666667,
+          "rows_seen": 9
         },
         {
           "id": 237864,
@@ -4448,14 +4166,14 @@
         {
           "id": 251695,
           "du_name": "Njarðarbraut_Njarðarbraut 1",
-          "fill_rate": 0.33499999999999996,
-          "rows_seen": 6
+          "fill_rate": 0.30166666666666664,
+          "rows_seen": 5
         },
         {
           "id": 237872,
           "du_name": "Njarðarbraut_Njarðarbraut 2",
-          "fill_rate": 0.135,
-          "rows_seen": 3
+          "fill_rate": 0.10166666666666667,
+          "rows_seen": 2
         },
         {
           "id": 820085,
@@ -4472,14 +4190,14 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.35888888888926035,
+          "fill_rate": 0.3588888888892154,
           "rows_seen": 9
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.23666666666666666,
-          "rows_seen": 5
+          "fill_rate": 0.2922222,
+          "rows_seen": 6
         },
         {
           "id": 445022,
@@ -4502,8 +4220,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.33499999999999996,
-          "rows_seen": 6
+          "fill_rate": 0.39055553333333337,
+          "rows_seen": 7
         },
         {
           "id": 237863,
@@ -4532,14 +4250,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 3
+          "fill_rate": 0.22388886666666666,
+          "rows_seen": 4
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.09055553333333333,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -4598,8 +4316,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.5683333333333334,
-          "rows_seen": 9
+          "fill_rate": 0.6238888666666667,
+          "rows_seen": 10
         },
         {
           "id": 820087,
@@ -4658,8 +4376,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.12222219999999999,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -4688,8 +4406,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.5349999999999999,
-          "rows_seen": 9
+          "fill_rate": 0.5905555333333333,
+          "rows_seen": 10
         },
         {
           "id": 237864,
@@ -4754,14 +4472,14 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.47944444444477097,
+          "fill_rate": 0.4794444444445947,
           "rows_seen": 12
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 4
+          "fill_rate": 0.22388886666666663,
+          "rows_seen": 5
         },
         {
           "id": 445022,
@@ -4784,8 +4502,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.20166666666666666,
-          "rows_seen": 4
+          "fill_rate": 0.2572222,
+          "rows_seen": 5
         },
         {
           "id": 237863,
@@ -4808,20 +4526,20 @@
         {
           "id": 338148,
           "du_name": "Akureyri #2",
-          "fill_rate": 0.10166666666666666,
-          "rows_seen": 3
+          "fill_rate": 0.06833333333333333,
+          "rows_seen": 2
         },
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 3
+          "fill_rate": 0.22388886666666666,
+          "rows_seen": 4
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.09055553333333333,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -4868,8 +4586,8 @@
         {
           "id": 569050,
           "du_name": "Glerártorg_#1",
-          "fill_rate": 0.335,
-          "rows_seen": 7
+          "fill_rate": 0.3016666666666667,
+          "rows_seen": 6
         },
         {
           "id": 569051,
@@ -4880,8 +4598,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.7016666666666667,
-          "rows_seen": 11
+          "fill_rate": 0.7572222,
+          "rows_seen": 12
         },
         {
           "id": 820087,
@@ -4940,8 +4658,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.12222219999999999,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -4970,8 +4688,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.4016666666666666,
-          "rows_seen": 7
+          "fill_rate": 0.4572222,
+          "rows_seen": 8
         },
         {
           "id": 237864,
@@ -5012,14 +4730,14 @@
         {
           "id": 251695,
           "du_name": "Njarðarbraut_Njarðarbraut 1",
-          "fill_rate": 0.4016666666666666,
-          "rows_seen": 7
+          "fill_rate": 0.3683333333333333,
+          "rows_seen": 6
         },
         {
           "id": 237872,
           "du_name": "Njarðarbraut_Njarðarbraut 2",
-          "fill_rate": 0.135,
-          "rows_seen": 3
+          "fill_rate": 0.10166666666666667,
+          "rows_seen": 2
         },
         {
           "id": 820085,
@@ -5036,13 +4754,13 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.3683333333336811,
-          "rows_seen": 10
+          "fill_rate": 0.34611111111140686,
+          "rows_seen": 9
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.20166666666666666,
+          "fill_rate": 0.22388886666666663,
           "rows_seen": 5
         },
         {
@@ -5066,8 +4784,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.33499999999999996,
-          "rows_seen": 6
+          "fill_rate": 0.39055553333333337,
+          "rows_seen": 7
         },
         {
           "id": 237863,
@@ -5096,14 +4814,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.09055553333333333,
+          "rows_seen": 2
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.09055553333333333,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -5162,8 +4880,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.43499999999999994,
-          "rows_seen": 7
+          "fill_rate": 0.49055553333333335,
+          "rows_seen": 8
         },
         {
           "id": 820087,
@@ -5222,8 +4940,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.12222219999999999,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -5252,8 +4970,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.30166666666666664,
-          "rows_seen": 5
+          "fill_rate": 0.35722220000000005,
+          "rows_seen": 6
         },
         {
           "id": 237864,
@@ -5294,14 +5012,14 @@
         {
           "id": 251695,
           "du_name": "Njarðarbraut_Njarðarbraut 1",
-          "fill_rate": 0.3683333333333333,
-          "rows_seen": 7
+          "fill_rate": 0.33499999999999996,
+          "rows_seen": 6
         },
         {
           "id": 237872,
           "du_name": "Njarðarbraut_Njarðarbraut 2",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 4
+          "fill_rate": 0.135,
+          "rows_seen": 3
         },
         {
           "id": 820085,
@@ -5318,13 +5036,13 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.3905555555561873,
-          "rows_seen": 10
+          "fill_rate": 0.36833333333356755,
+          "rows_seen": 9
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.16833333333333333,
+          "fill_rate": 0.1905555333333333,
           "rows_seen": 4
         },
         {
@@ -5348,8 +5066,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.135,
-          "rows_seen": 3
+          "fill_rate": 0.1905555333333333,
+          "rows_seen": 4
         },
         {
           "id": 237863,
@@ -5378,14 +5096,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.13870373333333333,
+          "rows_seen": 3
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.07203706666666668,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -5444,8 +5162,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.3683333333333333,
-          "rows_seen": 6
+          "fill_rate": 0.4053704,
+          "rows_seen": 7
         },
         {
           "id": 820087,
@@ -5504,8 +5222,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.10370373333333333,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -5534,8 +5252,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.3683333333333333,
-          "rows_seen": 6
+          "fill_rate": 0.4053704,
+          "rows_seen": 7
         },
         {
           "id": 237864,
@@ -5600,14 +5318,14 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.30166666666788766,
+          "fill_rate": 0.3016666666671494,
           "rows_seen": 7
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.13870373333333333,
+          "rows_seen": 3
         },
         {
           "id": 445022,
@@ -5630,8 +5348,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.13870373333333333,
+          "rows_seen": 3
         },
         {
           "id": 237863,
@@ -5654,20 +5372,20 @@
         {
           "id": 338148,
           "du_name": "Akureyri #2",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 4
+          "fill_rate": 0.135,
+          "rows_seen": 3
         },
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.23500000000000001,
-          "rows_seen": 4
+          "fill_rate": 0.2720370666666667,
+          "rows_seen": 5
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.07203706666666668,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -5714,8 +5432,8 @@
         {
           "id": 569050,
           "du_name": "Glerártorg_#1",
-          "fill_rate": 0.20166666666666666,
-          "rows_seen": 5
+          "fill_rate": 0.16833333333333333,
+          "rows_seen": 4
         },
         {
           "id": 569051,
@@ -5726,8 +5444,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.5016666666666666,
-          "rows_seen": 8
+          "fill_rate": 0.5387037333333333,
+          "rows_seen": 9
         },
         {
           "id": 820087,
@@ -5786,8 +5504,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.10370373333333333,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -5816,8 +5534,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.635,
-          "rows_seen": 10
+          "fill_rate": 0.6720370666666666,
+          "rows_seen": 11
         },
         {
           "id": 237864,
@@ -5858,14 +5576,14 @@
         {
           "id": 251695,
           "du_name": "Njarðarbraut_Njarðarbraut 1",
-          "fill_rate": 0.33499999999999996,
-          "rows_seen": 6
+          "fill_rate": 0.30166666666666664,
+          "rows_seen": 5
         },
         {
           "id": 237872,
           "du_name": "Njarðarbraut_Njarðarbraut 2",
-          "fill_rate": 0.135,
-          "rows_seen": 3
+          "fill_rate": 0.10166666666666667,
+          "rows_seen": 2
         },
         {
           "id": 820085,
@@ -5882,14 +5600,14 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.25722222222311786,
+          "fill_rate": 0.25722222222296287,
           "rows_seen": 7
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.235,
-          "rows_seen": 5
+          "fill_rate": 0.27203706666666666,
+          "rows_seen": 6
         },
         {
           "id": 445022,
@@ -5912,8 +5630,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.33499999999999996,
-          "rows_seen": 6
+          "fill_rate": 0.3720370666666667,
+          "rows_seen": 7
         },
         {
           "id": 237863,
@@ -5942,14 +5660,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 3
+          "fill_rate": 0.2053704,
+          "rows_seen": 4
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.07203706666666668,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -6008,8 +5726,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.43499999999999994,
-          "rows_seen": 7
+          "fill_rate": 0.47203706666666667,
+          "rows_seen": 8
         },
         {
           "id": 820087,
@@ -6068,8 +5786,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.10370373333333333,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -6098,8 +5816,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.3683333333333333,
-          "rows_seen": 6
+          "fill_rate": 0.4053704,
+          "rows_seen": 7
         },
         {
           "id": 237864,
@@ -6140,14 +5858,14 @@
         {
           "id": 251695,
           "du_name": "Njarðarbraut_Njarðarbraut 1",
-          "fill_rate": 0.3016666666666667,
-          "rows_seen": 6
+          "fill_rate": 0.26833333333333337,
+          "rows_seen": 5
         },
         {
           "id": 237872,
           "du_name": "Njarðarbraut_Njarðarbraut 2",
-          "fill_rate": 0.3016666666666667,
-          "rows_seen": 6
+          "fill_rate": 0.26833333333333337,
+          "rows_seen": 5
         },
         {
           "id": 820085,
@@ -6164,13 +5882,13 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.3461111111120067,
-          "rows_seen": 9
+          "fill_rate": 0.3238888888892379,
+          "rows_seen": 8
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.10166666666666666,
+          "fill_rate": 0.1053704,
           "rows_seen": 3
         },
         {
@@ -6194,8 +5912,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.20166666666666666,
-          "rows_seen": 4
+          "fill_rate": 0.23870373333333333,
+          "rows_seen": 5
         },
         {
           "id": 237863,
@@ -6218,20 +5936,20 @@
         {
           "id": 338148,
           "du_name": "Akureyri #2",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 4
+          "fill_rate": 0.135,
+          "rows_seen": 3
         },
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 3
+          "fill_rate": 0.2053704,
+          "rows_seen": 4
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.07203706666666668,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -6278,8 +5996,8 @@
         {
           "id": 569050,
           "du_name": "Glerártorg_#1",
-          "fill_rate": 0.20166666666666666,
-          "rows_seen": 5
+          "fill_rate": 0.16833333333333333,
+          "rows_seen": 4
         },
         {
           "id": 569051,
@@ -6290,8 +6008,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.5016666666666666,
-          "rows_seen": 8
+          "fill_rate": 0.5387037333333333,
+          "rows_seen": 9
         },
         {
           "id": 820087,
@@ -6350,8 +6068,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.10370373333333333,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -6380,8 +6098,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.5349999999999999,
-          "rows_seen": 9
+          "fill_rate": 0.5720370666666666,
+          "rows_seen": 10
         },
         {
           "id": 237864,
@@ -6446,14 +6164,14 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.2794444444452005,
+          "fill_rate": 0.2794444444450466,
           "rows_seen": 7
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.06833333333333333,
-          "rows_seen": 2
+          "fill_rate": 0.1053704,
+          "rows_seen": 3
         },
         {
           "id": 445022,
@@ -6476,8 +6194,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.46833333333333327,
-          "rows_seen": 8
+          "fill_rate": 0.5053704,
+          "rows_seen": 9
         },
         {
           "id": 237863,
@@ -6506,14 +6224,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.23500000000000001,
-          "rows_seen": 4
+          "fill_rate": 0.2720370666666667,
+          "rows_seen": 5
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.07203706666666668,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -6572,8 +6290,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.5683333333333334,
-          "rows_seen": 9
+          "fill_rate": 0.6053704000000001,
+          "rows_seen": 10
         },
         {
           "id": 820087,
@@ -6632,8 +6350,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.10370373333333333,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -6662,8 +6380,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.5349999999999999,
-          "rows_seen": 9
+          "fill_rate": 0.5720370666666666,
+          "rows_seen": 10
         },
         {
           "id": 237864,
@@ -6728,13 +6446,13 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.4127777777782983,
-          "rows_seen": 11
+          "fill_rate": 0.390555555555759,
+          "rows_seen": 10
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.2683333333333333,
+          "fill_rate": 0.27203706666666666,
           "rows_seen": 6
         },
         {
@@ -6758,8 +6476,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.20166666666666666,
-          "rows_seen": 4
+          "fill_rate": 0.23870373333333333,
+          "rows_seen": 5
         },
         {
           "id": 237863,
@@ -6788,14 +6506,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.13870373333333333,
+          "rows_seen": 3
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.07203706666666668,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -6854,8 +6572,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.5683333333333334,
-          "rows_seen": 9
+          "fill_rate": 0.6053704000000001,
+          "rows_seen": 10
         },
         {
           "id": 820087,
@@ -6914,8 +6632,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.10370373333333333,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -6944,8 +6662,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.33499999999999996,
-          "rows_seen": 6
+          "fill_rate": 0.3720370666666667,
+          "rows_seen": 7
         },
         {
           "id": 237864,
@@ -7010,13 +6728,13 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.3683333333336811,
-          "rows_seen": 10
+          "fill_rate": 0.34611111111140686,
+          "rows_seen": 9
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.13499999999999998,
+          "fill_rate": 0.13870373333333333,
           "rows_seen": 4
         },
         {
@@ -7040,8 +6758,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.26833333333333337,
-          "rows_seen": 5
+          "fill_rate": 0.30537040000000004,
+          "rows_seen": 6
         },
         {
           "id": 237863,
@@ -7070,14 +6788,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.07203706666666668,
+          "rows_seen": 2
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.07203706666666668,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -7136,8 +6854,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.3683333333333333,
-          "rows_seen": 6
+          "fill_rate": 0.4053704,
+          "rows_seen": 7
         },
         {
           "id": 820087,
@@ -7196,8 +6914,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.10370373333333333,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -7226,8 +6944,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.23500000000000001,
-          "rows_seen": 4
+          "fill_rate": 0.2720370666666667,
+          "rows_seen": 5
         },
         {
           "id": 237864,
@@ -7268,14 +6986,14 @@
         {
           "id": 251695,
           "du_name": "Njarðarbraut_Njarðarbraut 1",
-          "fill_rate": 0.3016666666666667,
-          "rows_seen": 6
+          "fill_rate": 0.26833333333333337,
+          "rows_seen": 5
         },
         {
           "id": 237872,
           "du_name": "Njarðarbraut_Njarðarbraut 2",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 4
+          "fill_rate": 0.135,
+          "rows_seen": 3
         },
         {
           "id": 820085,
@@ -7292,14 +7010,14 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.3238888888899395,
+          "fill_rate": 0.3238888888892675,
           "rows_seen": 8
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.135,
-          "rows_seen": 3
+          "fill_rate": 0.17203706666666665,
+          "rows_seen": 4
         },
         {
           "id": 445022,
@@ -7322,8 +7040,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.135,
-          "rows_seen": 3
+          "fill_rate": 0.17203706666666665,
+          "rows_seen": 4
         },
         {
           "id": 237863,
@@ -7352,14 +7070,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.0627778,
+          "rows_seen": 2
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.0627778,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -7418,8 +7136,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.30166666666666664,
-          "rows_seen": 5
+          "fill_rate": 0.32944446666666666,
+          "rows_seen": 6
         },
         {
           "id": 820087,
@@ -7478,8 +7196,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.09444446666666666,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -7508,8 +7226,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.23500000000000001,
-          "rows_seen": 4
+          "fill_rate": 0.2627778,
+          "rows_seen": 5
         },
         {
           "id": 237864,
@@ -7574,13 +7292,13 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.27944444444585237,
-          "rows_seen": 7
+          "fill_rate": 0.2572222222228244,
+          "rows_seen": 6
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.135,
+          "fill_rate": 0.12944446666666667,
           "rows_seen": 3
         },
         {
@@ -7604,8 +7322,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.0627778,
+          "rows_seen": 2
         },
         {
           "id": 237863,
@@ -7622,8 +7340,8 @@
         {
           "id": 237870,
           "du_name": "Akureyri #1",
-          "fill_rate": 0.235,
-          "rows_seen": 5
+          "fill_rate": 0.20166666666666666,
+          "rows_seen": 4
         },
         {
           "id": 338148,
@@ -7634,14 +7352,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.12944446666666667,
+          "rows_seen": 3
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.0627778,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -7694,14 +7412,14 @@
         {
           "id": 569051,
           "du_name": "Glerártorg_#2",
-          "fill_rate": 0.2333333333333333,
-          "rows_seen": 5
+          "fill_rate": 0.19999999999999998,
+          "rows_seen": 4
         },
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.3683333333333333,
-          "rows_seen": 6
+          "fill_rate": 0.3961111333333333,
+          "rows_seen": 7
         },
         {
           "id": 820087,
@@ -7760,8 +7478,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.09444446666666666,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -7790,8 +7508,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.43499999999999994,
-          "rows_seen": 7
+          "fill_rate": 0.46277779999999996,
+          "rows_seen": 8
         },
         {
           "id": 237864,
@@ -7856,13 +7574,13 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.27944444444520045,
-          "rows_seen": 8
+          "fill_rate": 0.2572222222228244,
+          "rows_seen": 7
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.13499999999999998,
+          "fill_rate": 0.12944446666666665,
           "rows_seen": 4
         },
         {
@@ -7886,8 +7604,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.20166666666666666,
-          "rows_seen": 4
+          "fill_rate": 0.22944446666666665,
+          "rows_seen": 5
         },
         {
           "id": 237863,
@@ -7916,14 +7634,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.12944446666666667,
+          "rows_seen": 3
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.12944446666666667,
+          "rows_seen": 3
         },
         {
           "id": 237046,
@@ -7982,8 +7700,8 @@
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.3683333333333333,
-          "rows_seen": 6
+          "fill_rate": 0.3961111333333333,
+          "rows_seen": 7
         },
         {
           "id": 820087,
@@ -8042,8 +7760,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.09444446666666666,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -8072,8 +7790,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.43499999999999994,
-          "rows_seen": 7
+          "fill_rate": 0.46277779999999996,
+          "rows_seen": 8
         },
         {
           "id": 237864,
@@ -8114,14 +7832,14 @@
         {
           "id": 251695,
           "du_name": "Njarðarbraut_Njarðarbraut 1",
-          "fill_rate": 0.16833333333333333,
-          "rows_seen": 4
+          "fill_rate": 0.135,
+          "rows_seen": 3
         },
         {
           "id": 237872,
           "du_name": "Njarðarbraut_Njarðarbraut 2",
-          "fill_rate": 0.235,
-          "rows_seen": 5
+          "fill_rate": 0.20166666666666666,
+          "rows_seen": 4
         },
         {
           "id": 820085,
@@ -8138,14 +7856,14 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.27944444444585237,
+          "fill_rate": 0.2794444444450466,
           "rows_seen": 7
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.135,
-          "rows_seen": 3
+          "fill_rate": 0.1627778,
+          "rows_seen": 4
         },
         {
           "id": 445022,
@@ -8168,8 +7886,8 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.26833333333333337,
-          "rows_seen": 5
+          "fill_rate": 0.2961111333333334,
+          "rows_seen": 6
         },
         {
           "id": 237863,
@@ -8186,8 +7904,8 @@
         {
           "id": 237870,
           "du_name": "Akureyri #1",
-          "fill_rate": 0.235,
-          "rows_seen": 5
+          "fill_rate": 0.20166666666666666,
+          "rows_seen": 4
         },
         {
           "id": 338148,
@@ -8198,14 +7916,14 @@
         {
           "id": 406591,
           "du_name": "Borgartún",
-          "fill_rate": 0.10166666666666667,
-          "rows_seen": 2
+          "fill_rate": 0.12944446666666667,
+          "rows_seen": 3
         },
         {
           "id": 237865,
           "du_name": "Breiðholt #1",
-          "fill_rate": 0.035,
-          "rows_seen": 1
+          "fill_rate": 0.0627778,
+          "rows_seen": 2
         },
         {
           "id": 237046,
@@ -8258,14 +7976,14 @@
         {
           "id": 569051,
           "du_name": "Glerártorg_#2",
-          "fill_rate": 0.2333333333333333,
-          "rows_seen": 5
+          "fill_rate": 0.19999999999999998,
+          "rows_seen": 4
         },
         {
           "id": 237871,
           "du_name": "Grandi",
-          "fill_rate": 0.3683333333333333,
-          "rows_seen": 6
+          "fill_rate": 0.3961111333333333,
+          "rows_seen": 7
         },
         {
           "id": 820087,
@@ -8324,8 +8042,8 @@
         {
           "id": 235465,
           "du_name": "Höfðabakki_#2",
-          "fill_rate": 0.06666666666666667,
-          "rows_seen": 1
+          "fill_rate": 0.09444446666666666,
+          "rows_seen": 2
         },
         {
           "id": 598440,
@@ -8354,8 +8072,8 @@
         {
           "id": 235463,
           "du_name": "Kaplakriki #1",
-          "fill_rate": 0.5349999999999999,
-          "rows_seen": 9
+          "fill_rate": 0.5627777999999999,
+          "rows_seen": 10
         },
         {
           "id": 237864,
@@ -8396,14 +8114,14 @@
         {
           "id": 251695,
           "du_name": "Njarðarbraut_Njarðarbraut 1",
-          "fill_rate": 0.20166666666666666,
-          "rows_seen": 4
+          "fill_rate": 0.16833333333333333,
+          "rows_seen": 3
         },
         {
           "id": 237872,
           "du_name": "Njarðarbraut_Njarðarbraut 2",
-          "fill_rate": 0.135,
-          "rows_seen": 3
+          "fill_rate": 0.10166666666666667,
+          "rows_seen": 2
         },
         {
           "id": 820085,
@@ -8420,13 +8138,13 @@
         {
           "id": 237868,
           "du_name": "Selfoss #1",
-          "fill_rate": 0.3016666666672984,
-          "rows_seen": 8
+          "fill_rate": 0.27944444444492716,
+          "rows_seen": 7
         },
         {
           "id": 237869,
           "du_name": "Selfoss #2",
-          "fill_rate": 0.16833333333333333,
+          "fill_rate": 0.1627778,
           "rows_seen": 4
         },
         {
@@ -8450,14 +8168,296 @@
         {
           "id": 235462,
           "du_name": "Vesturlandsvegur #1",
-          "fill_rate": 0.26833333333333337,
-          "rows_seen": 5
+          "fill_rate": 0.2961111333333334,
+          "rows_seen": 6
         },
         {
           "id": 237863,
           "du_name": "Vesturlandsvegur #2",
           "fill_rate": 0.26833333333333337,
           "rows_seen": 5
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "count": 46,
+      "rows": [
+        {
+          "id": 237870,
+          "du_name": "Akureyri #1",
+          "fill_rate": 0.20166666666666666,
+          "rows_seen": 4
+        },
+        {
+          "id": 338148,
+          "du_name": "Akureyri #2",
+          "fill_rate": 0.06833333333333333,
+          "rows_seen": 2
+        },
+        {
+          "id": 406591,
+          "du_name": "Borgartún",
+          "fill_rate": 0.19611113333333333,
+          "rows_seen": 4
+        },
+        {
+          "id": 237865,
+          "du_name": "Breiðholt #1",
+          "fill_rate": 0.0627778,
+          "rows_seen": 2
+        },
+        {
+          "id": 237046,
+          "du_name": "Breiðholt #2",
+          "fill_rate": 0,
+          "rows_seen": 0
+        },
+        {
+          "id": 235464,
+          "du_name": "Egilshöll_#1",
+          "fill_rate": 0.13333333333333333,
+          "rows_seen": 2
+        },
+        {
+          "id": 801862,
+          "du_name": "Egilshöll_#2",
+          "fill_rate": 0.06666666666666667,
+          "rows_seen": 1
+        },
+        {
+          "id": 441742,
+          "du_name": "Einhella",
+          "fill_rate": 0.16833333333333333,
+          "rows_seen": 3
+        },
+        {
+          "id": 456840,
+          "du_name": "Fjarðarhraun",
+          "fill_rate": 0.1,
+          "rows_seen": 2
+        },
+        {
+          "id": 321889,
+          "du_name": "Frumherji - Reykjanesbær",
+          "fill_rate": 0.13336666666666666,
+          "rows_seen": 2
+        },
+        {
+          "id": 321888,
+          "du_name": "Frumherji - Selfoss",
+          "fill_rate": 0.2,
+          "rows_seen": 3
+        },
+        {
+          "id": 569050,
+          "du_name": "Glerártorg_#1",
+          "fill_rate": 0.26833333333333337,
+          "rows_seen": 5
+        },
+        {
+          "id": 569051,
+          "du_name": "Glerártorg_#2",
+          "fill_rate": 0.03333333333333333,
+          "rows_seen": 1
+        },
+        {
+          "id": 237871,
+          "du_name": "Grandi",
+          "fill_rate": 0.46277779999999996,
+          "rows_seen": 8
+        },
+        {
+          "id": 820087,
+          "du_name": "Grensásvegur",
+          "fill_rate": 0,
+          "rows_seen": 0
+        },
+        {
+          "id": 237892,
+          "du_name": "Hæðasmári #1",
+          "fill_rate": 0.2,
+          "rows_seen": 3
+        },
+        {
+          "id": 331110,
+          "du_name": "Hæðasmári Standur - Portrait",
+          "fill_rate": 0.03333333333333333,
+          "rows_seen": 1
+        },
+        {
+          "id": 527246,
+          "du_name": "Hafnartorg_#1 Inngangur",
+          "fill_rate": 0.26041666666666663,
+          "rows_seen": 3
+        },
+        {
+          "id": 527245,
+          "du_name": "Hafnartorg #2 Lengja",
+          "fill_rate": 0.34374999999999994,
+          "rows_seen": 4
+        },
+        {
+          "id": 527247,
+          "du_name": "Hafnartorg_#3 Greiðsluvél",
+          "fill_rate": 0.16666666666666666,
+          "rows_seen": 2
+        },
+        {
+          "id": 527254,
+          "du_name": "Hafnartorg_#4 Kubbur",
+          "fill_rate": 0.26041666666666663,
+          "rows_seen": 3
+        },
+        {
+          "id": 438452,
+          "du_name": "Hagasmári",
+          "fill_rate": 0.06666666666666667,
+          "rows_seen": 1
+        },
+        {
+          "id": 235466,
+          "du_name": "Höfðabakki_#1",
+          "fill_rate": 0.10166666666666667,
+          "rows_seen": 2
+        },
+        {
+          "id": 235465,
+          "du_name": "Höfðabakki_#2",
+          "fill_rate": 0.09444446666666666,
+          "rows_seen": 2
+        },
+        {
+          "id": 598440,
+          "du_name": "Höfðatorg_#1 Inngangur",
+          "fill_rate": 0,
+          "rows_seen": 0
+        },
+        {
+          "id": 598441,
+          "du_name": "Höfðatorg_#2 Lengja",
+          "fill_rate": 0,
+          "rows_seen": 0
+        },
+        {
+          "id": 638560,
+          "du_name": "Höfðatorg #3",
+          "fill_rate": 0,
+          "rows_seen": 0
+        },
+        {
+          "id": 598442,
+          "du_name": "Höfðatorg_#4 Kubbur",
+          "fill_rate": 0,
+          "rows_seen": 0
+        },
+        {
+          "id": 235463,
+          "du_name": "Kaplakriki #1",
+          "fill_rate": 0.3627778,
+          "rows_seen": 7
+        },
+        {
+          "id": 237864,
+          "du_name": "Kaplakriki #2",
+          "fill_rate": 0.4333333333333333,
+          "rows_seen": 4
+        },
+        {
+          "id": 319979,
+          "du_name": "Kaplakriki #3",
+          "fill_rate": 0.16833333333333333,
+          "rows_seen": 3
+        },
+        {
+          "id": 408992,
+          "du_name": "Litlatún #1",
+          "fill_rate": 0.2,
+          "rows_seen": 3
+        },
+        {
+          "id": 480851,
+          "du_name": "Lyfjaval - Suðurfell",
+          "fill_rate": 0.13333333333333333,
+          "rows_seen": 2
+        },
+        {
+          "id": 331111,
+          "du_name": "Lyfjaval - Vesturlandsvegur",
+          "fill_rate": 0.06666666666666667,
+          "rows_seen": 1
+        },
+        {
+          "id": 820086,
+          "du_name": "Mosfellsbær",
+          "fill_rate": 0,
+          "rows_seen": 0
+        },
+        {
+          "id": 251695,
+          "du_name": "Njarðarbraut_Njarðarbraut 1",
+          "fill_rate": 0.135,
+          "rows_seen": 3
+        },
+        {
+          "id": 237872,
+          "du_name": "Njarðarbraut_Njarðarbraut 2",
+          "fill_rate": 0.26833333333333337,
+          "rows_seen": 5
+        },
+        {
+          "id": 820085,
+          "du_name": "Sæbraut - Duggovogur_#1",
+          "fill_rate": 0,
+          "rows_seen": 0
+        },
+        {
+          "id": 820084,
+          "du_name": "Sæbraut - Duggovogur_#2",
+          "fill_rate": 0,
+          "rows_seen": 0
+        },
+        {
+          "id": 237868,
+          "du_name": "Selfoss #1",
+          "fill_rate": 0.3461111111114601,
+          "rows_seen": 9
+        },
+        {
+          "id": 237869,
+          "du_name": "Selfoss #2",
+          "fill_rate": 0.19611113333333333,
+          "rows_seen": 5
+        },
+        {
+          "id": 445022,
+          "du_name": "Smáratorg #1",
+          "fill_rate": 0.06666666666666667,
+          "rows_seen": 1
+        },
+        {
+          "id": 445023,
+          "du_name": "Smáratorg #2",
+          "fill_rate": 0,
+          "rows_seen": 0
+        },
+        {
+          "id": 490445,
+          "du_name": "Vestmannaeyjar",
+          "fill_rate": 0.06666666666666667,
+          "rows_seen": 1
+        },
+        {
+          "id": 235462,
+          "du_name": "Vesturlandsvegur #1",
+          "fill_rate": 0.22944446666666665,
+          "rows_seen": 5
+        },
+        {
+          "id": 237863,
+          "du_name": "Vesturlandsvegur #2",
+          "fill_rate": 0.135,
+          "rows_seen": 3
         }
       ]
     }
