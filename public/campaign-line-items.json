@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T18:16:42.093Z",
+  "generated_at": "2026-12-25T01:03:02.554Z",
   "scope": {
-    "report_start_date": "2026-12-24",
+    "report_start_date": "2026-12-25",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 394,
-    "unique_items": 174,
+    "items_seen": 390,
+    "unique_items": 170,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -39,7 +39,7 @@
       "price": 2372500,
       "start_date": "2027-01-23",
       "end_date": "2028-01-22",
-      "seen_count": 13
+      "seen_count": 14
     },
     {
       "campaign_name": "Alvogen - samningur / jan til des 2026",
@@ -327,14 +327,6 @@
       "price": 43500,
       "start_date": "2026-12-28",
       "end_date": "2026-12-28",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 24. des - Fim / 12x1",
-      "price": 76500,
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
       "seen_count": 1
     },
     {
@@ -970,14 +962,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "NOR11-Maggi Berg",
-      "line_item_name": "Maggi berg",
-      "price": 734800,
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-24",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Nova. Glerártorg árssamningu.",
       "line_item_name": "Nova. Glerártorg árssamningu.",
       "price": 2340000,
@@ -1031,7 +1015,7 @@
       "price": 135625,
       "start_date": "2027-01-17",
       "end_date": "2027-01-23",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Orkan - Janúar 2027",
@@ -1107,14 +1091,6 @@
     },
     {
       "campaign_name": "Pris/Drangasamningur janúar 2027",
-      "line_item_name": "HOF 1",
-      "price": 115000,
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-24",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Pris/Drangasamningur janúar 2027",
       "line_item_name": "HOF 2",
       "price": 60000,
       "start_date": "2026-12-02",
@@ -1124,7 +1100,7 @@
     {
       "campaign_name": "Ratsjá/66nord/Akureyri",
       "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 71500,
+      "price": 409500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
       "seen_count": 1
@@ -1132,7 +1108,7 @@
     {
       "campaign_name": "Ratsjá/66nord/Akureyri",
       "line_item_name": "Ratsjá/66nord/Akureyri",
-      "price": 409500,
+      "price": 71500,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
       "seen_count": 1
@@ -1248,14 +1224,6 @@
       "start_date": "2026-10-01",
       "end_date": "2027-09-30",
       "seen_count": 10
-    },
-    {
-      "campaign_name": "Sky Lagoon / Datera - desember 2026",
-      "line_item_name": "Sky Lagoon / 17. til 24. des / Hafnartorg 1 (1 og ¼ hólf alla daga)",
-      "price": 20160,
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-24",
-      "seen_count": 1
     },
     {
       "campaign_name": "Sky Lagoon / Datera - desember 2026",
