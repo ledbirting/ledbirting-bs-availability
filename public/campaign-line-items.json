@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T21:22:14.897Z",
+  "generated_at": "2026-12-27T04:15:27.608Z",
   "scope": {
-    "report_start_date": "2026-12-26",
+    "report_start_date": "2026-12-27",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 386,
-    "unique_items": 166,
+    "items_seen": 383,
+    "unique_items": 163,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -554,14 +554,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "FVSA Jólakveðja.",
-      "line_item_name": "FVSA Jólakveðja. KA1. GLT1",
-      "price": 52000,
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-26",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Gæludýr / Hvíta húsið -  des 2026",
       "line_item_name": "Gæludýr / 28. des til 2. jan / Mán, Mið, Lau / GLER1",
       "price": 19500,
@@ -858,14 +850,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Lottó 76M - Getspá  / Ennemm - 23. til 26. des 2026",
-      "line_item_name": "Lottó 76M - Getspá  / Ennemm - 26. des til kl. 18",
-      "price": 73996.88,
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Lýsi - jan 2027",
       "line_item_name": "Lýsi / GRA - alla daga",
       "price": 112500,
@@ -1071,14 +1055,6 @@
       "price": 100800,
       "start_date": "2026-12-31",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Pris/Drangasamningur janúar 2027",
-      "line_item_name": "HOF 2",
-      "price": 60000,
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-26",
       "seen_count": 1
     },
     {
