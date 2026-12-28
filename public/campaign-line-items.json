@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T19:25:19.451Z",
+  "generated_at": "2026-12-28T00:33:43.074Z",
   "scope": {
-    "report_start_date": "2026-12-27",
+    "report_start_date": "2026-12-28",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 383,
-    "unique_items": 163,
+    "items_seen": 379,
+    "unique_items": 159,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -707,14 +707,6 @@
     },
     {
       "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 27. des / 6x1",
-      "price": 44000,
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
       "line_item_name": "IKEA - 29. des / 5x1",
       "price": 31000,
       "start_date": "2026-12-29",
@@ -744,14 +736,6 @@
       "start_date": "2027-01-01",
       "end_date": "2027-02-28",
       "seen_count": 3
-    },
-    {
-      "campaign_name": "Ilva lang tima AKU 1-GLE 2",
-      "line_item_name": "Ilva lang tima AKU 1-GLE 2",
-      "price": 0,
-      "start_date": "2026-06-12",
-      "end_date": "2026-12-31",
-      "seen_count": 1
     },
     {
       "campaign_name": "Jysk 02-12 jan.",
@@ -954,14 +938,6 @@
       "seen_count": 9
     },
     {
-      "campaign_name": "Orkan - Desember - 2026",
-      "line_item_name": "Vika 52 (53)- A",
-      "price": 427500,
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-27",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Orkan - Janúar 2027",
       "line_item_name": "V1",
       "price": 348750,
@@ -1015,14 +991,6 @@
       "price": 16000,
       "start_date": "2026-12-27",
       "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
-      "line_item_name": "Pipar. Landsbjörg Flugeldar.27 des. AK1/2-GLT1/2-GRI-KAPLA1-VLV1-KEV1-VMEY.",
-      "price": 84500,
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-27",
       "seen_count": 1
     },
     {
