@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:31:07.623Z",
+  "generated_at": "2026-12-29T21:43:14.958Z",
   "scope": {
     "report_start_date": "2026-12-29",
     "report_end_date": "2099-12-31",
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 558,
-    "unique_items": 218,
+    "items_seen": 570,
+    "unique_items": 230,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -1279,6 +1279,102 @@
       "price": 14000,
       "start_date": "2027-01-22",
       "end_date": "2027-01-22",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "line_item_name": "Myllan / Datera - 13. jan / 7x1",
+      "price": 48000,
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "line_item_name": "Myllan / Datera - 14. jan / 7x1",
+      "price": 43500,
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "line_item_name": "Myllan / Datera - 15. jan / 7x1",
+      "price": 46000,
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "line_item_name": "Myllan / Datera - 16. jan / 7x1",
+      "price": 45500,
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "line_item_name": "Myllan / Datera - 20. jan / 7x1",
+      "price": 50500,
+      "start_date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "line_item_name": "Myllan / Datera - 21. jan / 7x1",
+      "price": 45500,
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "line_item_name": "Myllan / Datera - 22. jan / 7x1",
+      "price": 48500,
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "line_item_name": "Myllan / Datera - 23. jan / 8x1",
+      "price": 56000,
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "line_item_name": "Myllan / Datera - 5. jan / 8x1",
+      "price": 53500,
+      "start_date": "2027-01-05",
+      "end_date": "2027-01-05",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "line_item_name": "Myllan / Datera - 6. jan / 7x1",
+      "price": 50500,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "line_item_name": "Myllan / Datera - 7. jan / 7x1",
+      "price": 48500,
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "line_item_name": "Myllan / Datera - 8. jan / 7x1",
+      "price": 45500,
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
       "seen_count": 1
     },
     {
