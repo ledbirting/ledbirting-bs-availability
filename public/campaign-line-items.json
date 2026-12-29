@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:52:53.700Z",
+  "generated_at": "2026-12-29T14:31:07.623Z",
   "scope": {
     "report_start_date": "2026-12-29",
     "report_end_date": "2099-12-31",
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 491,
-    "unique_items": 211,
+    "items_seen": 558,
+    "unique_items": 218,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -304,6 +304,14 @@
       "start_date": "2027-09-01",
       "end_date": "2027-09-30",
       "seen_count": 2
+    },
+    {
+      "campaign_name": "Artasan - Rebekka - Tækifærispakki B",
+      "line_item_name": "Artasan",
+      "price": 609000,
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-24",
+      "seen_count": 1
     },
     {
       "campaign_name": "Artasan -Sóley - Hæðasmári - 2026",
@@ -626,6 +634,14 @@
       "seen_count": 3
     },
     {
+      "campaign_name": "ELKO Glerártorg árssamningur",
+      "line_item_name": "ELKO",
+      "price": 2372500,
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31",
+      "seen_count": 13
+    },
+    {
       "campaign_name": "Eyesland (samningur) - mars '26 til feb '27",
       "line_item_name": "Eyesland - Grandi / GRA / Fim, Fös / (aukahólf)",
       "price": 780000,
@@ -640,6 +656,22 @@
       "start_date": "2026-03-01",
       "end_date": "2027-02-28",
       "seen_count": 2
+    },
+    {
+      "campaign_name": "Eyesland (samningur) - mars '27 til feb '28",
+      "line_item_name": "Eyesland - Grandi / GRA / Fim, Fös / (aukahólf)",
+      "price": 780000,
+      "start_date": "2027-03-01",
+      "end_date": "2028-02-29",
+      "seen_count": 13
+    },
+    {
+      "campaign_name": "Eyesland (samningur) - mars '27 til feb '28",
+      "line_item_name": "Eyesland - Grandi / GRA / Mán, Þri, Mið, Fim, Fös",
+      "price": 1965000,
+      "start_date": "2027-03-01",
+      "end_date": "2028-02-29",
+      "seen_count": 13
     },
     {
       "campaign_name": "Farmers Market - 2026 - Grandi",
@@ -1133,8 +1165,8 @@
       "campaign_name": "Kavita - 2027 árssamningur",
       "line_item_name": "Kavita - Janúar",
       "price": 155000,
-      "start_date": "2027-01-04",
-      "end_date": "2027-01-08",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-16",
       "seen_count": 1
     },
     {
@@ -1186,11 +1218,43 @@
       "seen_count": 1
     },
     {
+      "campaign_name": "Krónan árssamingur. 2027",
+      "line_item_name": "Krónan  Grandi 2 x birtingar.",
+      "price": 3135000,
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31",
+      "seen_count": 13
+    },
+    {
       "campaign_name": "Löður Desember 2026",
       "line_item_name": "Vika 53",
       "price": 84000,
       "start_date": "2026-12-26",
       "end_date": "2026-12-30",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Lottó 110M - Getspá  / Ennemm - 31. des 2026 til 2. jan 2027",
+      "line_item_name": "Lottó 110M - Getspá  / Ennemm - 1. jan",
+      "price": 93975,
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Lottó 110M - Getspá  / Ennemm - 31. des 2026 til 2. jan 2027",
+      "line_item_name": "Lottó 110M - Getspá  / Ennemm - 2. jan til kl. 18",
+      "price": 88512.19,
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "seen_count": 1
+    },
+    {
+      "campaign_name": "Lottó 110M - Getspá  / Ennemm - 31. des 2026 til 2. jan 2027",
+      "line_item_name": "Lottó 110M - Getspá  / Ennemm - 31. des",
+      "price": 97162.5,
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
       "seen_count": 1
     },
     {
@@ -1242,20 +1306,12 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "N1 mótið 30 júní - 03 júlí.",
-      "line_item_name": "N1 mótið. Stelpur",
-      "price": 396000,
-      "start_date": "2027-08-06",
-      "end_date": "2027-08-08",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "N1 mótið 30 júní - 03 júlí.",
-      "line_item_name": "N1 mótið. Strákar",
-      "price": 288000,
-      "start_date": "2027-06-30",
-      "end_date": "2027-07-03",
-      "seen_count": 1
+      "campaign_name": "N1 Glerártorg samningur.",
+      "line_item_name": "N1 Glerártorg.",
+      "price": 2372500,
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31",
+      "seen_count": 13
     },
     {
       "campaign_name": "Nói Siríus - Nóa Kropp yfir hátíðarnar / Digido - des 2026",
