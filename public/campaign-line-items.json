@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T21:57:52.871Z",
+  "generated_at": "2026-12-29T05:52:53.700Z",
   "scope": {
-    "report_start_date": "2026-12-28",
+    "report_start_date": "2026-12-29",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 504,
-    "unique_items": 218,
+    "items_seen": 491,
+    "unique_items": 211,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -39,7 +39,7 @@
       "price": 2372500,
       "start_date": "2027-01-23",
       "end_date": "2028-01-22",
-      "seen_count": 14
+      "seen_count": 13
     },
     {
       "campaign_name": "Alvogen - samningur / jan til des 2026",
@@ -56,14 +56,6 @@
       "start_date": "2027-01-01",
       "end_date": "2027-12-31",
       "seen_count": 13
-    },
-    {
-      "campaign_name": "Apótekarinn / Hér & Nú media -lok des  2026",
-      "line_item_name": "Apótekarinn - 28. des / 10x1",
-      "price": 66000,
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
-      "seen_count": 1
     },
     {
       "campaign_name": "Apótekarinn / Hér & Nú media -lok des  2026",
@@ -338,14 +330,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Bestun -icetranssport feb-des-2026",
-      "line_item_name": "Bestun -icetranssport feb-des-2026",
-      "price": 187000,
-      "start_date": "2026-09-01",
-      "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Bestun /Dekra",
       "line_item_name": "Bestun /Dekra",
       "price": 154000,
@@ -455,22 +439,6 @@
       "price": 66000,
       "start_date": "2026-12-25",
       "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bókaveitan. Tilboð",
-      "line_item_name": "28 des. BT-GRI-HÆÐST-KAPLA1-SÆBR-SELF.",
-      "price": 43500,
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 28. des - Mán / 12x1",
-      "price": 77000,
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
       "seen_count": 1
     },
     {
@@ -663,7 +631,7 @@
       "price": 780000,
       "start_date": "2026-03-01",
       "end_date": "2027-02-28",
-      "seen_count": 3
+      "seen_count": 2
     },
     {
       "campaign_name": "Eyesland (samningur) - mars '26 til feb '27",
@@ -671,7 +639,7 @@
       "price": 1950000,
       "start_date": "2026-03-01",
       "end_date": "2027-02-28",
-      "seen_count": 3
+      "seen_count": 2
     },
     {
       "campaign_name": "Farmers Market - 2026 - Grandi",
@@ -703,7 +671,7 @@
       "price": 145200,
       "start_date": "2027-01-21",
       "end_date": "2027-01-27",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Fit food - janúar/febrúar",
@@ -1387,14 +1355,6 @@
     },
     {
       "campaign_name": "Pipar. Landsbjörg Flugeldar.",
-      "line_item_name": "Pipar. Landsbjörg Flugeldar.28 des. AK1/2-GLT1/2-GRI-KAPLA1/2-VLV1-KEV1/2-VMEY-SFS1/2-GB-HSMI",
-      "price": 99000,
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
       "line_item_name": "Pipar. Landsbjörg Flugeldar.29 des. AK1/2-GLT1/2-GRI-KAPLA1/2-VLV1-KEV1/2-VMEY-SFS1/2-GB-HSMI",
       "price": 110300,
       "start_date": "2026-12-29",
@@ -1431,7 +1391,7 @@
       "price": 150000,
       "start_date": "2027-01-21",
       "end_date": "2027-01-27",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Pure performance  - janúar/febrúar",
@@ -1602,14 +1562,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Sykurverk - Hátíðarkveðja",
-      "line_item_name": "Akureyri og Glerártorg",
-      "price": 136500,
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-28",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Sýn jóladagskrá.",
       "line_item_name": "Sýn 27/29 des.",
       "price": 90000,
@@ -1663,7 +1615,7 @@
       "price": 158000,
       "start_date": "2027-02-01",
       "end_date": "2027-02-28",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Varmi - janúar og febrúar",
@@ -1672,14 +1624,6 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-29",
       "seen_count": 2
-    },
-    {
-      "campaign_name": "Varmi - Nóv og des",
-      "line_item_name": "Varmi - Sept",
-      "price": 162400,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-29",
-      "seen_count": 1
     },
     {
       "campaign_name": "Verkfærasalan Akureyri langtima",
