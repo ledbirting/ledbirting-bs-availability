@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T21:43:14.958Z",
+  "generated_at": "2026-12-30T04:54:06.917Z",
   "scope": {
-    "report_start_date": "2026-12-29",
+    "report_start_date": "2026-12-30",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 570,
-    "unique_items": 230,
+    "items_seen": 564,
+    "unique_items": 223,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -56,14 +56,6 @@
       "start_date": "2027-01-01",
       "end_date": "2027-12-31",
       "seen_count": 13
-    },
-    {
-      "campaign_name": "Apótekarinn / Hér & Nú media -lok des  2026",
-      "line_item_name": "Apótekarinn - 29. des / 9x1",
-      "price": 58500,
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "seen_count": 1
     },
     {
       "campaign_name": "Apótekarinn / Hér & Nú media -lok des  2026",
@@ -451,14 +443,6 @@
     },
     {
       "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 29. des - Þri / 13x1",
-      "price": 82500,
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 30. des - Fim / 13x1",
       "price": 84500,
       "start_date": "2026-12-30",
@@ -631,7 +615,7 @@
       "price": 3198000,
       "start_date": "2026-03-01",
       "end_date": "2027-02-28",
-      "seen_count": 3
+      "seen_count": 2
     },
     {
       "campaign_name": "ELKO Glerártorg árssamningur",
@@ -674,14 +658,6 @@
       "seen_count": 13
     },
     {
-      "campaign_name": "Farmers Market - 2026 - Grandi",
-      "line_item_name": "Desember - 29 dagar",
-      "price": 217500,
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-29",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Farmers market (Flugur) - Grandi 2027",
       "line_item_name": "Farmers market (Flugur) - Grandi 2027",
       "price": 2722500,
@@ -711,7 +687,7 @@
       "price": 217800,
       "start_date": "2027-01-28",
       "end_date": "2027-02-03",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Fit food - janúar/febrúar",
@@ -743,14 +719,6 @@
       "price": 22500,
       "start_date": "2026-12-28",
       "end_date": "2027-01-02",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "GER samningur.",
-      "line_item_name": "GER samningur. des 20-30 des.. KA2 og GLT2 þriðjudagar",
-      "price": 26000,
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-31",
       "seen_count": 1
     },
     {
@@ -976,14 +944,6 @@
       "start_date": "2027-09-01",
       "end_date": "2027-09-30",
       "seen_count": 2
-    },
-    {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 29. des / 5x1",
-      "price": 31000,
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "seen_count": 1
     },
     {
       "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
@@ -1507,14 +1467,6 @@
     },
     {
       "campaign_name": "Pipar. Landsbjörg Flugeldar.",
-      "line_item_name": "Pipar. Landsbjörg Flugeldar.29 des. AK1/2-GLT1/2-GRI-KAPLA1/2-VLV1-KEV1/2-VMEY-SFS1/2-GB-HSMI",
-      "price": 110300,
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
       "line_item_name": "Pipar. Landsbjörg Flugeldar.30 des. AK1/2-GLT1/2-GRI-KAPLA1/2-VLV1-KEV1/2-VMEY-SFS1/2-GB-HSMI",
       "price": 110300,
       "start_date": "2026-12-30",
@@ -1551,7 +1503,7 @@
       "price": 332500,
       "start_date": "2027-01-28",
       "end_date": "2027-02-03",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Pure performance  - janúar/febrúar",
@@ -1711,14 +1663,6 @@
       "price": 34666.67,
       "start_date": "2026-12-31",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Sýn jóladagskrá.",
-      "line_item_name": "Sýn 27/29 des.",
-      "price": 90000,
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-29",
       "seen_count": 1
     },
     {
