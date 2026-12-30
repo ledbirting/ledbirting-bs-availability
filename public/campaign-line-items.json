@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:38:55.994Z",
+  "generated_at": "2026-12-30T21:01:41.847Z",
   "scope": {
     "report_start_date": "2026-12-30",
     "report_end_date": "2099-12-31",
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 564,
-    "unique_items": 222,
+    "items_seen": 566,
+    "unique_items": 223,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -1258,7 +1258,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "campaign_name": "Myllan - Lífskorn / Tækifærispakki B / Datera - jan  2027",
       "line_item_name": "Myllan / Datera - 13. jan / 7x1",
       "price": 48000,
       "start_date": "2027-01-13",
@@ -1266,7 +1266,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "campaign_name": "Myllan - Lífskorn / Tækifærispakki B / Datera - jan  2027",
       "line_item_name": "Myllan / Datera - 14. jan / 7x1",
       "price": 43500,
       "start_date": "2027-01-14",
@@ -1274,7 +1274,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "campaign_name": "Myllan - Lífskorn / Tækifærispakki B / Datera - jan  2027",
       "line_item_name": "Myllan / Datera - 15. jan / 7x1",
       "price": 46000,
       "start_date": "2027-01-15",
@@ -1282,7 +1282,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "campaign_name": "Myllan - Lífskorn / Tækifærispakki B / Datera - jan  2027",
       "line_item_name": "Myllan / Datera - 16. jan / 7x1",
       "price": 45500,
       "start_date": "2027-01-16",
@@ -1290,7 +1290,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "campaign_name": "Myllan - Lífskorn / Tækifærispakki B / Datera - jan  2027",
       "line_item_name": "Myllan / Datera - 20. jan / 7x1",
       "price": 50500,
       "start_date": "2027-01-20",
@@ -1298,7 +1298,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "campaign_name": "Myllan - Lífskorn / Tækifærispakki B / Datera - jan  2027",
       "line_item_name": "Myllan / Datera - 21. jan / 7x1",
       "price": 45500,
       "start_date": "2027-01-21",
@@ -1306,7 +1306,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "campaign_name": "Myllan - Lífskorn / Tækifærispakki B / Datera - jan  2027",
       "line_item_name": "Myllan / Datera - 22. jan / 7x1",
       "price": 48500,
       "start_date": "2027-01-22",
@@ -1314,7 +1314,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "campaign_name": "Myllan - Lífskorn / Tækifærispakki B / Datera - jan  2027",
       "line_item_name": "Myllan / Datera - 23. jan / 8x1",
       "price": 56000,
       "start_date": "2027-01-23",
@@ -1322,7 +1322,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "campaign_name": "Myllan - Lífskorn / Tækifærispakki B / Datera - jan  2027",
       "line_item_name": "Myllan / Datera - 5. jan / 8x1",
       "price": 53500,
       "start_date": "2027-01-05",
@@ -1330,7 +1330,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "campaign_name": "Myllan - Lífskorn / Tækifærispakki B / Datera - jan  2027",
       "line_item_name": "Myllan / Datera - 6. jan / 7x1",
       "price": 50500,
       "start_date": "2027-01-06",
@@ -1338,7 +1338,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "campaign_name": "Myllan - Lífskorn / Tækifærispakki B / Datera - jan  2027",
       "line_item_name": "Myllan / Datera - 7. jan / 7x1",
       "price": 48500,
       "start_date": "2027-01-07",
@@ -1346,7 +1346,7 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Myllan - Lífskorn / Datera - jan  2027",
+      "campaign_name": "Myllan - Lífskorn / Tækifærispakki B / Datera - jan  2027",
       "line_item_name": "Myllan / Datera - 8. jan / 7x1",
       "price": 45500,
       "start_date": "2027-01-08",
@@ -1728,6 +1728,14 @@
       "start_date": "2026-03-05",
       "end_date": "2028-04-05",
       "seen_count": 16
+    },
+    {
+      "campaign_name": "Tvist - Landsbankinn - Akureryi",
+      "line_item_name": "Akureyri og Glerártorg",
+      "price": 403000,
+      "start_date": "2027-01-25",
+      "end_date": "2027-02-24",
+      "seen_count": 2
     },
     {
       "campaign_name": "Varmi - janúar og febrúar",
