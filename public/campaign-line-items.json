@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T21:01:41.847Z",
+  "generated_at": "2026-12-31T04:57:38.602Z",
   "scope": {
-    "report_start_date": "2026-12-30",
+    "report_start_date": "2026-12-31",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 566,
-    "unique_items": 223,
+    "items_seen": 545,
+    "unique_items": 209,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -56,14 +56,6 @@
       "start_date": "2027-01-01",
       "end_date": "2027-12-31",
       "seen_count": 13
-    },
-    {
-      "campaign_name": "Apótekarinn / Hér & Nú media -lok des  2026",
-      "line_item_name": "Apótekarinn - 30. des / 9x1",
-      "price": 58500,
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "seen_count": 1
     },
     {
       "campaign_name": "Arion banki - Sparnaður / Digido - jan 2027",
@@ -127,7 +119,7 @@
       "price": 154000,
       "start_date": "2027-02-01",
       "end_date": "2027-02-28",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
@@ -239,7 +231,7 @@
       "price": 154000,
       "start_date": "2027-02-01",
       "end_date": "2027-02-28",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Artasan - Rebekka - Hæðasmári - Ássamningur",
@@ -442,22 +434,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Bókaveitan. Tilboð",
-      "line_item_name": "25/30 des. GLT1-GRENS-KAPLA2-GB-VLV1",
-      "price": 66000,
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Bónus / HN - des 2026",
-      "line_item_name": "Bónus 30. des - Fim / 13x1",
-      "price": 84500,
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Bónus / HN - des 2026",
       "line_item_name": "Bónus 31. des - Sun / 13x1",
       "price": 83500,
@@ -594,14 +570,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "BY-Lovisa inneign",
-      "line_item_name": "BY-Lovisa inneign 28-30 des.",
-      "price": 149400,
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Chikin - Akureyri",
       "line_item_name": "Glerártorg 26-32",
       "price": 39000,
@@ -615,7 +583,7 @@
       "price": 110500,
       "start_date": "2027-01-01",
       "end_date": "2027-01-29",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "ELKO árssamningur",
@@ -735,7 +703,7 @@
       "price": 581000,
       "start_date": "2027-02-28",
       "end_date": "2027-03-13",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Háskóli Íslands Endurmenntun.",
@@ -783,7 +751,7 @@
       "price": 182000,
       "start_date": "2027-02-01",
       "end_date": "2027-02-28",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Icelandair  / Hvíta húsið - Glerártorgi- samningur 2027",
@@ -887,7 +855,7 @@
       "price": 476000,
       "start_date": "2027-02-01",
       "end_date": "2027-02-28",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Icepharma - apóteks samningur / Digido  - langtíma  2027",
@@ -952,14 +920,6 @@
       "start_date": "2027-09-01",
       "end_date": "2027-09-30",
       "seen_count": 2
-    },
-    {
-      "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 30. des / 5x1",
-      "price": 31000,
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "seen_count": 1
     },
     {
       "campaign_name": "IKEA / HN - desember 2026 (500 þús pr. mánuð)",
@@ -1095,7 +1055,7 @@
       "price": 351000,
       "start_date": "2027-01-01",
       "end_date": "2027-02-28",
-      "seen_count": 3
+      "seen_count": 2
     },
     {
       "campaign_name": "Jysk 02-12 jan.",
@@ -1162,14 +1122,6 @@
       "seen_count": 1
     },
     {
-      "campaign_name": "Kjötkompaní nóv og des.",
-      "line_item_name": "Kjötkompaní Grandi, Kaplakriki 29-30 des.",
-      "price": 31000,
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Kram/spar des tillaga",
       "line_item_name": "spar Hafnartorg",
       "price": 12500,
@@ -1192,14 +1144,6 @@
       "start_date": "2027-01-01",
       "end_date": "2027-12-31",
       "seen_count": 13
-    },
-    {
-      "campaign_name": "Löður Desember 2026",
-      "line_item_name": "Vika 53",
-      "price": 84000,
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-30",
-      "seen_count": 1
     },
     {
       "campaign_name": "Lottó 110M - Getspá  / Ennemm - 31. des 2026 til 2. jan 2027",
@@ -1386,22 +1330,6 @@
       "seen_count": 13
     },
     {
-      "campaign_name": "Nói Siríus - Nóa Kropp yfir hátíðarnar / Digido - des 2026",
-      "line_item_name": "Nói Siríus - Konfekt / Digido / 28. til 30. des / AKU1, AKU2, GLER1, GLER2",
-      "price": 78000,
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Nói Siríus - Nóa Kropp yfir hátíðarnar / Digido - des 2026",
-      "line_item_name": "Nói Siríus - Konfekt / Digido / 28. til 30. des / GRA",
-      "price": 33075,
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
       "campaign_name": "Nova. Glerártorg árssamningu.",
       "line_item_name": "Nova. Glerártorg árssamningu.",
       "price": 2340000,
@@ -1471,22 +1399,6 @@
       "price": 302500,
       "start_date": "2026-12-27",
       "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Pipar Flybus.",
-      "line_item_name": "_Pipar Flybus.1-23 des.",
-      "price": 16000,
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Pipar. Landsbjörg Flugeldar.",
-      "line_item_name": "Pipar. Landsbjörg Flugeldar.30 des. AK1/2-GLT1/2-GRI-KAPLA1/2-VLV1-KEV1/2-VMEY-SFS1/2-GB-HSMI",
-      "price": 110300,
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
       "seen_count": 1
     },
     {
@@ -1663,14 +1575,6 @@
       "price": 22500,
       "start_date": "2027-01-01",
       "end_date": "2027-01-31",
-      "seen_count": 2
-    },
-    {
-      "campaign_name": "Súlur Björgunarsveit Akureyri - Flugeldasala  / Des '26",
-      "line_item_name": "Súlur Björgunarsveit - Flugeldasala, 27. til 30. des",
-      "price": 104000,
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-30",
       "seen_count": 1
     },
     {
@@ -1686,22 +1590,6 @@
       "line_item_name": "Súlur Björgunarsveit - Flugeldasala, 31.des til kl. 16",
       "price": 34666.67,
       "start_date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Sýn jóladagskrá.",
-      "line_item_name": "Sýn 30 des.",
-      "price": 78000,
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Tekt tilboð í birtingar á Akureyri nóv og des.",
-      "line_item_name": "Tekt. GLT 1 sunnudaga og miðvikudaga frá 25 nóv - 31 des.",
-      "price": 71500,
-      "start_date": "2026-11-25",
       "end_date": "2026-12-31",
       "seen_count": 1
     },
@@ -1751,7 +1639,7 @@
       "price": 157950,
       "start_date": "2027-01-01",
       "end_date": "2027-01-29",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Verkfærasalan Akureyri langtima",
