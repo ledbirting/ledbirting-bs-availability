@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T21:33:55.820Z",
+  "generated_at": "2027-01-02T04:48:45.429Z",
   "scope": {
-    "report_start_date": "2027-01-01",
+    "report_start_date": "2027-01-02",
     "report_end_date": "2099-12-31",
     "include_from_today_only": true
   },
@@ -18,8 +18,8 @@
   },
   "stats": {
     "api_calls": 96,
-    "items_seen": 512,
-    "unique_items": 179,
+    "items_seen": 502,
+    "unique_items": 175,
     "range_chunks_processed": 24,
     "stopped_on_empty_ranges": true,
     "max_range_chunks_reached": false
@@ -87,7 +87,7 @@
       "price": 165000,
       "start_date": "2027-04-01",
       "end_date": "2027-04-30",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
@@ -111,7 +111,7 @@
       "price": 170500,
       "start_date": "2027-01-01",
       "end_date": "2027-01-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Artasan - Gunnar - Hæðasmári - 2027",
@@ -167,7 +167,7 @@
       "price": 269500,
       "start_date": "2026-12-14",
       "end_date": "2027-01-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Artasan - Rebekka - Hæðasmári - Ássamningur",
@@ -183,7 +183,7 @@
       "price": 165000,
       "start_date": "2027-04-01",
       "end_date": "2027-04-30",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Artasan - Rebekka - Hæðasmári - Ássamningur",
@@ -207,7 +207,7 @@
       "price": 170500,
       "start_date": "2027-01-01",
       "end_date": "2027-01-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Artasan - Rebekka - Hæðasmári - Ássamningur",
@@ -223,7 +223,7 @@
       "price": 165000,
       "start_date": "2027-06-01",
       "end_date": "2027-06-30",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Artasan - Rebekka - Hæðasmári - Ássamningur",
@@ -360,14 +360,6 @@
       "start_date": "2027-01-01",
       "end_date": "2027-12-31",
       "seen_count": 13
-    },
-    {
-      "campaign_name": "Bónus / HN - jan 2027",
-      "line_item_name": "Bónus 1. jan - Fös / 6x1",
-      "price": 40000,
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "seen_count": 1
     },
     {
       "campaign_name": "Bónus / HN - jan 2027",
@@ -535,7 +527,7 @@
       "price": 780000,
       "start_date": "2027-03-01",
       "end_date": "2028-02-29",
-      "seen_count": 13
+      "seen_count": 12
     },
     {
       "campaign_name": "Eyesland (samningur) - mars '27 til feb '28",
@@ -639,7 +631,7 @@
       "price": 195000,
       "start_date": "2027-04-01",
       "end_date": "2027-04-30",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Icelandair  / Hvíta húsið - Glerártorgi- samningur 2027",
@@ -663,7 +655,7 @@
       "price": 201500,
       "start_date": "2027-01-01",
       "end_date": "2027-01-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Icelandair  / Hvíta húsið - Glerártorgi- samningur 2027",
@@ -679,7 +671,7 @@
       "price": 195000,
       "start_date": "2027-06-01",
       "end_date": "2027-06-30",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Icelandair  / Hvíta húsið - Glerártorgi- samningur 2027",
@@ -735,7 +727,7 @@
       "price": 510000,
       "start_date": "2027-04-01",
       "end_date": "2027-04-30",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "Icepharma - apóteks samningur / Digido  - langtíma  2027",
@@ -759,7 +751,7 @@
       "price": 527000,
       "start_date": "2027-01-01",
       "end_date": "2027-01-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Icepharma - apóteks samningur / Digido  - langtíma  2027",
@@ -775,7 +767,7 @@
       "price": 510000,
       "start_date": "2027-06-01",
       "end_date": "2027-06-30",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Icepharma - apóteks samningur / Digido  - langtíma  2027",
@@ -816,14 +808,6 @@
       "start_date": "2027-09-01",
       "end_date": "2027-09-30",
       "seen_count": 2
-    },
-    {
-      "campaign_name": "IKEA / HN - janúar 2027 (500 þús pr. mánuð)",
-      "line_item_name": "IKEA - 1. jan / 10x1",
-      "price": 62500,
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "seen_count": 1
     },
     {
       "campaign_name": "IKEA / HN - janúar 2027 (500 þús pr. mánuð)",
@@ -1019,14 +1003,6 @@
     },
     {
       "campaign_name": "Lottó 110M - Getspá  / Ennemm - 31. des 2026 til 2. jan 2027",
-      "line_item_name": "Lottó 110M - Getspá  / Ennemm - 1. jan",
-      "price": 93975,
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Lottó 110M - Getspá  / Ennemm - 31. des 2026 til 2. jan 2027",
       "line_item_name": "Lottó 110M - Getspá  / Ennemm - 2. jan til kl. 18",
       "price": 88512.19,
       "start_date": "2027-01-02",
@@ -1047,7 +1023,7 @@
       "price": 170500,
       "start_date": "2027-01-01",
       "end_date": "2027-01-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Ms jan plan",
@@ -1239,7 +1215,7 @@
       "price": 310000,
       "start_date": "2027-01-24",
       "end_date": "2027-01-31",
-      "seen_count": 2
+      "seen_count": 1
     },
     {
       "campaign_name": "Pure performance  - janúar/febrúar",
@@ -1271,14 +1247,6 @@
       "price": 212500,
       "start_date": "2027-02-04",
       "end_date": "2027-02-14",
-      "seen_count": 1
-    },
-    {
-      "campaign_name": "Reykhúsið reykhólar - Hátíðarkveðja",
-      "line_item_name": "Hátíðarkveðja",
-      "price": 282000,
-      "start_date": "2026-12-18",
-      "end_date": "2027-01-01",
       "seen_count": 1
     },
     {
@@ -1431,7 +1399,7 @@
       "price": 520000,
       "start_date": "2027-06-30",
       "end_date": "2027-07-03",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "campaign_name": "ZARA útsala - des plan 2026",
